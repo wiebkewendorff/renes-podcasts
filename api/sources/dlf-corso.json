@@ -1,5 +1,105 @@
 [
   {
+    "id": "dlf-corso:ad8626f1-65fd-5fa2-a10c-543c6381ade7",
+    "source": "dlf-corso",
+    "sourceTitle": "Corso – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wechseln Sie zu unserem Podcast \"KI verstehen\"!",
+    "summary": "Computer- und KI-Themen finden im Deutschlandfunk ein neues Zuhause.<br><br>Alles rund ums Thema Computer und KI finden Sie im Podcast <a href=\"https://www.deutschlandfunk.de/ki-verstehen-102.html\" rel=\"noopener\" target=\"_blank\">“KI verstehen”</a>. Die Sendung läuft immer montags um 19.05 Uhr im Programm vom Deutschlandfunk. Immer dann erscheint auch eine neue Podcast-Folge. <br><br>Alle Infos zum neuen Deutschlandfunk-Programm gibt es hier: <a href=\"https://www.deutschlandfunk.de/mehr-deutschlandfunk-100.html\" rel=\"noopener\" target=\"_blank\">mehr.deutschlandfunk.de</a> <br><br>Bei Fragen zum Programm wenden Sie sich an den Hörerservice: hoererservice@deutschlandradio.de</a> <br>0221 - 345 18 31<br><br>Alle Podcasts und Sendungen vom Deutschlandfunk gibt es in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.",
+    "date": "2026-11-28T16:00:00.000Z",
+    "url": "https://www.deutschlandfunk.de/trailer-podcastfeed-eingestellt-computer-und-kommunikation-100.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/aa/FILE_aaa2607d70d1bfba7530ac91140aeacf/computer-und-kommunikation-podcast-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/trailer_podcastfeed_eingestellt_computer_und_kommunikation_dlf_20261130_0940_49d4519c.mp3?refId=corso-104",
+    "duration": "1 Min",
+    "tags": [
+      "kultur",
+      "pop",
+      "kunst",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-corso:180a6952-a5a2-5479-9507-f19a73fef8e1",
+    "source": "dlf-corso",
+    "sourceTitle": "Corso – Deutschlandfunk",
+    "type": "rss",
+    "title": "US-Musikerin Star Moles - Der Charme des Unperfekten",
+    "summary": "Reimann, Christoph www.deutschlandfunk.de, Corso",
+    "date": "2026-11-28T14:30:22.000Z",
+    "url": "https://www.deutschlandfunk.de/us-musikerin-star-moles-der-charme-des-unperfekten-100.html",
+    "image": "https://bilder.deutschlandfunk.de/e9/1c/6c/61/e91c6c61-b4e5-43fa-9558-cac7a2e4f05a/corso-102-768x768.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/us_musikerin_star_moles_der_charme_des_unperfekten_dlf_20261128_1530_64b0a316.mp3?refId=corso-104",
+    "duration": "10 Min",
+    "tags": [
+      "kultur",
+      "pop",
+      "kunst",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-corso:055a7f09-2a6b-5699-a817-3df3aed4182c",
+    "source": "dlf-corso",
+    "sourceTitle": "Corso – Deutschlandfunk",
+    "type": "rss",
+    "title": "Peter Gabriel - Kreist da einer um sich selbst?",
+    "summary": "Reil, Juliane www.deutschlandfunk.de, Corso",
+    "date": "2026-11-28T14:20:00.000Z",
+    "url": "https://www.deutschlandfunk.de/peter-gabriel-kreist-da-einer-um-sich-selbst-100.html",
+    "image": "https://bilder.deutschlandfunk.de/e9/1c/6c/61/e91c6c61-b4e5-43fa-9558-cac7a2e4f05a/corso-102-768x768.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/peter_gabriel_kreist_da_einer_um_sich_selbst_dlf_20261128_1520_c75eba7d.mp3?refId=corso-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "pop",
+      "kunst",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-corso:b8b75acb-c53d-5b71-8b43-49379226c960",
+    "source": "dlf-corso",
+    "sourceTitle": "Corso – Deutschlandfunk",
+    "type": "rss",
+    "title": "Musikerin Blush Always - Die Kunst, sich mehr zuzutrauen",
+    "summary": "Reimann, Christoph www.deutschlandfunk.de, Corso",
+    "date": "2026-11-28T14:10:00.000Z",
+    "url": "https://www.deutschlandfunk.de/musikerin-blush-always-die-kunst-sich-mehr-zuzutrauen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/e9/1c/6c/61/e91c6c61-b4e5-43fa-9558-cac7a2e4f05a/corso-102-768x768.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/musikerin_blush_always_die_kunst_sich_mehr_zuzutrauen_dlf_20261128_1510_9faddd72.mp3?refId=corso-104",
+    "duration": "10 Min",
+    "tags": [
+      "kultur",
+      "pop",
+      "kunst",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-corso:ee2572ba-f150-5eff-9955-36491919cf8b",
     "source": "dlf-corso",
     "sourceTitle": "Corso – Deutschlandfunk",
@@ -136,106 +236,6 @@
     "image": "https://bilder.deutschlandfunk.de/e9/1c/6c/61/e91c6c61-b4e5-43fa-9558-cac7a2e4f05a/corso-102-768x768.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/25/shecurity_weibliche_sicherheitskraefte_fuer_bessere_dlf_20261125_1515_6f2f6d28.mp3?refId=corso-104",
     "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "pop",
-      "kunst",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-corso:ad4ffae0-2076-5b8d-ba9f-5c066cb611fe",
-    "source": "dlf-corso",
-    "sourceTitle": "Corso – Deutschlandfunk",
-    "type": "rss",
-    "title": "Neue Filme - \"I play Rocky\", \"Parallele Leben\", \"Inside Out\"",
-    "summary": "Albrecht, Jörg www.deutschlandfunk.de, Corso",
-    "date": "2026-11-25T14:10:00.000Z",
-    "url": "https://www.deutschlandfunk.de/neue-filme-i-play-rocky-parallele-leben-inside-out-100.html",
-    "image": "https://bilder.deutschlandfunk.de/e9/1c/6c/61/e91c6c61-b4e5-43fa-9558-cac7a2e4f05a/corso-102-768x768.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/25/neue_filme_i_play_rocky_parallele_leben_inside_out_dlf_20261125_1510_d63cdb7e.mp3?refId=corso-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "pop",
-      "kunst",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-corso:0a10de0d-fb5d-5461-ae8d-0461c70c8aab",
-    "source": "dlf-corso",
-    "sourceTitle": "Corso – Deutschlandfunk",
-    "type": "rss",
-    "title": "Architektur-Star Peter Zumthor - Welchen Einfluss hat er auf junge Architekten?",
-    "summary": "Reimann, Christoph www.deutschlandfunk.de, Corso",
-    "date": "2026-11-25T14:06:02.000Z",
-    "url": "https://www.deutschlandfunk.de/architektur-star-peter-zumthor-welchen-einfluss-hat-er-auf-junge-architekten-100.html",
-    "image": "https://bilder.deutschlandfunk.de/e9/1c/6c/61/e91c6c61-b4e5-43fa-9558-cac7a2e4f05a/corso-102-768x768.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/25/architektur_star_peter_zumthor_welchen_einfluss_hat_er_auf_dlf_20261125_1506_fad60208.mp3?refId=corso-104",
-    "duration": "8 Min",
-    "tags": [
-      "kultur",
-      "pop",
-      "kunst",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-corso:4332375f-4d07-57ad-b2b3-833eed810f5e",
-    "source": "dlf-corso",
-    "sourceTitle": "Corso – Deutschlandfunk",
-    "type": "rss",
-    "title": "Satiriker Oobah Butler auf HBO Max - Scam in Serie",
-    "summary": "Schlosser, Simone www.deutschlandfunk.de, Corso",
-    "date": "2026-11-24T14:20:41.000Z",
-    "url": "https://www.deutschlandfunk.de/satiriker-oobah-butler-auf-hbo-max-scam-in-serie-100.html",
-    "image": "https://bilder.deutschlandfunk.de/e9/1c/6c/61/e91c6c61-b4e5-43fa-9558-cac7a2e4f05a/corso-102-768x768.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/24/satiriker_oobah_butler_auf_hbo_max_scam_in_serie_dlf_20261124_1520_60f3e0f7.mp3?refId=corso-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "pop",
-      "kunst",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-corso:6ccaa745-98b7-54c6-b659-fc1abc782cd1",
-    "source": "dlf-corso",
-    "sourceTitle": "Corso – Deutschlandfunk",
-    "type": "rss",
-    "title": "Monobloc - ein Plastikstuhl als Inspiration für Kunstperformances",
-    "summary": "Herbstreuth, Mike www.deutschlandfunk.de, Corso",
-    "date": "2026-11-24T14:15:00.000Z",
-    "url": "https://www.deutschlandfunk.de/monobloc-ein-plastikstuhl-als-inspiration-fuer-kunstperformances-100.html",
-    "image": "https://bilder.deutschlandfunk.de/e9/1c/6c/61/e91c6c61-b4e5-43fa-9558-cac7a2e4f05a/corso-102-768x768.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/24/monobloc_ein_plastikstuhl_als_inspiration_fuer_dlf_20261124_1515_4009d262.mp3?refId=corso-104",
-    "duration": "6 Min",
     "tags": [
       "kultur",
       "pop",
