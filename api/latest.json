@@ -1,5 +1,208 @@
 [
   {
+    "id": "dlf-das-feature:7b2d9cfe-7265-5ad8-b833-24978459779c",
+    "source": "dlf-das-feature",
+    "sourceTitle": "Das Feature – Deutschlandfunk",
+    "type": "rss",
+    "title": "Der Überläufer aus Xinjiang - Wärter und Gefangener",
+    "summary": "Der eine war Polizist, der andere uigurischer Häftling. In Deutschland treffen sie aufeinander. Zwei Opfer des Systems? <br><br><strong>Das erwartet euch in dieser Folge: </strong><br><br>Als Polizist ist Zhang Yabo über ein Jahrzehnt Teil des chinesischen Unterdrückungsapparats, sieht in Gefängnissen Tod und Verzweiflung. Nach seiner Flucht wird aus dem Beamten ein Whistleblower. <br>Hebibulla Izchi hat im Gefängnis auf der anderen Seite der Gitter gestanden. Der uigurische Journalist hat als Gefangener in Xinjiang selbst Folter erlebt. In Deutschland treffen beide aufeinander. <br>Was bedeutet es für Izchi, wenn sich der Täter selbst als Opfer sieht? Ein Feature über eine ungewöhnliche Begegnung und die Frage, wie sich Schuld bemisst.<br><br><strong>Es kommen zu Wort: </strong><br><br>Adrian Zenz, Anthropolge der Victims of Communism Memorial Foundation <br>Gheyyur Kurban, Vorsitzender des Weltkongresses der Uiguren <br> <br>+++++ <br><br><strong>Hinweis: </strong>In diesem Podcast geht es um sexuellen Missbrauch sowie um körperliche Gewalt. <br><br>+++++ <br><br>Florian Guckelsberger lebt als freier Reporter in Berlin. Er arbeitet und recherchiert vor allem in Ländern der muslimisch geprägten Welt. Seine Arbeit wurde mehrfach ausgezeichnet, unter anderem mit dem Deutschen Reporter:innen-Preis. <br><br>Regie: Philippe Brühl <br>Redaktion/Dramaturgie: Christiane Habermalz <br>Ton und Technik: Jan Fraune <br>Deutschlandfunk 2026 <br><br>+++++ <br><br><strong>Mehr zum Thema in der Deutschlandfunk-App: </strong><br><br><a href=\"https://www.hoerspielundfeature.de/countdown-eines-verschwindens-100.html\" rel=\"noopener\" target=\"_blank\">Countdown eines Verschwindens – Wo ist Zhanargül Zhumatay? </a><br> <br>+++++ <br><br>Unser Podcast-Tipp:<br><a href=\"https://www.deutschlandfunk.de/doku-serie-100.html#abonnieren\" rel=\"noopener\" target=\"_blank\">Dlf Doku Serien</a><br><br>+++++<br><br>Wenn Euch <a href=\"https://www.deutschlandfunk.de/dlf-doku-100.html\" rel=\"noopener\" target=\"_blank\">Dlf Doku</a> gefällt, abonniert uns und empfehlt uns weiter. Feedback gerne an hoererservice@deutschlandradio.de</a>.<br><br>Noch mehr spannende Podcasts gibt‘s in der <a href=\"https://www.deutschlandfunk.de/apps-100.html\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>. Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
+    "date": "2026-11-30T19:05:00.000Z",
+    "url": "https://www.hoerspielundfeature.de/der-ueberlaeufer-aus-xinjiang-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/bd/d1/e3/47bdd1e3-8205-4374-a73a-da536a70bb03/bild-fuer-feature-waerter-und-gefangener-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/ein_waerter_und_ein_gefangener_der_ueberlaeufer_aus_dlf_20261130_2005_cc1f48ca.mp3?refId=das-feature-104",
+    "duration": "54 Min",
+    "tags": [
+      "feature",
+      "dokumentation",
+      "gesellschaft",
+      "kultur",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Gesellschaft",
+      "Kultur",
+      "Feature"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:78c41daa-19ba-545d-94ec-e6326f9ae80e",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wie gefährlich ist politische Satire heute? Comedian Muhsin Omurca im Gespräch",
+    "summary": "Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:35:00.000Z",
+    "url": "https://www.deutschlandfunk.de/wie-gefaehrlich-ist-politische-satire-heute-comedian-muhsin-omurca-im-gespraech-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/wie_gefaehrlich_ist_politische_satire_heute_comedian_muhsin_dlf_20261130_1535_634793ab.mp3?refId=kultur-heute-104",
+    "duration": "10 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:c482fdb0-0326-5ef9-81bb-aa57ee2735aa",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Karnevalswagen vor Gericht - Jacques Tillys Satire und das Moskauer Urteil",
+    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:28:20.000Z",
+    "url": "https://www.deutschlandfunk.de/karnevalswagen-vor-gericht-jacques-tillys-satire-und-das-moskauer-urteil-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/karnevalswagen_vor_gericht_jacques_tillys_satire_und_das_dlf_20261130_1528_20467811.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d4f8e52a-ceaf-5b26-a846-45e041144ca7",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Das Klassenfoto\" - Ausstellung im NS-Dokuzentrum München",
+    "summary": "Krone, Tobias www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:22:30.000Z",
+    "url": "https://www.deutschlandfunk.de/das-klassenfoto-ausstellung-im-ns-dokuzentrum-muenchen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/das_klassenfoto_ausstellung_im_ns_dokuzentrum_muenchen_dlf_20261130_1522_c244215a.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:714b993a-8361-550a-ae01-450466eb6057",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Positive Franco-Mythen - Spaniens Umgang mit seiner Geschichte. Georg Pichler",
+    "summary": "Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:12:00.000Z",
+    "url": "https://www.deutschlandfunk.de/positive-franco-mythen-spaniens-umgang-mit-seiner-geschichte-georg-pichler-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/positive_franco_mythen_spaniens_umgang_mit_seiner_geschichte_dlf_20261130_1512_594284f0.mp3?refId=kultur-heute-104",
+    "duration": "11 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeitzeichen:d5d6506958f5720262bf8d1c114ab29a",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Künstlerin Marina Abramović: Ein Blick in menschliche Abgründe",
+    "summary": "<p>Die serbische Künstlerin (geb. 30.11.1946) gibt in ihren radikalen Performances jede Kontrolle ab, riskiert Gewalt und Tod - und treibt damit sich und das Publikum an Grenzen.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Andrea Klasen:</strong><br><ul><li>wie Marina Abramović bei einer Performance in Neapel ihr Leben aufs Spiel setzt, </li><li>warum Erfahrungen von Gewalt und Strenge ihre künstlerische Entwicklung prägen, </li><li>wie sie gemeinsam mit ihrem Partner Ulay Kunst und Privatleben an die Grenzen des Machbaren führt, </li><li>weshalb ihre Arbeiten immer wieder die dunklen und verborgenen Seiten des Menschseins sichtbar machen, </li><li>wie sie mit stiller Präsenz Hunderttausende Menschen berührt.</li></ul><br>Marina Abramović sucht nicht den einfachen Weg. Seit den 1970er-Jahren entwickelt sie Performances, in denen sie Angst, Schmerz, Ausdauer und Verletzlichkeit bewusst zulässt. Dabei wird ihr eigener Körper zum zentralen Medium ihrer Kunst.<br><br>Ob in der legendären Performance \" Rhythm 0\", auf der Chinesischen Mauer mit ihrem Partner Ulay oder später im Museum of Modern Art in New York : Abramović interessiert, was zwischen Menschen geschieht, wenn gewohnte Regeln außer Kraft geraten. Ihre Arbeiten lösen Bewunderung, Irritation und intensive Reaktionen aus und machen sie zu einer der bekanntesten Performance-Künstlerinnen der Welt.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Mirjam Varadinis (Kunsthaus Zürich)</li><li>Marina Abramović: Durch Mauern gehen. München 2016</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Marina Abramović: <a href=\"https://www1.wdr.de/kultur/buehne/ruhrtriennale-abramovic-duisburg-balkan-100.html\" rel=\"noopener\" target=\"_blank\">Performance über Erotik, Tod und Lebenskraft</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen hinter diesem Zeitzeichen: </strong><br>Autorin: Andrea Klasen<br>Redaktion: Carolin Rückl, Sefa Inci Suvak",
+    "date": "2026-11-30T05:00:15.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-kuenstlerin-marina-abramovic-ein-blick-in-menschliche-abgruende-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-marina-abramovic-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/25/02bde0be-12b7-4c07-a1f4-211401b229c1/02bde0be-12b7-4c07-a1f4-211401b229c1_MP3-128.mp3",
+    "duration": "15 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-8554136845470505",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Spielt in \"Zwei an Weihnachten\" im ZDF-Herzkino: Schauspieler Merlin Rose",
+    "summary": "Merlin Rose war schon früh klar, dass er Schauspieler werden will. Sein Weg beginnt mit vielen kleinen Rollen auch in Kurzfilmen und führt ihn zunächst zum Fernsehen, wo er in Krimis, TV-Dramen und Komödien spielt - aber nicht nur das. Mittlerweile wandelt der 33-Jährige zwischen anspruchsvollem Arthouse-Kino und internationalen Serien-Großproduktionen. Auf dem Roten Sofa hingegen wird es mit Merlin Rose ganz romantisch. Wir blicken mit ihm auf den neuesten ZDF-Herzkino-Film \"Zwei an Weihnachten\", der von einer wechselhaften Liebesgeschichte erzählt.",
+    "date": "2026-11-29T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/spielt-in-zwei-an-weihnachten-im-zdf-herzkino-schauspieler-merlin-rose,audio-3626380.html",
+    "image": "https://images.ndr.de/image/6752eb77-c67d-4998-aa6e-4d3cb64a6e73/AAABoih5s9E/AAABnSStX0g/1x1-big/screenshot-269478.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1130/AU-20261130-0819-2800.mp3",
+    "duration": "41 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-corso:8c7f2bbf-f443-52fb-b29f-4110b7bc9154",
+    "source": "dlf-corso",
+    "sourceTitle": "Corso – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wechseln Sie zu unserem neuen Podcast \"Kultur aktuell\"!",
+    "summary": "Kulturthemen finden im Deutschlandfunk ein neues Zuhause.<br><br>Alles rund ums Thema Kultur finden Sie im neuen Podcast <a href=\"https://www.deutschlandfunk.de/kultur-aktuell-100.html\" rel=\"noopener\" target=\"_blank\">“Kultur aktuell”</a>. Die Sendung läuft immer montags bis freitags um 15.10 Uhr im Programm vom Deutschlandfunk. Immer dann erscheint auch eine neue Podcast-Folge. <br><br><br>Alle Infos zum neuen Deutschlandfunk-Programm gibt es hier: <a href=\"https://www.deutschlandfunk.de/mehr-deutschlandfunk-100.html\" rel=\"noopener\" target=\"_blank\">mehr.deutschlandfunk.de</a> <br><br>Bei Fragen zum Programm wenden Sie sich an den Hörerservice: hoererservice@deutschlandradio.de</a> <br>0221 - 345 18 31<br><br>Alle Podcasts und Sendungen vom Deutschlandfunk gibt es in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.",
+    "date": "2026-11-29T17:30:00.000Z",
+    "url": "https://www.deutschlandfunk.de/trailer-podcastfeed-eingestellt-corso-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/trailer_podcastfeed_eingestellt_corso_unger_dlf_20261130_0958_c126120c.mp3?refId=corso-104",
+    "duration": "1 Min",
+    "tags": [
+      "kultur",
+      "pop",
+      "kunst",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:03b6a3eb-33ed-55ad-af00-a8dd47b7f1d5",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -26,65 +229,16 @@
     "language": "de"
   },
   {
-    "id": "zeitzeichen:ead7fa85a56a0f096f5af598167d9705",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Mord als Versicherungsfall: Das Massaker auf der Zong",
-    "summary": "<p>Für die Crew der \"Zong\" sind die Sklaven an Bord nur Fracht: 132 Menschen werfen sie am 29.11.1781 über Bord, um die Versicherung zu kassieren. Die Tat beschleunigt das Ende des Sklavenhandels.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Heiner Wember:</strong><br><ul><li>welche wirtschaftlichen Interessen hinter dem Massaker auf einem britischen Sklavenschiff stecken,</li><li>warum ein Gerichtsprozess über verlorene \"Fracht\" für große Empörung sorgt,</li><li> wie ausgerechnet eine Zuckerdose zum Symbol des Widerstands gegen die Sklaverei wird.</li></ul><br>Am 29. November 1781 beginnt auf dem britischen Sklavenschiff \"Zong\" ein grausames Massaker. Die Besatzung wirft 132 versklavte Männer, Frauen und Kinder ins Meer, viele von ihnen gefesselt. Angeblich reichen die Trinkwasservorräte nicht mehr aus. Doch hinter der Tat steckt ein wirtschaftliches Kalkül.<br><br>Als der Fall zwei Jahre später vor einem Londoner Gericht landet, geht es nicht um Mord, sondern um Geld. Die Schiffseigner fordern eine Entschädigung für die Sklaven von ihrer Versicherung. Der Prozess sorgt in der Öffentlichkeit für große Empörung und gibt einer noch jungen Bewegung entscheidenden Auftrieb: dem Kampf gegen die Sklaverei.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Andreas Eckert, Historiker mit Schwerpunkt afrikanische Geschichte und Kolonialgeschichte, Humboldt-Universität zu Berlin</li><li>James Walvin (emeritiert), Historiker und Experte für die Geschichte der Sklaverei, University of York, Großbritannien</li><li>James Walvin: The Zong - A Massacre, the Law & the End of Slavery, Yale 2011</li><li>Andreas Eckert: Geschichte der Sklaverei - Von der Antike bis ins 21. Jahrhundert, München 2024</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li><a href=\"https://www.ardsounds.de/episode/urn:ard:episode:99c0171da8f8a9ab/\" rel=\"noopener\" target=\"_blank\">Nat Turners blutige Rebellion: umstrittenes Fanal für Freiheit</a></li><li><a href=\"https://www.ardsounds.de/episode/urn:ard:episode:d0d07cd12f130911/\" rel=\"noopener\" target=\"_blank\">Eine Prinzessin als \"Erlöserin\"? Brasiliens Ende der Sklaverei</a></li><li><a href=\"https://www.ardsounds.de/episode/urn:ard:episode:a7253f3762c0e00f/\" rel=\"noopener\" target=\"_blank\">Der Muskatnuss-Kapitalismus von 1621 und die mörderischen Folgen</a></li><li><a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/sklaven110.html\" rel=\"noopener\" target=\"_blank\">20.08.1619 - Erste Sklaven in Nordamerika</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens!<br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macher hinter diesem Zeitzeichen: </strong><br>Autor: Heiner Wember<br>Redaktion: Frank Zirpins<br>Technik: Moritz Raestrup",
-    "date": "2026-11-29T05:00:08.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-mord-als-versicherungsfall-das-massaker-auf-der-zong-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-zong-massaker-100~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/16/64e00714-5003-45c5-b769-e18ad49c65b6/64e00714-5003-45c5-b769-e18ad49c65b6_MP3-128.mp3",
-    "duration": "15 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-das-feature:65229a67-c594-5446-a489-874561ae6d1b",
-    "source": "dlf-das-feature",
-    "sourceTitle": "Das Feature – Deutschlandfunk",
-    "type": "rss",
-    "title": "Lieschen - Doku über ein Berliner Frauenleben",
-    "summary": "1911 beginnt die junge Berlinerin Lieschen ein Tagebuch, das viel später auf der Straße gefunden wird. Ihr fast hundertjähriges Leben, verheert durch Kriege, geprägt durch Arbeit und die sich ändernde Rolle der Frau, spiegelt das 20. Jahrhundert. <br><br><strong>Das erwartet euch in dieser Folge: </strong><br><br>Auf Streifzügen durchs nächtliche Berlin kommt Lieschen, aus dem Kreuzberger Arbeitermilieu stammend, dem Sohn eines Neuköllner Ladenbesitzers, Willy, näher und hofft, mit ihm zusammen sein zu können. Als es dann soweit ist, schlägt die Realität mit voller Härte zu: Willy wird in den Ersten Weltkrieg einberufen. Lieschen muss sich allein um das gemeinsame Papierwarengeschäft und die mittlerweile geborene Tochter kümmern. <br><br><strong>Mehr zum Thema in der Deutschlandfunk-App:</strong><br><br><a href=\"https://www.hoerspielundfeature.de/feature-alle-menschen-muessen-sterben-100.html\" rel=\"noopener\" target=\"_blank\">Serie der gleichen Autorin mit Langzeitporträts der Jahrhundertwendegeneration </a><br><br>+++++ <br><br>Von Sonya Schönberger, in Zusammenarbeit mit Nele Güntheroth und Anouschka Trocker <br><br>Die Künstlerin Sonya Schönberger sammelt biografische Gespräche und arbeitet mit gefundenen Archiven. 2018 rief sie das „Berliner Zimmer“ ins Leben, ein auf hundert Jahre angelegtes Videoarchiv mit Lebenserzählungen von Menschen in Berlin. <br><br>Anouschka Trocker, geboren in Südtirol/Italien, lebt seit 1989 in Berlin und ist dort als Radiomacherin, Regisseurin und Klangkünstlerin tätig. <br><br>Nele Güntheroth, Erziehungswissenschaftlerin und Historikerin, hat für das Stadtmuseum Berlin zahlreiche stadtgeschichtliche Projekte konzipiert und realisiert. <br><br>+++++<br> <br>Text: Sonya Schönberger <br>Redaktion: Ingo Kottkamp<br>Regie: Anouschka Trocker <br>Recherche: Nele Güntheroth <br>Mit: Fritzi Haberlandt, Thorsten Merten, Lars Rudolph und Sonya Schönberger <br>Ton: Hermann Leppich <br>Deutschlandfunk 2026 <br>Länge: ca. 54'40 <br><br>+++++ <br><br>Unser Podcast-Tipp:<br><a href=\"https://www.deutschlandfunk.de/doku-serie-100.html#abonnieren\" rel=\"noopener\" target=\"_blank\">Dlf Doku Serien</a><br><br>+++++<br>Wenn Euch <a href=\"https://www.deutschlandfunk.de/dlf-doku-100.html\" rel=\"noopener\" target=\"_blank\">Dlf Doku</a> gefällt, abonniert uns und empfehlt uns weiter. Feedback gerne an hoererservice@deutschlandradio.de</a>.<br><br>Noch mehr spannende Podcasts gibt‘s in der <a href=\"https://www.deutschlandfunk.de/apps-100.html\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>. Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
-    "date": "2026-11-28T17:05:00.000Z",
-    "url": "https://www.hoerspielundfeature.de/lieschen-doku-ueber-ein-berliner-frauenleben-100.html",
-    "image": "https://bilder.deutschlandfunk.de/9e/3c/a8/0c/9e3ca80c-e9de-4871-9dca-df8a4dded661/lieschen-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/lieschen_drk_20261128_1805_025d8475.mp3?refId=das-feature-104",
-    "duration": "55 Min",
-    "tags": [
-      "feature",
-      "dokumentation",
-      "gesellschaft",
-      "kultur",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Gesellschaft",
-      "Kultur",
-      "Feature"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:61d6fb57-a57b-50ba-a675-c713042eb7cf",
+    "id": "dlf-kultur-heute:1cb17217-eb30-5545-a2f9-fe90a4facde1",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Kulturmeldungen 28.11.2026",
-    "summary": "Siniawski, Adalbert www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-28T16:57:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kulturmeldungen-28-11-102.html",
+    "title": "Kulturmeldungen 29.11.2026",
+    "summary": "Schäfer-Noske, Doris www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-29T16:56:03.000Z",
+    "url": "https://www.deutschlandfunk.de/kulturmeldungen-29-11-102.html",
     "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/kulturmeldungen_28112026_dlf_20261128_1757_242bcb7d.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/kulturmeldungen_29112026_dlf_20261129_1756_8f90bac3.mp3?refId=kultur-heute-104",
     "duration": "3 Min",
     "tags": [
       "kultur",
@@ -97,161 +251,6 @@
     "category": [
       "Kultur",
       "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:f0bb5769-2769-5d6e-95c1-726f468f21a8",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Der Meister und Margarita\" - Groteskes Moskau-Panorama am Theater Mannheim",
-    "summary": "Gampert, Christian www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-28T16:52:00.000Z",
-    "url": "https://www.deutschlandfunk.de/der-meister-und-margarita-groteskes-moskau-panorama-am-theater-mannheim-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/der_meister_und_margarita_groteskes_moskau_panorama_am_dlf_20261128_1752_8c310471.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:be850c09-b1a8-54e7-ba5d-948673aedf5e",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "War Oma Nazi? \"Die Zeit\"-Datenprojekt über Frauen in der NS-Diktatur",
-    "summary": "Luerweg, Susanne; Kramer, Nicole www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-28T16:41:00.000Z",
-    "url": "https://www.deutschlandfunk.de/war-oma-nazi-die-zeit-datenprojekt-ueber-frauen-in-der-ns-diktatur-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/war_oma_nazi_die_zeit_datenprojekt_ueber_frauen_in_der_ns_dlf_20261128_1741_ff304841.mp3?refId=kultur-heute-104",
-    "duration": "11 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:4b4f2ec4-e655-5a67-9246-53100af97c88",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Der Nussknacker\" - Berlin erneuert den Ballett-Klassiker",
-    "summary": "Nehring, Elisabeth www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-28T16:36:00.000Z",
-    "url": "https://www.deutschlandfunk.de/der-nussknacker-berlin-erneuert-den-ballett-klassiker-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/der_nussknacker_berlin_erneuert_den_ballett_klassiker_dlf_20261128_1736_a72f66f8.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:70bd2563-fa53-5995-8379-b93990b26dc9",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Labor des urbanen Gedächtnisses - Eröffnung des London Museum Smithfield",
-    "summary": "Pfister, Sandra www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-28T16:31:20.000Z",
-    "url": "https://www.deutschlandfunk.de/labor-des-urbanen-gedaechtnisses-eroeffnung-des-london-museum-smithfield-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/labor_des_urbanen_gedaechtnisses_eroeffnung_des_london_dlf_20261128_1731_da2ea2d9.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-corso:ad8626f1-65fd-5fa2-a10c-543c6381ade7",
-    "source": "dlf-corso",
-    "sourceTitle": "Corso – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wechseln Sie zu unserem Podcast \"KI verstehen\"!",
-    "summary": "Computer- und KI-Themen finden im Deutschlandfunk ein neues Zuhause.<br><br>Alles rund ums Thema Computer und KI finden Sie im Podcast <a href=\"https://www.deutschlandfunk.de/ki-verstehen-102.html\" rel=\"noopener\" target=\"_blank\">“KI verstehen”</a>. Die Sendung läuft immer montags um 19.05 Uhr im Programm vom Deutschlandfunk. Immer dann erscheint auch eine neue Podcast-Folge. <br><br>Alle Infos zum neuen Deutschlandfunk-Programm gibt es hier: <a href=\"https://www.deutschlandfunk.de/mehr-deutschlandfunk-100.html\" rel=\"noopener\" target=\"_blank\">mehr.deutschlandfunk.de</a> <br><br>Bei Fragen zum Programm wenden Sie sich an den Hörerservice: hoererservice@deutschlandradio.de</a> <br>0221 - 345 18 31<br><br>Alle Podcasts und Sendungen vom Deutschlandfunk gibt es in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.",
-    "date": "2026-11-28T16:00:00.000Z",
-    "url": "https://www.deutschlandfunk.de/trailer-podcastfeed-eingestellt-computer-und-kommunikation-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/aa/FILE_aaa2607d70d1bfba7530ac91140aeacf/computer-und-kommunikation-podcast-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/trailer_podcastfeed_eingestellt_computer_und_kommunikation_dlf_20261130_0940_49d4519c.mp3?refId=corso-104",
-    "duration": "1 Min",
-    "tags": [
-      "kultur",
-      "pop",
-      "kunst",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeit-wie-war-das-noch-mal:9bf8dff6-893e-407d-9f8e-f80f62180194",
-    "source": "zeit-wie-war-das-noch-mal",
-    "sourceTitle": "Wie war das noch mal? – DIE ZEIT",
-    "type": "rss",
-    "title": "Adel und Hochstapelei: Der Fürst der Diebe",
-    "summary": "<p>Am Heiligen Abend des Jahres 1900 begibt sich im Hotel Bristol an der Berliner Prachtstraße Unter den Linden ein Mann in nobler Klamotte auf Raubzug: Zimmer für Zimmer durchstreift er, und wo ihn keiner stört, weil die Damen und Herren gerade das Christfest zelebrieren, da stiehlt er seelenruhig Schmuck und Gold. Das Diebesgut versteckt er in seinem Zimmer, auch er hat eingecheckt im noblen Haus. Und zwar unter dem Namen »Fürst Lahovary«. Das ist dreist gelogen: Weder ist der Mann adlig, noch heißt er Lahovary. Sein Name lautet Georges Manolescu, er ist Sohn eines Soldaten und stammt aus Rumänien. Manolescu ist ein Meisterdieb, ein Hochstapler, ja der Erfinder dieser Zunft, »Fürst der Diebe« nennt er sich später in seiner Autobiografie. <br><br>Um die Jahrhundertwende gerät die alte Ordnung Europas ins Wanken: Industrialisierung und die neuen Massenbewegungen schütteln Leben und Alltag der Menschen kräftig durch. Das Bürgertum läuft dem Adel den Rang ab. Die moderne Großstadt entsteht: In den Lobbys der Hotels, in den Cafés und Bars treffen Menschen aufeinander, deren Wege sich zuvor nie gekreuzt hatten. Der Adel verlässt seine Schlösser und nimmt Quartier in feinen Hotelpalästen. Erfolgreiche Großbürger ahmen den Adel nach und errichten sich herrschaftliche Villen in den Vorstädten. Große Warenhäuser und prachtvolle Einkaufsstraßen, mondäne Bälle und verruchte Nachtlokale locken sie. Und sie ziehen auch die Gestalten der Halbwelt an: Doch wie kommt einer wie Georges Manolescu, der zuerst als klassischer Dieb und Kleinkrimineller eine Karriere macht, auf die Idee, den Habitus seiner Opfer nachzuahmen? <br><br>In unserer neuen Folge erzählen wir die Geschichte dieses berühmten Hochstaplers, der den Adel nicht nur nachahmt, sondern schließlich gar eine deutsche Gräfin heiratet. Wir blicken auf andere Beispiele aus der Zeit um 1900, wie den Hauptmann von Köpenick. Und wir besprechen auch, was Thomas Mann so faszinierte an der Geschichte, dass er dem Hochstapler Manolescu durch »Felix Krull« ein literarisches Denkmal setzte. Mit dem Historiker Tobias Becker erörtern wir, was es über die deutsche Gesellschaft der Weimarer Republik aussagt, dass es einigen Hochstaplern derartig gut gelang, Adlige zu spielen – und welches Zeugnis diese Köpenickiaden dem Adel selbst ausstellen. <br><br>Unser aktuelles ZEIT-Geschichte-Heft widmet sich der Frage: »Der deutsche Adel – gibt es ihn noch?« Sie erhalten das Heft online im <a href=\"https://shop.zeit.de/sortiment/zeit-kiosk/zeit-magazine/zeit-geschichte\" rel=\"noopener\" target=\"_blank\">ZEIT Shop</a> oder im Handel. <a href=\"https://abo.zeit.de/zg-testen/?icode=01w0169k0575angaudall2110&utm_medium=audio&utm_source=zgpodcast&utm_campaign=zg_zon_podcast&utm_content=&wt_zmc=audall.int.zabo.zgpodcast.zg_zon_podcast....x\" rel=\"noopener\" target=\"_blank\">Unter diesem Link</a> können Sie eine Gratisausgabe von ZEIT Geschichte zum Testen bestellen. </p><p><i>Alle Folgen des Podcasts hören Sie </i><a href=\"https://eur06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.zeit.de%2Fserie%2Fwie-war-das-noch-mal&data=05%7C02%7Cmarkus.flohr%40zeit.de%7C4b211f919a4f4404b27808dde67f216c%7Cf6fef55b9aba48ae9c6d7ee8872bd9ed%7C0%7C0%7C638920155894085285%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=UQxp5ZiyIwq2h66PFE7Bn%2F7RqLjfkwFIqpKJdIxcN0k%3D&reserved=0\" rel=\"noopener\" target=\"_blank\"><i>hier</i></a><i>. Die Redaktion erreichen Sie per Mail unter </i><i>zeitgeschichte@zeit.de</i></a><i>.</i> </p><p><br><strong>Bücher, die wir gelesen haben und empfehlen möchten: </strong><br><br>Georges Manolescu: »Fürst Lahovary. Mein abenteuerliches Leben als Hochstapler«, Manesse Verlag, München 2020 (erstmals erschienen bei Langenscheidt 1905)<br><br>Tobias Becker (unter anderen): »Hochstapelei. Eine Kulturgeschichte der Täuschung im 20. Jahrhundert«, Verbrecher Verlag, Berlin 2026 <br><br>Thomas Mann: »Bekenntnisse des Hochstaplers Felix Krull«, Nikol Verlag, Hamburg 2026 (erste Fassung erschienen bei Rikola und DVA von 1922/23 an) <br><br>Erich Wulffen: »Georges Manolescu und seine Memoiren. Kriminalpsychologische Studie«, Paul Langenscheidt, Berlin 1907</p>\n<p><p><a href=\"https://abo.zeit.de/zg-testen/?icode=01w0557k1001angaudall2403&utm_medium=audio&utm_source=shownotes&utm_campaign=standard&utm_content=01w0557k1001angaudall2403&wt_zmc=audall.Int.zabo.shownotes.standard.x\" rel=\"noopener\" target=\"_blank\"><i><strong>Hier</strong></i></a><i> können Sie eine aktuelle Gratisausgabe von ZEIT Geschichte zum Testen bestellen. Sie bekommen das Heft zum Bauernkrieg, aber auch viele andere, im Handel oder online im ZEIT Shop.</i></p><p>Vergünstigtes Podcast-Abo für ZEIT GESCHICHTE-Leser <a href=\"https://abo.zeit.de/podcast_8w_gratis_plusrabatt_zgpodcast/?icode=01w0813k1001angaudint2601&utm_medium=audio&utm_source=geschichtspodcast_redaktion&utm_campaign=Standard&utm_content=01w0813k1001angaudint2601&wt_zmc=audint.Int.zabo.geschichtspodcast_redaktion.Standard.x\" rel=\"noopener\" target=\"_blank\">zeit.de/abo-geschichte.</a><br> </p><p><a href=\"https://cmk.zeit.de/cms/articles/15599/anzeige/podcast-werbepartnerinnen/hier-gibt-s-weitere-infos-zu-den-angeboten-unserer-werbepartner-innen\" rel=\"noopener\" target=\"_blank\"><strong>[ANZEIGE] Mehr über die Angebote unserer Werbepartnerinnen und -partner finden Sie HIER</strong></a><strong>.</strong></p><p><strong>[ANZEIGE] </strong>Mehr hören? Dann testen Sie unser <strong>Podcast-Abo</strong> mit Zugriff auf alle Dokupodcasts und unser Podcast-Archiv. <a href=\"https://premium.zeit.de/bestellung/4000032#start\" rel=\"noopener\" target=\"_blank\">Jetzt 4 Wochen kostenlos testen</a>. Und falls Sie uns nicht nur hören, sondern auch lesen möchten, testen Sie jetzt <strong>4 Wochen kostenlos DIE ZEIT</strong>. <a href=\"https://abo.zeit.de/podcast/?icode=01w0151k1100angaudall2312&utm_medium=audio&utm_source=podcast&utm_campaign=podcast_shownotes&utm_content=01w0151k1100angaudall2312&wt_zmc=audall.Int.zabo.podcast.podcast_shownotes.x\" rel=\"noopener\" target=\"_blank\">Hier geht's zum Angebot</a>. </p>",
-    "date": "2026-11-28T15:04:41.000Z",
-    "url": "https://www.zeit.de/serie/wie-war-das-nochmal",
-    "image": "https://image.simplecastcdn.com/images/a285da86-7be8-4859-bbb0-60bbf28425fb/f57c3e5e-6f9d-47aa-90bc-0dec153dc682/3000x3000/wie-war-das-noch-mal.jpg?aid=rss_feed",
-    "audio": "https://zeitonline.simplecastaudio.com/4d384d00-4f76-41fc-ac1c-8ff9276a7999/episodes/afcf627e-8a6c-4b39-b3e0-cd69acc1f9d7/audio/128/default.mp3?aid=rss_feed&awCollectionId=4d384d00-4f76-41fc-ac1c-8ff9276a7999&awEpisodeId=afcf627e-8a6c-4b39-b3e0-cd69acc1f9d7&feed=DV4gq1zP",
-    "duration": "1 Std 11 Min",
-    "tags": [
-      "geschichte",
-      "zeitgeschichte",
-      "gesellschaft",
-      "bildung",
-      "zeit"
-    ],
-    "category": [
-      "Geschichte",
-      "Gesellschaft",
-      "Bildung"
     ],
     "language": "de"
   }

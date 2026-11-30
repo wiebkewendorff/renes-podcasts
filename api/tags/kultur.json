@@ -1,5 +1,185 @@
 [
   {
+    "id": "dlf-das-feature:7b2d9cfe-7265-5ad8-b833-24978459779c",
+    "source": "dlf-das-feature",
+    "sourceTitle": "Das Feature – Deutschlandfunk",
+    "type": "rss",
+    "title": "Der Überläufer aus Xinjiang - Wärter und Gefangener",
+    "summary": "Der eine war Polizist, der andere uigurischer Häftling. In Deutschland treffen sie aufeinander. Zwei Opfer des Systems? <br><br><strong>Das erwartet euch in dieser Folge: </strong><br><br>Als Polizist ist Zhang Yabo über ein Jahrzehnt Teil des chinesischen Unterdrückungsapparats, sieht in Gefängnissen Tod und Verzweiflung. Nach seiner Flucht wird aus dem Beamten ein Whistleblower. <br>Hebibulla Izchi hat im Gefängnis auf der anderen Seite der Gitter gestanden. Der uigurische Journalist hat als Gefangener in Xinjiang selbst Folter erlebt. In Deutschland treffen beide aufeinander. <br>Was bedeutet es für Izchi, wenn sich der Täter selbst als Opfer sieht? Ein Feature über eine ungewöhnliche Begegnung und die Frage, wie sich Schuld bemisst.<br><br><strong>Es kommen zu Wort: </strong><br><br>Adrian Zenz, Anthropolge der Victims of Communism Memorial Foundation <br>Gheyyur Kurban, Vorsitzender des Weltkongresses der Uiguren <br> <br>+++++ <br><br><strong>Hinweis: </strong>In diesem Podcast geht es um sexuellen Missbrauch sowie um körperliche Gewalt. <br><br>+++++ <br><br>Florian Guckelsberger lebt als freier Reporter in Berlin. Er arbeitet und recherchiert vor allem in Ländern der muslimisch geprägten Welt. Seine Arbeit wurde mehrfach ausgezeichnet, unter anderem mit dem Deutschen Reporter:innen-Preis. <br><br>Regie: Philippe Brühl <br>Redaktion/Dramaturgie: Christiane Habermalz <br>Ton und Technik: Jan Fraune <br>Deutschlandfunk 2026 <br><br>+++++ <br><br><strong>Mehr zum Thema in der Deutschlandfunk-App: </strong><br><br><a href=\"https://www.hoerspielundfeature.de/countdown-eines-verschwindens-100.html\" rel=\"noopener\" target=\"_blank\">Countdown eines Verschwindens – Wo ist Zhanargül Zhumatay? </a><br> <br>+++++ <br><br>Unser Podcast-Tipp:<br><a href=\"https://www.deutschlandfunk.de/doku-serie-100.html#abonnieren\" rel=\"noopener\" target=\"_blank\">Dlf Doku Serien</a><br><br>+++++<br><br>Wenn Euch <a href=\"https://www.deutschlandfunk.de/dlf-doku-100.html\" rel=\"noopener\" target=\"_blank\">Dlf Doku</a> gefällt, abonniert uns und empfehlt uns weiter. Feedback gerne an hoererservice@deutschlandradio.de</a>.<br><br>Noch mehr spannende Podcasts gibt‘s in der <a href=\"https://www.deutschlandfunk.de/apps-100.html\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>. Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
+    "date": "2026-11-30T19:05:00.000Z",
+    "url": "https://www.hoerspielundfeature.de/der-ueberlaeufer-aus-xinjiang-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/bd/d1/e3/47bdd1e3-8205-4374-a73a-da536a70bb03/bild-fuer-feature-waerter-und-gefangener-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/ein_waerter_und_ein_gefangener_der_ueberlaeufer_aus_dlf_20261130_2005_cc1f48ca.mp3?refId=das-feature-104",
+    "duration": "54 Min",
+    "tags": [
+      "feature",
+      "dokumentation",
+      "gesellschaft",
+      "kultur",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Gesellschaft",
+      "Kultur",
+      "Feature"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:78c41daa-19ba-545d-94ec-e6326f9ae80e",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wie gefährlich ist politische Satire heute? Comedian Muhsin Omurca im Gespräch",
+    "summary": "Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:35:00.000Z",
+    "url": "https://www.deutschlandfunk.de/wie-gefaehrlich-ist-politische-satire-heute-comedian-muhsin-omurca-im-gespraech-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/wie_gefaehrlich_ist_politische_satire_heute_comedian_muhsin_dlf_20261130_1535_634793ab.mp3?refId=kultur-heute-104",
+    "duration": "10 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:c482fdb0-0326-5ef9-81bb-aa57ee2735aa",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Karnevalswagen vor Gericht - Jacques Tillys Satire und das Moskauer Urteil",
+    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:28:20.000Z",
+    "url": "https://www.deutschlandfunk.de/karnevalswagen-vor-gericht-jacques-tillys-satire-und-das-moskauer-urteil-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/karnevalswagen_vor_gericht_jacques_tillys_satire_und_das_dlf_20261130_1528_20467811.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d4f8e52a-ceaf-5b26-a846-45e041144ca7",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Das Klassenfoto\" - Ausstellung im NS-Dokuzentrum München",
+    "summary": "Krone, Tobias www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:22:30.000Z",
+    "url": "https://www.deutschlandfunk.de/das-klassenfoto-ausstellung-im-ns-dokuzentrum-muenchen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/das_klassenfoto_ausstellung_im_ns_dokuzentrum_muenchen_dlf_20261130_1522_c244215a.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:714b993a-8361-550a-ae01-450466eb6057",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Positive Franco-Mythen - Spaniens Umgang mit seiner Geschichte. Georg Pichler",
+    "summary": "Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:12:00.000Z",
+    "url": "https://www.deutschlandfunk.de/positive-franco-mythen-spaniens-umgang-mit-seiner-geschichte-georg-pichler-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/positive_franco_mythen_spaniens_umgang_mit_seiner_geschichte_dlf_20261130_1512_594284f0.mp3?refId=kultur-heute-104",
+    "duration": "11 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-8554136845470505",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Spielt in \"Zwei an Weihnachten\" im ZDF-Herzkino: Schauspieler Merlin Rose",
+    "summary": "Merlin Rose war schon früh klar, dass er Schauspieler werden will. Sein Weg beginnt mit vielen kleinen Rollen auch in Kurzfilmen und führt ihn zunächst zum Fernsehen, wo er in Krimis, TV-Dramen und Komödien spielt - aber nicht nur das. Mittlerweile wandelt der 33-Jährige zwischen anspruchsvollem Arthouse-Kino und internationalen Serien-Großproduktionen. Auf dem Roten Sofa hingegen wird es mit Merlin Rose ganz romantisch. Wir blicken mit ihm auf den neuesten ZDF-Herzkino-Film \"Zwei an Weihnachten\", der von einer wechselhaften Liebesgeschichte erzählt.",
+    "date": "2026-11-29T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/spielt-in-zwei-an-weihnachten-im-zdf-herzkino-schauspieler-merlin-rose,audio-3626380.html",
+    "image": "https://images.ndr.de/image/6752eb77-c67d-4998-aa6e-4d3cb64a6e73/AAABoih5s9E/AAABnSStX0g/1x1-big/screenshot-269478.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1130/AU-20261130-0819-2800.mp3",
+    "duration": "41 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-corso:8c7f2bbf-f443-52fb-b29f-4110b7bc9154",
+    "source": "dlf-corso",
+    "sourceTitle": "Corso – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wechseln Sie zu unserem neuen Podcast \"Kultur aktuell\"!",
+    "summary": "Kulturthemen finden im Deutschlandfunk ein neues Zuhause.<br><br>Alles rund ums Thema Kultur finden Sie im neuen Podcast <a href=\"https://www.deutschlandfunk.de/kultur-aktuell-100.html\" rel=\"noopener\" target=\"_blank\">“Kultur aktuell”</a>. Die Sendung läuft immer montags bis freitags um 15.10 Uhr im Programm vom Deutschlandfunk. Immer dann erscheint auch eine neue Podcast-Folge. <br><br><br>Alle Infos zum neuen Deutschlandfunk-Programm gibt es hier: <a href=\"https://www.deutschlandfunk.de/mehr-deutschlandfunk-100.html\" rel=\"noopener\" target=\"_blank\">mehr.deutschlandfunk.de</a> <br><br>Bei Fragen zum Programm wenden Sie sich an den Hörerservice: hoererservice@deutschlandradio.de</a> <br>0221 - 345 18 31<br><br>Alle Podcasts und Sendungen vom Deutschlandfunk gibt es in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.",
+    "date": "2026-11-29T17:30:00.000Z",
+    "url": "https://www.deutschlandfunk.de/trailer-podcastfeed-eingestellt-corso-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/trailer_podcastfeed_eingestellt_corso_unger_dlf_20261130_0958_c126120c.mp3?refId=corso-104",
+    "duration": "1 Min",
+    "tags": [
+      "kultur",
+      "pop",
+      "kunst",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:03b6a3eb-33ed-55ad-af00-a8dd47b7f1d5",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -26,6 +206,161 @@
     "language": "de"
   },
   {
+    "id": "dlf-kultur-heute:1cb17217-eb30-5545-a2f9-fe90a4facde1",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kulturmeldungen 29.11.2026",
+    "summary": "Schäfer-Noske, Doris www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-29T16:56:03.000Z",
+    "url": "https://www.deutschlandfunk.de/kulturmeldungen-29-11-102.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/kulturmeldungen_29112026_dlf_20261129_1756_8f90bac3.mp3?refId=kultur-heute-104",
+    "duration": "3 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:98e6f654-1fc3-5826-9a2c-97e414f5409a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Schwarze Frauen und Shakespeare - Ausstellung in Washington DC",
+    "summary": "Raith, Anne www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-29T16:51:00.000Z",
+    "url": "https://www.deutschlandfunk.de/schwarze-frauen-und-shakespeare-ausstellung-in-washington-dc-104.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/schwarze_frauen_und_shakespeare_ausstellung_in_washington_dc_dlf_20261129_1751_bb8f8190.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:bc4a7a10-6eea-520d-b5d8-785ccf34e803",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Emilia Nudossi\" - Das Theater Magdeburg befragt Lessing",
+    "summary": "Spreng, Eberhard www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-29T16:45:38.000Z",
+    "url": "https://www.deutschlandfunk.de/emilia-nudossi-das-theater-magdeburg-befragt-lessing-100.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/emilia_nudossi_das_theater_magdeburg_befragt_lessing_dlf_20261129_1745_d48e6960.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:bb9e7e02-c5a8-5d82-9197-cd2dee4d45cc",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Sorgenkind Technik - \"Hoffmanns Erzählungen\" an der Kölner Oper",
+    "summary": "Keim, Stefan www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-29T16:40:25.000Z",
+    "url": "https://www.deutschlandfunk.de/sorgenkind-technik-hoffmanns-erzaehlungen-an-der-koelner-oper-100.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/sorgenkind_technik_hoffmanns_erzaehlungen_an_der_koelner_dlf_20261129_1740_e18d342d.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:efdc82f3-4227-5db4-be6a-72db0892b664",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Gemeinsame Sache - \"Kabale und Liebe\" in Berlin und Hamburg",
+    "summary": "Behrendt, Barbara www.deutschlandfunk.de, Kultur heute",
+    "date": "2026-11-29T16:30:30.000Z",
+    "url": "https://www.deutschlandfunk.de/gemeinsame-sache-kabale-und-liebe-in-berlin-und-hamburg-100.html",
+    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/gemeinsame_sache_kabale_und_liebe_in_berlin_und_hamburg_dlf_20261129_1735_698a3bc8.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-2763380652293441",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Schlittenhundesportlerin Marina Brutscher über ihr Siberian-Husky-Rudel",
+    "summary": "Ein Dorf am Fuße der Allgäuer Alpen ist die Heimat von Marina Brutscher. Dort lebt und trainiert die Schlittenhundesportlerin mit ihrer Familie und einem zehnköpfigen Siberian-Husky-Rudel. Vor Jahren entdeckte sie ihre tiefe Verbundenheit zu den nordischen Hunden, wagte den Einstieg in den professionellen Hundeschlittensport und fuhr gemeinsam mit ihren Tieren schnell zu nationalen wie internationalen Erfolgen. Heute gehört sie zum A-Kader der Deutschen Schlittenhunde-Nationalmannschaft. Aufs Rote Sofa bringt Marina Brutscher das autobiografisch gefärbte Buch \"Wilder Ruf\" mit.",
+    "date": "2026-11-28T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/schlittenhundesportlerin-marina-brutscher-ueber-ihr-siberian-husky-rudel,audio-3626378.html",
+    "image": "https://images.ndr.de/image/e597b60e-4504-496c-a11d-67f445f26683/AAABoiNMgNI/AAABnSStX0g/1x1-big/screenshot-269080.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1130/AU-20261130-0818-4900.mp3",
+    "duration": "43 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-das-feature:65229a67-c594-5446-a489-874561ae6d1b",
     "source": "dlf-das-feature",
     "sourceTitle": "Das Feature – Deutschlandfunk",
@@ -48,136 +383,6 @@
       "Gesellschaft",
       "Kultur",
       "Feature"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:61d6fb57-a57b-50ba-a675-c713042eb7cf",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kulturmeldungen 28.11.2026",
-    "summary": "Siniawski, Adalbert www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-28T16:57:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kulturmeldungen-28-11-102.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/kulturmeldungen_28112026_dlf_20261128_1757_242bcb7d.mp3?refId=kultur-heute-104",
-    "duration": "3 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:f0bb5769-2769-5d6e-95c1-726f468f21a8",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Der Meister und Margarita\" - Groteskes Moskau-Panorama am Theater Mannheim",
-    "summary": "Gampert, Christian www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-28T16:52:00.000Z",
-    "url": "https://www.deutschlandfunk.de/der-meister-und-margarita-groteskes-moskau-panorama-am-theater-mannheim-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/der_meister_und_margarita_groteskes_moskau_panorama_am_dlf_20261128_1752_8c310471.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:be850c09-b1a8-54e7-ba5d-948673aedf5e",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "War Oma Nazi? \"Die Zeit\"-Datenprojekt über Frauen in der NS-Diktatur",
-    "summary": "Luerweg, Susanne; Kramer, Nicole www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-28T16:41:00.000Z",
-    "url": "https://www.deutschlandfunk.de/war-oma-nazi-die-zeit-datenprojekt-ueber-frauen-in-der-ns-diktatur-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/war_oma_nazi_die_zeit_datenprojekt_ueber_frauen_in_der_ns_dlf_20261128_1741_ff304841.mp3?refId=kultur-heute-104",
-    "duration": "11 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:4b4f2ec4-e655-5a67-9246-53100af97c88",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Der Nussknacker\" - Berlin erneuert den Ballett-Klassiker",
-    "summary": "Nehring, Elisabeth www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-28T16:36:00.000Z",
-    "url": "https://www.deutschlandfunk.de/der-nussknacker-berlin-erneuert-den-ballett-klassiker-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/der_nussknacker_berlin_erneuert_den_ballett_klassiker_dlf_20261128_1736_a72f66f8.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:70bd2563-fa53-5995-8379-b93990b26dc9",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Labor des urbanen Gedächtnisses - Eröffnung des London Museum Smithfield",
-    "summary": "Pfister, Sandra www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-28T16:31:20.000Z",
-    "url": "https://www.deutschlandfunk.de/labor-des-urbanen-gedaechtnisses-eroeffnung-des-london-museum-smithfield-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/28/labor_des_urbanen_gedaechtnisses_eroeffnung_des_london_dlf_20261128_1731_da2ea2d9.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
     ],
     "language": "de"
   },
@@ -282,106 +487,27 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:7deb3949-d4cf-5d2b-8692-cf02d88cbcd8",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "id": "ndr-being-the-beatles:rnd0-3154058356695585",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
     "type": "rss",
-    "title": "Kulturmeldungen 27.11.2026",
-    "summary": "Hübert, Henning www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-27T16:56:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kulturmeldungen-27-11-102.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/27/kulturmeldungen_27112026_dlf_20261127_1756_3c127faa.mp3?refId=kultur-heute-104",
-    "duration": "3 Min",
+    "title": "Er begeistert an den großen Häusern der Musikwelt: Tenor Jonathan Tetelman",
+    "summary": "Wenn Jonathan Tetelman auf der Bühne steht, dann vereint er die kraftvolle Leidenschaft des Opernhelden mit der charismatischen Präsenz eines Filmstars. Bevor er in der Tenorlage seine wahre stimmliche Heimat fand, legte er zunächst eine klassische Gesangskarriere als Bariton hin. Heute werden seine Auftritte an den großen Häusern der Musikwelt von Publikum wie Kritik gefeiert. Beim Besuch auf dem Roten Sofa wird Jonathan Tetelman uns hören lassen, weshalb dies so ist.",
+    "date": "2026-11-27T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/er-begeistert-an-grossen-haeusern-der-musikwelt-tenor-jonathan-tetelman,audio-3626374.html",
+    "image": "https://images.ndr.de/image/93d7bad0-07e7-4b33-a631-57ab4b755ae1/AAABoh53rSs/AAABnSStX0g/1x1-big/screenshot-268804.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1130/AU-20261130-0818-0400.mp3",
+    "duration": "37 Min",
     "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
       "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
+      "60er"
     ],
     "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:3be311e1-c1c7-5cdd-bb7d-d48e4ef7c1e1",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wiederentdeckung im ZKM Karlsruhe: \"Hidden on Tape - Frühe Videokunst in Europa\"",
-    "summary": "Wetzel, Marie-Dominique www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-27T16:52:00.000Z",
-    "url": "https://www.deutschlandfunk.de/wiederentdeckung-im-zkm-karlsruhe-hidden-on-tape-fruehe-videokunst-in-europa-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/27/wiederentdeckung_im_zkm_karlsruhe_hidden_on_tape_fruehe_dlf_20261127_1752_d2153f7f.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:75609c04-b72e-508e-814a-b56a127fe333",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Catarina, oder Von der Schönheit, Faschisten zu töten",
-    "summary": "Leibold, Christoph www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-27T16:47:00.000Z",
-    "url": "https://www.deutschlandfunk.de/catarina-oder-von-der-schoenheit-faschisten-zu-toeten-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/27/catarina_oder_von_der_schoenheit_faschisten_zu_toeten_dlf_20261127_1747_77149f61.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:e6d8f39c-a9c7-5223-a4c3-9c8b31011498",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Freiräume\": Kunstmuseum Bonn zeigt Wandel und weiblichen Widerstand",
-    "summary": "Luerweg, Susanne www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-27T16:41:00.000Z",
-    "url": "https://www.deutschlandfunk.de/freiraeume-kunstmuseum-bonn-zeigt-wandel-und-weiblichen-widerstand-102.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/27/freiraeume_kunstmuseum_bonn_zeigt_wandel_und_weiblichen_dlf_20261127_1741_2813cd0a.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
+      "Musik",
+      "Geschichte"
     ],
     "language": "de"
   },
@@ -587,31 +713,6 @@
     "language": "de"
   },
   {
-    "id": "dlf-corso:bd819647-3737-5fb8-93c2-6f5d7af07b2a",
-    "source": "dlf-corso",
-    "sourceTitle": "Corso – Deutschlandfunk",
-    "type": "rss",
-    "title": "Shecurity - Weibliche Sicherheitskräfte für bessere Konzerterlebnisse?",
-    "summary": "Reimann, Christoph www.deutschlandfunk.de, Corso",
-    "date": "2026-11-25T14:15:45.000Z",
-    "url": "https://www.deutschlandfunk.de/shecurity-weibliche-sicherheitskraefte-fuer-bessere-konzerterlebnisse-100.html",
-    "image": "https://bilder.deutschlandfunk.de/e9/1c/6c/61/e91c6c61-b4e5-43fa-9558-cac7a2e4f05a/corso-102-768x768.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/25/shecurity_weibliche_sicherheitskraefte_fuer_bessere_dlf_20261125_1515_6f2f6d28.mp3?refId=corso-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "pop",
-      "kunst",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
     "id": "10-minuten-wissen-kunst:6b060454adf1e02d02e20729",
     "source": "10-minuten-wissen-kunst",
     "sourceTitle": "10 Minuten Wissen – Kunst",
@@ -685,81 +786,6 @@
       "Gesellschaft",
       "Kultur",
       "Feature"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-0709596897906779",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Schauspieler Maximilian Mundt im Talk mit Inka Schneider",
-    "summary": "Die Rolle des schüchternen Schülers, der zum mächtigen Drogenboss aufsteigt, machte Maximilian Mundt über Nacht weltbekannt. Denn die Netflix-Serie \"How to Sell Drugs Online (Fast)\" lief in 190 Ländern und gilt als eine der international erfolgreichsten deutschen Produktionen. Mit 18 gewann er den Deutschen Jugendfotopreis, inzwischen ist er als Regisseur, Drehbuchautor und Filmemacher tätig, ab und an modelt er auch. Auf dem Roten Sofa wird uns Maximilian Mundt vom Aufwachsen in Hamburg und seinem unverhofften Erfolg berichten - aber auch von seiner Leidenschaft fürs Basteln und Bauen.",
-    "date": "2026-11-23T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/schauspieler-maximilian-mundt-im-talk-mit-inka-schneider,audio-3614570.html",
-    "image": "https://images.ndr.de/image/9249bf47-e293-43d6-b292-013594095bf2/AAABogmtgnE/AAABnSStX0g/1x1-big/screenshot-266004.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1124/AU-20261124-0812-5400.mp3",
-    "duration": "39 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-9463748497572055",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Großstadtrevier-Schauspieler Enrique Fiß",
-    "summary": "Vor sechs Jahren verließ der Schauspieler Enrique Fiß die Bühne, um fortan im ARD \"Großstadtrevier\" seinen Dienst als Zivilermittler des Polizeikommissariats 14 zu versehen. Wir sprechen mit ihm über den 40. Geburtstag der Krimi-Kultserie, die im Januar mit einem neuen Spielfilm gekrönt wird. Außerdem wollen wir wissen, was es mit der ZDF-Sendung \"KRANK Berlin\" auf sich hat, in der er gegenwärtig zu sehen ist.",
-    "date": "2026-11-22T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/grossstadtrevier-schauspieler-enrique-fiss,audio-3611794.html",
-    "image": "https://images.ndr.de/image/449f81a3-f343-4e16-a62d-baa60a50d23a/AAABogRy2uM/AAABnSStX0g/1x1-big/screenshot-265692.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1122/AU-20261122-2137-5600.mp3",
-    "duration": "42 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-11691540664985856",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Schauspielerin Katharina Thalbach im Talk über \"Lieblingsmenschen\"",
-    "summary": "Mit markanter Stimme und ausdruckstarker Mimik besticht Katharina Thalbach seit Jahrzehnten auf der Bühne, im Film und auch im Fernsehen. Das Publikum verehrt die mittlerweile 72-jährige Schauspielerin und Regisseurin. Wie gut Katharina Thalbach das Wechselspiel zwischen Tragischem und Komödiantischem beherrscht, wird in ihrem neuen Kinofilm \"Lieblingsmenschen\" offenbar - der erzählt nach einer wahren Begebenheit die rührende Verbindung zwischen einer 101-Jährigen und einem jungen Geflüchteten.",
-    "date": "2026-11-21T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/schauspielerin-katharina-thalbach-im-talk-ueber-lieblingsmenschen,audio-3611792.html",
-    "image": "https://images.ndr.de/image/46f7ac0e-e8a2-4d43-9382-5441959acaf3/AAABof9VamE/AAABnSStX0g/1x1-big/screenshot-265210.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1122/AU-20261122-2137-1600.mp3",
-    "duration": "42 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
     ],
     "language": "de"
   },
@@ -1137,32 +1163,6 @@
     "image": "https://bilder.deutschlandfunk.de/d3/f6/71/62/d3f67162-945f-4b67-92a2-ab748d0e8b05/bild-fuer-trailer-unsterblich-die-klonpferde-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/10/01/trailer_unsterblich_die_klonpferde_dlf_20261001_2030_794654fe.mp3?refId=das-feature-104",
     "duration": "2 Min",
-    "tags": [
-      "feature",
-      "dokumentation",
-      "gesellschaft",
-      "kultur",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Gesellschaft",
-      "Kultur",
-      "Feature"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-das-feature:8e75ddb4-f7bb-5e7f-8d3c-80836fa95b64",
-    "source": "dlf-das-feature",
-    "sourceTitle": "Das Feature – Deutschlandfunk",
-    "type": "rss",
-    "title": "doku drops 17: places – jeden Monat neue Kurzdokus",
-    "summary": "Egal, wie weit entfernt wir von einem Ort sind – seine Energie, sein Rhythmus, seine ständige Transformation klingen in uns weiter. Neue doku drops reisen mit den Ohren nach Erbil (Autonome Region Kurdistan, Nordirak) und Lagos (Nigeria). <br><br><strong>Das erwartet euch in dieser Folge:</strong> <br><br><strong>(02:53) </strong><strong>Mesopotamian Garden</strong><br>Von Azadê Peşmen <br>Weite Landschaften, Gemeinschaft, Zusammensein – so sieht der Mesopotamische Garten für Azadê Peşmen aus. Unterbrochen vom unablässigen Sound der Drohnen in einem Krieg, der über die Köpfe der Menschen hinweg geführt wird.<br><br><strong>(16:42) </strong><strong>Beyond The Yellow Haze</strong><br>Von Emeka Ogboh<br>Von Ojuelegba in Lagos fahren die berühmten gelben Busse in alle Teile Nigerias – hier kehrt niemals Ruhe ein. Emeka Ogboh hat seine Klänge und ihre Energie aufgenommen. Und damit fängt die Transformation erst an. <br><br>+++++<br><br>doku drops ist das monatliche Magazin für kurzes dokumentarisches Audio: „Doku“. Und „drops“ steht für: süße Drops, saure Drops, Tropfen, die Wellen schlagen, Tränen der Freude, der Rührung oder der Wut, Mike drops, kleine Einheiten, die Teil eines größeren Ganzen sind. In der Nachfolge der Feature-Antenne stellen wir jeden Monat neue Kurzdokus vor: vielfältig, vielschichtig und mit viel Spaß produziert.<br><br>+++++<br><br><strong>Mehr zum Thema in der Deutschlandfunk-App</strong><br>Alle Folgen von doku drops gibt es <a href=\"https://www.hoerspielundfeature.de/doku-drops-overview-100.html\" rel=\"noopener\" target=\"_blank\">hier.</a> <br><a href=\"https://www.hoerspielundfeature.de/alle-beitraege-im-ueberblick-feature-antenne-100.html\" rel=\"noopener\" target=\"_blank\">Und hier sind alle Folgen der Feature-Antenne </a>(die Vorgängersendung von doku drops) <br><br>+++++<br><br>Zusammenstellung: Judith Geffert und Ingo Kottkamp<br>Moderation: Judith Geffert<br>Ton: Azadê Peşmen (Mesopotamian Garden), Ingo Kottkamp (Beyond The Yellow Haze), Judith Geffert (gesamte Folge)<br>Deutschlandfunk 2026<br><br>+++++ <br>Wenn Euch \"Dlf Doku\" gefällt, abonniert uns und empfehlt uns weiter. Feedback gerne an hoererservice@deutschlandfunk.de</a><br><br>Noch mehr spannende Podcasts gibt‘s in der <a href=\"https://www.deutschlandfunk.de/apps-100.html\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>. Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
-    "date": "2026-10-13T10:05:00.000Z",
-    "url": "https://www.hoerspielundfeature.de/doku-drops-17-places-100.html",
-    "image": "https://bilder.deutschlandfunk.de/5a/86/4c/da/5a864cda-6d1d-419b-8458-23c09b9d4629/fuer-doku-drops-17-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/07/doku_drops_17_places_drk_20261107_1805_c59f4c3c.mp3?refId=das-feature-104",
-    "duration": "28 Min",
     "tags": [
       "feature",
       "dokumentation",
