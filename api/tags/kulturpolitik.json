@@ -1,5 +1,213 @@
 [
   {
+    "id": "dlf-kultur-heute:b308f6ab-eab4-5567-96ed-37ef954c4f97",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Alle Jahre wieder oder doch innovativ: Popalben mit Weihnachtsmusik",
+    "summary": "Herbstreuth, Mike; Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-01T14:51:33.000Z",
+    "url": "https://www.deutschlandfunk.de/alle-jahre-wieder-oder-doch-innovativ-popalben-mit-weihnachtsmusik-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/01/alle_jahre_wieder_oder_doch_innovativ_popalben_mit_dlf_20261201_1551_784ffc43.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:628d774a-c68c-5ce5-9d8c-28add1487072",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wie erzählt man HIV in der Kunst? Simon Schultz zum Welt-Aids-Tag",
+    "summary": "Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-01T14:39:30.000Z",
+    "url": "https://www.deutschlandfunk.de/wie-erzaehlt-man-hiv-in-der-kunst-simon-schultz-zum-welt-aids-tag-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/01/wie_erzaehlt_man_hiv_in_der_kunst_simon_schultz_zum_welt_dlf_20261201_1539_284e6d0b.mp3?refId=kultur-heute-104",
+    "duration": "12 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:3f71a701-bb9f-5d58-84a7-b33a139f13e4",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Axel Schock: \"AIDS. Chronik einer Pandemie\". Suhrkamp Verlag",
+    "summary": "Meyer, Michael www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-01T14:33:00.000Z",
+    "url": "https://www.deutschlandfunk.de/axel-schock-aids-chronik-einer-pandemie-suhrkamp-verlag-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/01/axel_schock_aids_chronik_einer_pandemie_suhrkamp_verlag_dlf_20261201_1533_c84c2378.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:030d6a05-c542-5df5-947d-40f33035c14b",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Stimmungstest für die Oscars - Gotham Awards in New York verliehen",
+    "summary": "Reimann, Christoph www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-01T14:27:00.000Z",
+    "url": "https://www.deutschlandfunk.de/stimmungstest-fuer-die-oscars-gotham-awards-in-new-york-verliehen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/01/stimmungstest_fuer_die_oscars_gotham_awards_in_new_york_dlf_20261201_1527_6345aaae.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:396f4058-2c24-59c6-bbfd-66f58036a3b6",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Ein Jahr Schiedsgericht. Wie gut arbeitet der Nachfolger der Limbach Kommission",
+    "summary": "Seidel, Änne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-01T14:20:00.000Z",
+    "url": "https://www.deutschlandfunk.de/ein-jahr-schiedsgericht-wie-gut-arbeitet-der-nachfolger-der-limbach-kommission-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/01/ein_jahr_schiedsgericht_wie_gut_arbeitet_der_nachfolger_der_dlf_20261201_1520_094293b5.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:39cd07f8-ecd1-51ee-81b6-185c2d449f3d",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "NS-Vergangenheit – Ein neues Tool hilft bei der Familienforschung",
+    "summary": "Welche Rolle spielte meine Familie im Nationalsozialismus? Das kostenlose Angebot „SpureNSuche“ kann die Antwort liefern. Wie und warum die Recherche mehr als die Suche nach NSDAP-Mitgliedschaften bietet, erklärt Historiker Henning Borggräfe. Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-01T14:10:30.000Z",
+    "url": "https://www.deutschlandfunk.de/spurensuche-henning-borggraefe-zu-kostenlosem-recherchetool-des-ns-dok-koeln-100.html",
+    "image": "https://bilder.deutschlandfunk.de/7f/8f/9b/28/7f8f9b28-9ce2-49b0-ba1b-df451d10030e/nsdap-ortsgruppe-1933-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/01/spurensuche_henning_borggraefe_zu_kostenlosem_recherchetool_dlf_20261201_1510_8d3de5cf.mp3?refId=kultur-heute-104",
+    "duration": "9 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:df2c441f-3633-5193-8667-88e86415b30a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Anne Serre: \"Ein Leopardenhut\"",
+    "summary": "Fuchs, Undine www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:47:30.000Z",
+    "url": "https://www.deutschlandfunk.de/anne-serre-ein-leopardenhut-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/anne_serre_ein_leopardenhut_dlf_20261130_1547_8e4a9642.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:ef86d08f-16d0-5e0c-b423-3a0a55deab68",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Push the bean\" - Gebäuderücken als Gemeinschaftserlebnis",
+    "summary": "Plodroch, Ina www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-11-30T14:47:00.000Z",
+    "url": "https://www.deutschlandfunk.de/push-the-bean-gebaeuderuecken-als-gemeinschaftserlebnis-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/push_the_bean_gebaeuderuecken_als_gemeinschaftserlebnis_dlf_20261130_1547_254914fb.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:78c41daa-19ba-545d-94ec-e6326f9ae80e",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -37,214 +245,6 @@
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/karnevalswagen_vor_gericht_jacques_tillys_satire_und_das_dlf_20261130_1528_20467811.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:d4f8e52a-ceaf-5b26-a846-45e041144ca7",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Das Klassenfoto\" - Ausstellung im NS-Dokuzentrum München",
-    "summary": "Krone, Tobias www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-11-30T14:22:30.000Z",
-    "url": "https://www.deutschlandfunk.de/das-klassenfoto-ausstellung-im-ns-dokuzentrum-muenchen-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/das_klassenfoto_ausstellung_im_ns_dokuzentrum_muenchen_dlf_20261130_1522_c244215a.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:714b993a-8361-550a-ae01-450466eb6057",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Positive Franco-Mythen - Spaniens Umgang mit seiner Geschichte. Georg Pichler",
-    "summary": "Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-11-30T14:12:00.000Z",
-    "url": "https://www.deutschlandfunk.de/positive-franco-mythen-spaniens-umgang-mit-seiner-geschichte-georg-pichler-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/positive_franco_mythen_spaniens_umgang_mit_seiner_geschichte_dlf_20261130_1512_594284f0.mp3?refId=kultur-heute-104",
-    "duration": "11 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:03b6a3eb-33ed-55ad-af00-a8dd47b7f1d5",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Dieser Podcast heißt künftig \"Kultur aktuell”",
-    "summary": "Mehr vertiefen, mehr verbinden, mehr verstehen: Dieser Podcast entwickelt sich weiter.<br><br>“Kultur aktuell” läuft immer Montag bis Freitag um 15.10 Uhr im Programm vom Deutschlandfunk. Immer dann erscheint auch eine neue Podcast-Folge. <br><br>Alle Infos zum neuen Deutschlandfunk-Programm gibt es hier: <a href=\"https://www.deutschlandfunk.de/mehr-deutschlandfunk-100.html\" rel=\"noopener\" target=\"_blank\">mehr.deutschlandfunk.de</a> <br><br>Bei Fragen zum Programm wenden Sie sich an den Hörerservice: hoererservice@deutschlandradio.de</a> <br>0221 - 345 18 31<br><br>Alle Podcasts und Sendungen vom Deutschlandfunk gibt es in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.",
-    "date": "2026-11-29T17:00:00.000Z",
-    "url": "https://www.deutschlandfunk.de/trailer-podcastfeed-umbenannt-kultur-heute-102.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/trailer_podcastfeed_umbenannt_kultur_heute_dlf_20261130_1507_8c015d57.mp3?refId=kultur-heute-104",
-    "duration": "1 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:1cb17217-eb30-5545-a2f9-fe90a4facde1",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kulturmeldungen 29.11.2026",
-    "summary": "Schäfer-Noske, Doris www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-29T16:56:03.000Z",
-    "url": "https://www.deutschlandfunk.de/kulturmeldungen-29-11-102.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/kulturmeldungen_29112026_dlf_20261129_1756_8f90bac3.mp3?refId=kultur-heute-104",
-    "duration": "3 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:98e6f654-1fc3-5826-9a2c-97e414f5409a",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Schwarze Frauen und Shakespeare - Ausstellung in Washington DC",
-    "summary": "Raith, Anne www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-29T16:51:00.000Z",
-    "url": "https://www.deutschlandfunk.de/schwarze-frauen-und-shakespeare-ausstellung-in-washington-dc-104.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/schwarze_frauen_und_shakespeare_ausstellung_in_washington_dc_dlf_20261129_1751_bb8f8190.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:bc4a7a10-6eea-520d-b5d8-785ccf34e803",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Emilia Nudossi\" - Das Theater Magdeburg befragt Lessing",
-    "summary": "Spreng, Eberhard www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-29T16:45:38.000Z",
-    "url": "https://www.deutschlandfunk.de/emilia-nudossi-das-theater-magdeburg-befragt-lessing-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/emilia_nudossi_das_theater_magdeburg_befragt_lessing_dlf_20261129_1745_d48e6960.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:bb9e7e02-c5a8-5d82-9197-cd2dee4d45cc",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Sorgenkind Technik - \"Hoffmanns Erzählungen\" an der Kölner Oper",
-    "summary": "Keim, Stefan www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-29T16:40:25.000Z",
-    "url": "https://www.deutschlandfunk.de/sorgenkind-technik-hoffmanns-erzaehlungen-an-der-koelner-oper-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/sorgenkind_technik_hoffmanns_erzaehlungen_an_der_koelner_dlf_20261129_1740_e18d342d.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:efdc82f3-4227-5db4-be6a-72db0892b664",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Gemeinsame Sache - \"Kabale und Liebe\" in Berlin und Hamburg",
-    "summary": "Behrendt, Barbara www.deutschlandfunk.de, Kultur heute",
-    "date": "2026-11-29T16:30:30.000Z",
-    "url": "https://www.deutschlandfunk.de/gemeinsame-sache-kabale-und-liebe-in-berlin-und-hamburg-100.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/2b/FILE_a2b492ca7166500c6ef32d7a9e8618d7/kultur-heute-16x9-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/29/gemeinsame_sache_kabale_und_liebe_in_berlin_und_hamburg_dlf_20261129_1735_698a3bc8.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
     "tags": [
       "kultur",
       "theater",
