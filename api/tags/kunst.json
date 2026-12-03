@@ -1,5 +1,213 @@
 [
   {
+    "id": "dlf-kultur-heute:f21eb557-9fd1-54a7-a2be-6586a3cfffda",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Rassismus-Debatte - Flughafen streicht John Wayne aus dem Namen",
+    "summary": "Reimann, Christoph www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-02T14:50:00.000Z",
+    "url": "https://www.deutschlandfunk.de/rassismus-debatte-flughafen-streicht-john-wayne-aus-dem-namen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/02/rassismus_debatte_flughafen_streicht_john_wayne_aus_dem_dlf_20261202_1550_6e6c745d.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:58b12dd8-8301-5ed4-97cf-fb89f9b9115f",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"SurFace. ÜBER HAUT\" - Grafische Kunst im Frankfurter Städel Museum",
+    "summary": "Reinhardt, Anja www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-02T14:43:00.000Z",
+    "url": "https://www.deutschlandfunk.de/surface-ueber-haut-grafische-kunst-im-frankfurter-staedel-museum-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/02/surface_ueber_haut_grafische_kunst_im_frankfurter_staedel_dlf_20261202_1543_e06737f3.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:2170d0a5-5592-5866-8364-07584384b5c2",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Nicht weit von hier\" - Der neue Roman von Kira Jarmysch",
+    "summary": "Mengeringhaus, Maximilian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-02T14:39:00.000Z",
+    "url": "https://www.deutschlandfunk.de/nicht-weit-von-hier-der-neue-roman-von-kira-jarmysch-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/02/nicht_weit_von_hier_der_neue_roman_von_kira_jarmysch_dlf_20261202_1539_e164063a.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:9be9e94b-ed21-50f3-b6c4-71e3ef6e09a0",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Gaming für Democrazy? Johanna Pirker über das Demokratiepotential in Games",
+    "summary": "Plodroch, Ina www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-02T14:30:00.000Z",
+    "url": "https://www.deutschlandfunk.de/gaming-fuer-democrazy-johanna-pirker-ueber-das-demokratiepotential-in-games-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/02/gaming_fuer_democrazy_johanna_pirker_ueber_das_dlf_20261202_1530_286251f3.mp3?refId=kultur-heute-104",
+    "duration": "9 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:7401ff56-39a8-56c2-88c7-97b4bd0efb09",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Die Top 3 Games des Jahres und ihr Demokratiepotenzial",
+    "summary": "Terschüren, Hagen www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-02T14:25:00.000Z",
+    "url": "https://www.deutschlandfunk.de/die-top-3-games-des-jahres-und-ihr-demokratiepotenzial-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/02/die_top_3_games_des_jahres_und_ihr_demokratiepotenzial_dlf_20261202_1525_b460674c.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:04457118-f910-5f56-b9d3-7a073eacdefc",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Ganove und Gentleman - Der Schauspieler Michael Caine ist tot",
+    "summary": "Albrecht, Jörg www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-02T14:19:00.000Z",
+    "url": "https://www.deutschlandfunk.de/ganove-und-gentleman-der-schauspieler-michael-caine-ist-tot-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/02/ganove_und_gentleman_der_schauspieler_michael_caine_ist_tot_dlf_20261202_1519_ad5cea62.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d241a2ea-9fea-54ed-8d80-dd0d3a1828c8",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Ford ist fort - Kabarettist Jürgen Becker über 100 Jahre Autobau in Köln",
+    "summary": "Plodroch, Ina www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-02T14:11:00.000Z",
+    "url": "https://www.deutschlandfunk.de/ford-ist-fort-kabarettist-juergen-becker-ueber-100-jahre-autobau-in-koeln-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/02/ford_ist_fort_kabarettist_juergen_becker_ueber_100_jahre_dlf_20261202_1511_a95a6bd0.mp3?refId=kultur-heute-104",
+    "duration": "8 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeit-augen-zu:b7c81b33-bf63-4ded-b1c4-750da8a62194",
+    "source": "zeit-augen-zu",
+    "sourceTitle": "Augen zu – DIE ZEIT",
+    "type": "rss",
+    "title": "Correggio – oder: Wie erotisch darf es im Himmel sein?",
+    "summary": "<p>Es gab schon einmal eine Zeit, da war Correggio genauso berühmt wie Raffael – der sächsische Kurfürst August III. gab 1745 so viel Geld für vier seiner Gemälde aus, dass er fast die Staatsfinanzen ruinierte und kein Geld fürs Militär übrig hatte. Die Konsequenz: Sachsen wurde schon wenig später von den Preußen überrannt. Aber die Correggio-Gemälde, die er dem finanziell klammen Herzog von Modena abgekauft hatte, hängen bis heute in Dresden. Sie sind gerade Mittelpunkt einer spektakulären Ausstellung in den Staatlichen Museen, zu der Besucher aus ganz Deutschland anreisen. Anlass für Florian Illies und Giovanni di Lorenzo, diesem Künstler den aktuellen Podcast »Augen zu« zu widmen.</p><p>Für die Menschen, die seine Bilder sehen, gilt allerdings immer das umgekehrte Motto: Augen auf! Denn schon seine Zeitgenossen konnten nicht fassen, wie dieser Maler, der nie die Gegend um Modena und Parma verließ, eine so neuartige Weise erfinden konnte, die menschliche Haut zu malen. »Berührend menschlich« nannte das Goethe, und so heißt jetzt auch die Ausstellung in Dresden, die Correggio endlich zurück ins Zentrum der Aufmerksamkeit bringt. Die besondere Weichheit im Malen der Körper galt für jeden einzelnen Dargestellten – ganz gleich, ob es ein Stifter war, ein Heiliger, eine Figur der griechischen Mythologie oder gar Maria. Alle seine Figuren strahlen auch große Sinnlichkeit aus – wie bei keinem anderen Maler der Renaissance sind hier Erotik und Frömmigkeit gleichzeitig denkbar.<br><br>Für die Dezember-Folge von »Augen zu« begeben sich Florian Illies und Giovanni di Lorenzo auf seine biografischen Spuren und erzählen von der Schönheit seiner Werke.<br><br>Lob, Kritik, Anmerkungen? Schreiben Sie uns gern an augenzu@zeit.de</a>.</p>\n<p><p><a href=\"https://cmk.zeit.de/cms/articles/15599/anzeige/podcast-werbepartnerinnen/hier-gibt-s-weitere-infos-zu-den-angeboten-unserer-werbepartner-innen\" rel=\"noopener\" target=\"_blank\"><strong>[ANZEIGE] Mehr über die Angebote unserer Werbepartnerinnen und -partner finden Sie HIER</strong></a><strong>.</strong></p><p><strong>[ANZEIGE] </strong>Mehr hören? Dann testen Sie unser <strong>Podcast-Abo</strong> mit Zugriff auf alle Dokupodcasts und unser Podcast-Archiv. <a href=\"https://premium.zeit.de/bestellung/4000032#start\" rel=\"noopener\" target=\"_blank\">Jetzt 4 Wochen kostenlos testen</a>. Und falls Sie uns nicht nur hören, sondern auch lesen möchten, testen Sie jetzt <strong>4 Wochen kostenlos DIE ZEIT</strong>. <a href=\"https://abo.zeit.de/podcast/?icode=01w0151k1100angaudall2312&utm_medium=audio&utm_source=podcast&utm_campaign=podcast_shownotes&utm_content=01w0151k1100angaudall2312&wt_zmc=audall.Int.zabo.podcast.podcast_shownotes.x\" rel=\"noopener\" target=\"_blank\">Hier geht's zum Angebot</a>. </p>",
+    "date": "2026-12-02T04:55:00.000Z",
+    "url": "https://www.zeit.de/serie/augen-zu",
+    "image": "https://image.simplecastcdn.com/images/a285da86-7be8-4859-bbb0-60bbf28425fb/8cca0166-1068-4682-8268-789474867bfa/3000x3000/augen-zu.jpg?aid=rss_feed",
+    "audio": "https://zeitonline.simplecastaudio.com/75dec84d-31b9-4521-816d-0bf379b39af5/episodes/e672590f-ff0c-4a43-a944-750135101bfe/audio/128/default.mp3?aid=rss_feed&awCollectionId=75dec84d-31b9-4521-816d-0bf379b39af5&awEpisodeId=e672590f-ff0c-4a43-a944-750135101bfe&feed=b1Qn2k9W",
+    "duration": "38 Min",
+    "tags": [
+      "kunst",
+      "kunstgeschichte",
+      "kultur",
+      "zeit",
+      "bildung"
+    ],
+    "category": [
+      "Kunst",
+      "Kultur",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "10-minuten-wissen-kunst:6b0f4289a251010def64e12e",
     "source": "10-minuten-wissen-kunst",
     "sourceTitle": "10 Minuten Wissen – Kunst",
@@ -88,188 +296,6 @@
     "url": "https://www.deutschlandfunk.de/axel-schock-aids-chronik-einer-pandemie-suhrkamp-verlag-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/01/axel_schock_aids_chronik_einer_pandemie_suhrkamp_verlag_dlf_20261201_1533_c84c2378.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:030d6a05-c542-5df5-947d-40f33035c14b",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Stimmungstest für die Oscars - Gotham Awards in New York verliehen",
-    "summary": "Reimann, Christoph www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-01T14:27:00.000Z",
-    "url": "https://www.deutschlandfunk.de/stimmungstest-fuer-die-oscars-gotham-awards-in-new-york-verliehen-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/01/stimmungstest_fuer_die_oscars_gotham_awards_in_new_york_dlf_20261201_1527_6345aaae.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:396f4058-2c24-59c6-bbfd-66f58036a3b6",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Ein Jahr Schiedsgericht. Wie gut arbeitet der Nachfolger der Limbach Kommission",
-    "summary": "Seidel, Änne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-01T14:20:00.000Z",
-    "url": "https://www.deutschlandfunk.de/ein-jahr-schiedsgericht-wie-gut-arbeitet-der-nachfolger-der-limbach-kommission-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/01/ein_jahr_schiedsgericht_wie_gut_arbeitet_der_nachfolger_der_dlf_20261201_1520_094293b5.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:39cd07f8-ecd1-51ee-81b6-185c2d449f3d",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "NS-Vergangenheit – Ein neues Tool hilft bei der Familienforschung",
-    "summary": "Welche Rolle spielte meine Familie im Nationalsozialismus? Das kostenlose Angebot „SpureNSuche“ kann die Antwort liefern. Wie und warum die Recherche mehr als die Suche nach NSDAP-Mitgliedschaften bietet, erklärt Historiker Henning Borggräfe. Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-01T14:10:30.000Z",
-    "url": "https://www.deutschlandfunk.de/spurensuche-henning-borggraefe-zu-kostenlosem-recherchetool-des-ns-dok-koeln-100.html",
-    "image": "https://bilder.deutschlandfunk.de/7f/8f/9b/28/7f8f9b28-9ce2-49b0-ba1b-df451d10030e/nsdap-ortsgruppe-1933-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/01/spurensuche_henning_borggraefe_zu_kostenlosem_recherchetool_dlf_20261201_1510_8d3de5cf.mp3?refId=kultur-heute-104",
-    "duration": "9 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:df2c441f-3633-5193-8667-88e86415b30a",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Anne Serre: \"Ein Leopardenhut\"",
-    "summary": "Fuchs, Undine www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-11-30T14:47:30.000Z",
-    "url": "https://www.deutschlandfunk.de/anne-serre-ein-leopardenhut-102.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/anne_serre_ein_leopardenhut_dlf_20261130_1547_8e4a9642.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:ef86d08f-16d0-5e0c-b423-3a0a55deab68",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Push the bean\" - Gebäuderücken als Gemeinschaftserlebnis",
-    "summary": "Plodroch, Ina www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-11-30T14:47:00.000Z",
-    "url": "https://www.deutschlandfunk.de/push-the-bean-gebaeuderuecken-als-gemeinschaftserlebnis-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/push_the_bean_gebaeuderuecken_als_gemeinschaftserlebnis_dlf_20261130_1547_254914fb.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:78c41daa-19ba-545d-94ec-e6326f9ae80e",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wie gefährlich ist politische Satire heute? Comedian Muhsin Omurca im Gespräch",
-    "summary": "Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-11-30T14:35:00.000Z",
-    "url": "https://www.deutschlandfunk.de/wie-gefaehrlich-ist-politische-satire-heute-comedian-muhsin-omurca-im-gespraech-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/wie_gefaehrlich_ist_politische_satire_heute_comedian_muhsin_dlf_20261130_1535_634793ab.mp3?refId=kultur-heute-104",
-    "duration": "10 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:c482fdb0-0326-5ef9-81bb-aa57ee2735aa",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Karnevalswagen vor Gericht - Jacques Tillys Satire und das Moskauer Urteil",
-    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-11-30T14:28:20.000Z",
-    "url": "https://www.deutschlandfunk.de/karnevalswagen-vor-gericht-jacques-tillys-satire-und-das-moskauer-urteil-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/11/30/karnevalswagen_vor_gericht_jacques_tillys_satire_und_das_dlf_20261130_1528_20467811.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
     "tags": [
       "kultur",
@@ -658,32 +684,6 @@
     "category": [
       "Kunst",
       "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeit-augen-zu:24f28d85-5951-46da-96e2-3578e3a92680",
-    "source": "zeit-augen-zu",
-    "sourceTitle": "Augen zu – DIE ZEIT",
-    "type": "rss",
-    "title": "Lovis Corinth: Körper malen, bis sie leben",
-    "summary": "<p>Um ihn herum entstanden alle Strömungen der modernen Kunst – der Impressionismus in Frankreich, dann der Symbolismus in Deutschland, der Expressionismus, der Kubismus, die Abstraktion –, Lovis Corinth aber blieb sich treu, seinem farbstarken Realismus, den schon die Zeitgenossen nicht einordnen konnten und der ihn zu einem großen Solitär der deutschen Kunst am Anfang des 20. Jahrhunderts macht. Am bedeutendsten sind seine Menschendarstellungen – zum einen ab 1901 die Gemälde seiner Frau Charlotte, selbst eine große Malerin, die er wieder und wieder zeigt, meist nackt oder halb bekleidet. Und daneben Corinth selbst – als zweifelnder Maler oder als betrunkener Bacchus. In der neuesten Ausgabe des Podcasts »Augen zu« widmen sich <a href=\"https://www.zeit.de/autoren/I/Florian_Illies/index.xml\" rel=\"noopener\" target=\"_blank\">Florian Illies</a> und <a href=\"https://www.zeit.de/autoren/L/Giovanni_di_Lorenzo/index.xml\" rel=\"noopener\" target=\"_blank\">Giovanni di Lorenzo</a> dieser besonderen Ehe, die zu sehr viel besonderer Kunst führte.</p><p>Sie sprechen über die Vorwürfe gegen Corinth, seine Malerei sei zu fleischlich, über seine Vorbilder Rubens und Jordaens und seine Ausbildung in Paris und München. Zwei besondere Bilder stehen dann im Mittelpunkt des Gesprächs: »Salome« und das »Große Martyrium«, zwei biblische Darstellungen, die die scheinbar ferne Geschichte mit größter Drastik in die Gegenwart holen. Nach einem Schlaganfall 1911 verändert sich Corinths Stil. Ab 1918 widmet er sich mit besonderer Beharrlichkeit der wilden Natur am bayerischen Walchensee, die er in zahlreichen Aquarellen und Gemälden in einen farbigen Fiebertraum verwandelt.</p><p>In der Berlinischen Galerie ermöglicht gerade eine große Überblicksausstellung, Lovis Corinth als die große deutsche Malerfigur an der Schwelle vom 19. zum 20. Jahrhundert kennenzulernen.</p><p>Lob, Kritik, Anmerkungen? Schreiben Sie uns gern an <strong> augenzu@zeit.de </strong></a>.</p>\n<p><p><a href=\"https://cmk.zeit.de/cms/articles/15599/anzeige/podcast-werbepartnerinnen/hier-gibt-s-weitere-infos-zu-den-angeboten-unserer-werbepartner-innen\" rel=\"noopener\" target=\"_blank\"><strong>[ANZEIGE] Mehr über die Angebote unserer Werbepartnerinnen und -partner finden Sie HIER</strong></a><strong>.</strong></p><p><strong>[ANZEIGE] </strong>Mehr hören? Dann testen Sie unser <strong>Podcast-Abo</strong> mit Zugriff auf alle Dokupodcasts und unser Podcast-Archiv. <a href=\"https://premium.zeit.de/bestellung/4000032#start\" rel=\"noopener\" target=\"_blank\">Jetzt 4 Wochen kostenlos testen</a>. Und falls Sie uns nicht nur hören, sondern auch lesen möchten, testen Sie jetzt <strong>4 Wochen kostenlos DIE ZEIT</strong>. <a href=\"https://abo.zeit.de/podcast/?icode=01w0151k1100angaudall2312&utm_medium=audio&utm_source=podcast&utm_campaign=podcast_shownotes&utm_content=01w0151k1100angaudall2312&wt_zmc=audall.Int.zabo.podcast.podcast_shownotes.x\" rel=\"noopener\" target=\"_blank\">Hier geht's zum Angebot</a>. </p>",
-    "date": "2026-11-04T04:55:00.000Z",
-    "url": "https://www.zeit.de/serie/augen-zu",
-    "image": "https://image.simplecastcdn.com/images/a285da86-7be8-4859-bbb0-60bbf28425fb/8cca0166-1068-4682-8268-789474867bfa/3000x3000/augen-zu.jpg?aid=rss_feed",
-    "audio": "https://zeitonline.simplecastaudio.com/75dec84d-31b9-4521-816d-0bf379b39af5/episodes/62ee63cd-6100-4fb0-b5c8-509ed8784b8d/audio/128/default.mp3?aid=rss_feed&awCollectionId=75dec84d-31b9-4521-816d-0bf379b39af5&awEpisodeId=62ee63cd-6100-4fb0-b5c8-509ed8784b8d&feed=b1Qn2k9W",
-    "duration": "38 Min",
-    "tags": [
-      "kunst",
-      "kunstgeschichte",
-      "kultur",
-      "zeit",
-      "bildung"
-    ],
-    "category": [
-      "Kunst",
-      "Kultur",
       "Bildung"
     ],
     "language": "de"
