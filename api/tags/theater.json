@@ -1,5 +1,135 @@
 [
   {
+    "id": "dlf-kultur-heute:d1cb4740-0d00-5318-ad9e-d0ce90546125",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Schluss mit Blackfacing - Mailänder Scala verzichtet auf Schminke für Otello",
+    "summary": "Allroggen, Antje www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-03T14:53:00.000Z",
+    "url": "https://www.deutschlandfunk.de/schluss-mit-blackfacing-mailaender-scala-verzichtet-auf-schminke-fuer-otello-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/schluss_mit_blackfacing_mailaender_scala_verzichtet_auf_dlf_20261203_1553_b5982dfb.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:dd0b5d76-b148-51ef-95b2-155cfc53f930",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Design für Alle” - Objekte für Menschen mit Einschränkungen in München",
+    "summary": "Plodroch, Ina; Fuchs, Caroline; Petry, Frauke www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-03T14:43:00.000Z",
+    "url": "https://www.deutschlandfunk.de/design-fuer-alle-objekte-fuer-menschen-mit-einschraenkungen-in-muenchen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/design_fuer_alle_objekte_fuer_menschen_mit_einschraenkungen_dlf_20261203_1543_e3900d46.mp3?refId=kultur-heute-104",
+    "duration": "8 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:4b08c4d8-8844-5c6b-8b94-7abd954e59c3",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Delphine Horvilleur: \"Sermons sous les décombres\" - Predigten unter Trümmern",
+    "summary": "Krause, Suzanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-03T14:36:00.000Z",
+    "url": "https://www.deutschlandfunk.de/delphine-horvilleur-sermons-sous-les-d-combres-predigten-unter-truemmern-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/delphine_horvilleur_sermons_sous_les_decombres_predigten_dlf_20261203_1536_fd8b3d6a.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:158ef1ee-b1d4-5d5d-b492-103daa64617c",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kritische Stimme: Nachruf auf den israelischen Historiker Moshe Zimmermann",
+    "summary": "Engelbrecht, Sebastian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-03T14:30:00.000Z",
+    "url": "https://www.deutschlandfunk.de/kritische-stimme-nachruf-auf-den-israelischen-historiker-moshe-zimmermann-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/kritische_stimme_nachruf_auf_den_israelischen_historiker_dlf_20261203_1530_9788cfcf.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:bcc6918f-fdbb-552a-a518-fd5f6dc43b36",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Film „You Can See Everything“ - Wer manipuliert hier eigentlich wen?",
+    "summary": "Mit dem Unternehmen Theranos täuschte Elizabeth Holmes alle. In „You Can See Everything“ trifft die verurteilte Betrügerin auf den Comedian Nathan Fielder. In dem Duell der Inszenierungen verschwimmen die Grenzen zwischen Dokumentation und Fiktion. Nicodemus, Katja; Burg, Susanne; Raith, Anne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-03T14:15:00.000Z",
+    "url": "https://www.deutschlandfunk.de/filmstart-you-can-see-everything-100.html",
+    "image": "https://bilder.deutschlandfunk.de/a4/5f/04/37/a45f0437-2800-4844-a958-6ad90306e6b1/holmes-fielder-you-can-see-everything-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/filmstart_you_can_see_everything_dlf_20261203_1515_27852dc6.mp3?refId=kultur-heute-104",
+    "duration": "16 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:f21eb557-9fd1-54a7-a2be-6586a3cfffda",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -115,136 +245,6 @@
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/02/die_top_3_games_des_jahres_und_ihr_demokratiepotenzial_dlf_20261202_1525_b460674c.mp3?refId=kultur-heute-104",
     "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:04457118-f910-5f56-b9d3-7a073eacdefc",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Ganove und Gentleman - Der Schauspieler Michael Caine ist tot",
-    "summary": "Albrecht, Jörg www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-02T14:19:00.000Z",
-    "url": "https://www.deutschlandfunk.de/ganove-und-gentleman-der-schauspieler-michael-caine-ist-tot-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/02/ganove_und_gentleman_der_schauspieler_michael_caine_ist_tot_dlf_20261202_1519_ad5cea62.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:d241a2ea-9fea-54ed-8d80-dd0d3a1828c8",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Ford ist fort - Kabarettist Jürgen Becker über 100 Jahre Autobau in Köln",
-    "summary": "Plodroch, Ina www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-02T14:11:00.000Z",
-    "url": "https://www.deutschlandfunk.de/ford-ist-fort-kabarettist-juergen-becker-ueber-100-jahre-autobau-in-koeln-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/02/ford_ist_fort_kabarettist_juergen_becker_ueber_100_jahre_dlf_20261202_1511_a95a6bd0.mp3?refId=kultur-heute-104",
-    "duration": "8 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:b308f6ab-eab4-5567-96ed-37ef954c4f97",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Alle Jahre wieder oder doch innovativ: Popalben mit Weihnachtsmusik",
-    "summary": "Herbstreuth, Mike; Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-01T14:51:33.000Z",
-    "url": "https://www.deutschlandfunk.de/alle-jahre-wieder-oder-doch-innovativ-popalben-mit-weihnachtsmusik-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/01/alle_jahre_wieder_oder_doch_innovativ_popalben_mit_dlf_20261201_1551_784ffc43.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:628d774a-c68c-5ce5-9d8c-28add1487072",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wie erzählt man HIV in der Kunst? Simon Schultz zum Welt-Aids-Tag",
-    "summary": "Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-01T14:39:30.000Z",
-    "url": "https://www.deutschlandfunk.de/wie-erzaehlt-man-hiv-in-der-kunst-simon-schultz-zum-welt-aids-tag-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/01/wie_erzaehlt_man_hiv_in_der_kunst_simon_schultz_zum_welt_dlf_20261201_1539_284e6d0b.mp3?refId=kultur-heute-104",
-    "duration": "12 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:3f71a701-bb9f-5d58-84a7-b33a139f13e4",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Axel Schock: \"AIDS. Chronik einer Pandemie\". Suhrkamp Verlag",
-    "summary": "Meyer, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-01T14:33:00.000Z",
-    "url": "https://www.deutschlandfunk.de/axel-schock-aids-chronik-einer-pandemie-suhrkamp-verlag-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/01/axel_schock_aids_chronik_einer_pandemie_suhrkamp_verlag_dlf_20261201_1533_c84c2378.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
     "tags": [
       "kultur",
       "theater",

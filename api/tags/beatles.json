@@ -1,5 +1,30 @@
 [
   {
+    "id": "ndr-being-the-beatles:rnd0-7524298500808663",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Blickt auf eine einzigartige Karriere zurück: Box-Weltmeisterin Regina Halmich",
+    "summary": "Zu den großen Erfolgen Regina Halmichs zählt auch, dass sie das Patriarchat im Boxen gehörig aufgemischt hat. Die Sportlerin blickt auf eine einzigartige Karriere zurück, die mit Judo, Karate sowie Kick- und Thaiboxen begann - bis sie schließlich zum Faustkampf kam. Zu ihrem 50. Geburtstag hat Regina Halmich nun ihre Herausforderungen, Triumphe und Rückschläge in der Autobiografie \"Herrin der Ringe\" zusammengefasst. Auf dem Roten Sofa wollen wir von ihr wissen, ob sich der Schmerz gelohnt hat.",
+    "date": "2026-12-03T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/blickt-auf-eine-einzigartige-karriere-zurueck-box-weltmeisterin-regina-halmich,audio-3635178.html",
+    "image": "https://images.ndr.de/image/1e1d98f0-cea2-4265-a7aa-f899433fd18a/AAABoj1e3yg/AAABnSStX0g/1x1-big/screenshot-271874.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1203/AU-20261203-2104-0900.mp3",
+    "duration": "38 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
     "id": "ndr-being-the-beatles:rnd0-3698389725578527",
     "source": "ndr-being-the-beatles",
     "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
@@ -111,31 +136,6 @@
     "image": "https://images.ndr.de/image/e597b60e-4504-496c-a11d-67f445f26683/AAABoiNMgNI/AAABnSStX0g/1x1-big/screenshot-269080.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1130/AU-20261130-0818-4900.mp3",
     "duration": "43 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-3154058356695585",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Er begeistert an den großen Häusern der Musikwelt: Tenor Jonathan Tetelman",
-    "summary": "Wenn Jonathan Tetelman auf der Bühne steht, dann vereint er die kraftvolle Leidenschaft des Opernhelden mit der charismatischen Präsenz eines Filmstars. Bevor er in der Tenorlage seine wahre stimmliche Heimat fand, legte er zunächst eine klassische Gesangskarriere als Bariton hin. Heute werden seine Auftritte an den großen Häusern der Musikwelt von Publikum wie Kritik gefeiert. Beim Besuch auf dem Roten Sofa wird Jonathan Tetelman uns hören lassen, weshalb dies so ist.",
-    "date": "2026-11-27T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/er-begeistert-an-grossen-haeusern-der-musikwelt-tenor-jonathan-tetelman,audio-3626374.html",
-    "image": "https://images.ndr.de/image/93d7bad0-07e7-4b33-a631-57ab4b755ae1/AAABoh53rSs/AAABnSStX0g/1x1-big/screenshot-268804.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1130/AU-20261130-0818-0400.mp3",
-    "duration": "37 Min",
     "tags": [
       "beatles",
       "popgeschichte",
