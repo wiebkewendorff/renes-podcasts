@@ -1,5 +1,32 @@
 [
   {
+    "id": "dlf-zeitzeugen-im-gespraech:a19ee3dd-dddf-55d1-9e90-b41aec02c6b0",
+    "source": "dlf-zeitzeugen-im-gespraech",
+    "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
+    "type": "rss",
+    "title": "Höhenbergsteigerin Billi Bierling: \"Der Gipfel ist das Tüpfelchen auf dem i\"",
+    "summary": "Baetz, Brigitte www.deutschlandfunk.de, Köpfe",
+    "date": "2026-12-05T10:05:00.000Z",
+    "url": "https://www.deutschlandfunk.de/hoehenbergsteigerin-billi-bierling-der-gipfel-ist-das-tuepfelchen-auf-dem-i-100.html",
+    "image": "https://bilder.deutschlandfunk.de/a5/5b/41/71/a55b4171-1939-461b-959a-a39f6e415b04/koepfe-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/05/hoehenbergsteigerin_billi_bierling_der_gipfel_ist_das_dlf_20261205_1105_a300b8b8.mp3?refId=zeitzeugen-im-gespraech-102",
+    "duration": "55 Min",
+    "tags": [
+      "zeitzeugen",
+      "geschichte",
+      "biografie",
+      "interview",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Geschichte",
+      "Gesellschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-zeitzeugen-im-gespraech:4feab688-0ada-5abb-b32b-244ff3892503",
     "source": "dlf-zeitzeugen-im-gespraech",
     "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
@@ -172,33 +199,6 @@
     "url": "https://www.deutschlandfunk.de/jonas-panning-im-gespraech-mit-peer-steinbrueck-ehm-ministerpraesident-nrw-100.html",
     "image": "https://bilder.deutschlandfunk.de/f9/b0/69/1e/f9b0691e-80a8-43ed-b3b8-36cf089e840b/peer-steinbrueck-spd-102-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/06/25/jonas_panning_im_gespraech_mit_peer_steinbrueck_ehm_dlf_20260625_1915_a73a7fc2.mp3?refId=zeitzeugen-im-gespraech-102",
-    "duration": "55 Min",
-    "tags": [
-      "zeitzeugen",
-      "geschichte",
-      "biografie",
-      "interview",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Geschichte",
-      "Gesellschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-zeitzeugen-im-gespraech:https-podcast-mp3-dradio-de-podcast-2026-05-28-zeitzeugen-im-gespraech-jean-claude-juncker-ehem-eu-dlf-20260528-1915-e6d05a43-mp3-refid-zeitzeugen-im-gespraech-102",
-    "source": "dlf-zeitzeugen-im-gespraech",
-    "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
-    "type": "rss",
-    "title": "Jean-Claude Juncker - \"Immer war Krise und immer ist ein Fortschrittsschub gekommen\"",
-    "summary": "Jean-Claude Juncker ist bekannt als humorvoller Optimist und leidenschaftlicher Europäer. Dennoch blickt der frühere EU-Kommissionspräsident auch mit Sorge auf die Zukunft: Der Frieden auf dem Kontinent sei von außen, aber auch von innen bedroht. Küpper, Moritz www.deutschlandfunk.de, Zeitzeugen im Gespräch",
-    "date": "2026-05-28T17:15:00.000Z",
-    "url": "https://www.deutschlandfunk.de/jean-claude-juncker-106.html",
-    "image": "https://bilder.deutschlandfunk.de/34/fe/63/6e/34fe636e-a36f-4eb5-b65c-099440fb15e2/jean-claude-juncker-108-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/05/28/zeitzeugen_im_gespraech_jean_claude_juncker_ehem_eu_dlf_20260528_1915_e6d05a43.mp3?refId=zeitzeugen-im-gespraech-102",
     "duration": "55 Min",
     "tags": [
       "zeitzeugen",

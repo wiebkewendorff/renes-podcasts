@@ -1,11 +1,141 @@
 [
   {
+    "id": "dlf-kultur-heute:3c368ad8-c844-5d72-9fcd-6a8d158541dc",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Opfergruppen kritisieren Weimers Kolonialismus-Konzept",
+    "summary": "Rau, Hannah www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-04T14:52:00.000Z",
+    "url": "https://www.deutschlandfunk.de/opfergruppen-kritisieren-weimers-kolonialismus-konzept-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/opfergruppen_kritisieren_weimers_kolonialismus_konzept_dlf_20261204_1552_5ecc6bcd.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:98b8723c-fdce-5b64-94ed-b6c011c25448",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Geschichten aus der Sahara\" - Erzählungen von Sanmao",
+    "summary": "Lehmkuhl, Tobias www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-04T14:46:00.000Z",
+    "url": "https://www.deutschlandfunk.de/geschichten-aus-der-sahara-erzaehlungen-von-sanmao-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/geschichten_aus_der_sahara_erzaehlungen_von_sanmao_dlf_20261204_1546_93df065f.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:03c4e2ad-f49e-5a0d-8896-6551e146697b",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Das Hörrohr\" - Ulrike Ottinger inszeniert den Roman von L. Carrington am Gorki",
+    "summary": "Spreng, Eberhard www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-04T14:40:00.000Z",
+    "url": "https://www.deutschlandfunk.de/das-hoerrohr-ulrike-ottinger-inszeniert-den-roman-von-l-carrington-am-gorki-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/das_hoerrohr_ulrike_ottinger_inszeniert_den_roman_von_l_dlf_20261204_1540_74ddd12a.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:eeebdb3e-012a-5877-9579-2271d7b99536",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kultur in Berlin - Enttäuschung über Koalitionsverhandlungen",
+    "summary": "van Laak, Claudia www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-04T14:28:00.000Z",
+    "url": "https://www.deutschlandfunk.de/kultur-in-berlin-enttaeuschung-ueber-koalitionsverhandlungen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/kultur_in_berlin_enttaeuschung_ueber_koalitionsverhandlungen_dlf_20261204_1528_8bd39133.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:9bb944e6-65d1-550a-9e9b-0eccf7a6b4b3",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "100 Jahre Bauhaus. Die AfD und die Kulturpolitik in Sachsen-Anhalt",
+    "summary": "Kröger, Jasmin; Wittstock, Ulrich www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-04T14:12:00.000Z",
+    "url": "https://www.deutschlandfunk.de/100-jahre-bauhaus-die-afd-und-die-kulturpolitik-in-sachsen-anhalt-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/100_jahre_bauhaus_die_afd_und_die_kulturpolitik_in_sachsen_dlf_20261204_1512_bad133b2.mp3?refId=kultur-heute-104",
+    "duration": "16 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "zeit-alles-gesagt:e9dec730-f161-49b7-9a4a-65d4761f973a",
     "source": "zeit-alles-gesagt",
     "sourceTitle": "Alles gesagt? – DIE ZEIT",
     "type": "rss",
     "title": "Kruder & Dorfmeister, was ist das Geheimnis Ihres Sounds?",
-    "summary": "<p>Sie prägten den Klang der 1990er Jahre wie wenig andere, verkauften fast drei Millionen Platten, tourten um die Welt und produzierten Remixe für Madonna und Depeche Mode. Jetzt sind Peter Kruder und Richard Dorfmeister, bekannt als das legendäre Wiener DJ-Duo Kruder & Dorfmeister, zu Gast im unendlichen Podcast.</p><p>Im Gespräch erzählen die beiden, warum ein altes Plattencover von Simon & Garfunkel sie zusammenbrachte, wieso sie es abgelehnt haben, den von ihnen bewunderten David Bowie zu remixen - und warum ihr Debütalbum mit einer Verspätung von eineinhalb Jahrzehnten erschienen ist. Sie erklären, wie sie zu ihrem besonderen Sound gefunden haben, der in den 1990er Jahren weltweit in jedem zweiten Großstadt-Café lief - und von den Schriftstellern Bret Easton Ellis und Robert Menasse auch literarisch gewürdigt wurde.<br><br>Peter Kruder wurde 1967 in Wien geboren, brach die Schule ab, lernte kurz bei der österreichischen Post und machte dann eine Fiseurlehre. Früh begann er als Hairstylist bei Mode- und Werbeaufnahmen zu arbeiten und finanzierte sich dadurch, die Musik zu machen, die er wollte. Richard Dorfmeister wurde 1968 in Wien geboren, besuchte früh die Musikschule und spielte Querflöte, bis er erst die Gitarre und dann das Sampeln für sich entdeckte. Kruder & Dorfmeister lernten sich Anfang der 1990er kennen. Ihre Debüt EP G-Stoned erschien 1993 und machte sie in der internationalen Clubszene bekannt. Ihr Mixalbum DJ-Kicks erschien 1996 und wurde ein weltweiter Erfolg. Ihr Doppelalbum K&D Sessions, das viele ihrer Remixe versammelte, erschien 1998 und verkaufte sich über eine Million mal.<br><br>Im Podcast erzählen Kruder & Dorfmeister, wie es zu ihrer zwischenzeitlichen Trennung kam - und dass erst ein von Peter Kruder zufällig gefundener Brief der Stadt Wien sie nach jahrelanger Funkstille wieder zusammenbrachte. Seitdem tritt das Duo auch mit Band in den USA und in Europa auf, etwa in der Hamburger Elbphilharmonie und in der Philharmonie Berlin. Die Musiker erinnern sich an eine denkwürdige Begegnung mit dem österreichischen Popstar Falco, an Peter Kruders langjährige Zusammenarbeit mit dem Modedesigner Helmut Lang - und beschreiben, wie der berühmte Wiener Schmäh ihre Musik und ihre Haltung zum Leben geprägt hat. Am Ende der Podcastfolge stellen die beiden Musiker spontan einen Kruder & Dorfmeister-Kanon auf: die zehn besten Songs aller Zeiten. Und verraten, dass sie erstmals seit 1998 neue Songs zusammen aufgenommen haben. Das nächste Kruder & Dorfmeister Album erscheint im Frühjahr 2027.<br><br>Nach 3 Stunden und 31 Minuten beenden die beiden das Gespräch, denn das dürfen bei Alles Gesagt? nur die Gäste.<br><br><i>Produktion: Pool Artists</i><br><i>Redaktion: Svenja Heinrichs (freie Mitarbeit), Hannah Schraven, Sophie Hübner, Vincent Mank</i><br><i>Gästemanagement: Paula Georgi, Anna Vahldick</i><br>Fragen, Kritik, Anregungen? Schreiben Sie eine Mail an: allesgesagt@zeit.de </a></p>\n<p><p>Seit dem 15.01.2025 sind Teile des Archivs von <i>Alles gesagt?</i> nur noch exklusiv mit einem Digital- oder Podcastabo der ZEIT zu hören – auf <a href=\"https://www.zeit.de/alles-gesagt\" rel=\"noopener\" target=\"_blank\"><strong>zeit.de</strong></a><strong>, </strong>auf Apple Podcasts und auf Spotify. Ein kostenloses Probeabo können Sie <a href=\"https://www.zeit.de/mehr-hoeren\" rel=\"noopener\" target=\"_blank\">hier</a> abschließen. Wie Sie Ihr Abo mit Spotify oder Apple Podcasts verbinden, lesen Sie <a href=\"https://premium.zeit.de/faq/audio#Audio_Spotify\" rel=\"noopener\" target=\"_blank\">hie<strong>r</strong></a><strong>.</strong></p><p><a href=\"https://cmk.zeit.de/cms/articles/15599/anzeige/podcast-werbepartnerinnen/hier-gibt-s-weitere-infos-zu-den-angeboten-unserer-werbepartner-innen\" rel=\"noopener\" target=\"_blank\"><strong>[ANZEIGE] Mehr über die Angebote unserer Werbepartnerinnen und -partner finden Sie HIER</strong></a><strong>.</strong></p><p><strong>[ANZEIGE] </strong>Mehr hören? Dann testen Sie unser <strong>Podcastabo</strong> mit Zugriff auf alle Dokupodcasts und unser Podcastarchiv. <a href=\"https://premium.zeit.de/bestellung/4000032#start\" rel=\"noopener\" target=\"_blank\">Jetzt 4 Wochen kostenl<strong>os testen</strong></a><strong>.</strong><br>Und falls Sie uns nicht nur hören, sondern auch lesen möchten, testen Sie jetzt <strong>4 Wochen kostenlos DIE ZEIT.</strong> <a href=\"https://abo.zeit.de/podcast/?icode=01w0151k1100angaudall2312&utm_medium=audio&utm_source=podcast&utm_campaign=podcast_shownotes&utm_content=01w0151k1100angaudall2312&wt_zmc=audall.Int.zabo.podcast.podcast_shownotes.x\" rel=\"noopener\" target=\"_blank\">Hier geht's zum Ange<strong>bot</strong></a><strong>. </strong></p>",
+    "summary": "<p>Sie prägten den Klang der Neunzigerjahre wie wenig andere, verkauften fast drei Millionen Platten, tourten um die Welt und produzierten Remixe für Madonna und Depeche Mode. Jetzt sind Peter Kruder und Richard Dorfmeister, bekannt als das legendäre Wiener DJ-Duo Kruder & Dorfmeister, zu Gast im unendlichen Podcast.</p><p>Im Gespräch erzählen die beiden, warum ein altes Plattencover von Simon & Garfunkel sie zusammenbrachte, wieso sie es abgelehnt haben, den von ihnen bewunderten David Bowie zu remixen – und warum ihr Debütalbum mit einer Verspätung von zweieinhalb Jahrzehnten erschienen ist. Sie erklären, wie sie zu ihrem besonderen Sound gefunden haben, der in den Neunzigerjahren weltweit in jedem zweiten Großstadt-Café lief – und von den Schriftstellern Bret Easton Ellis und Robert Menasse auch literarisch gewürdigt wurde.<br><br>Peter Kruder wurde 1967 in Wien geboren, brach die Schule ab, lernte kurz bei der österreichischen Post und machte dann eine Friseurlehre. Früh begann er, als Hairstylist bei Mode- und Werbeaufnahmen zu arbeiten, und finanzierte sich dadurch, die Musik zu machen, die er wollte. Richard Dorfmeister wurde 1968 in Wien geboren, besuchte früh die Musikschule und spielte Querflöte, bis er erst die Gitarre und dann das Sampeln für sich entdeckte. Kruder & Dorfmeister lernten sich Anfang der Neunziger kennen. Ihre Debüt-EP »G-Stoned« erschien 1993 und machte sie in der internationalen Klubszene bekannt. Ihr Mixalbum »DJ-Kicks« erschien 1996 und wurde ein weltweiter Erfolg. Ihr Doppelalbum »The K&D Sessions«, das viele ihrer Remixe versammelte, erschien 1998 und verkaufte sich über eine Million Mal.<br><br>Im Podcast erzählen Kruder & Dorfmeister, wie es zu ihrer zwischenzeitlichen Trennung kam – und dass erst ein von Peter Kruder zufällig gefundener Brief der Stadt Wien sie nach jahrelanger Funkstille wieder zusammenbrachte. Seitdem tritt das Duo auch mit Band in den USA und in Europa auf, etwa in der Hamburger Elbphilharmonie und in der Philharmonie Berlin. Die Musiker erinnern sich an eine denkwürdige Begegnung mit dem österreichischen Popstar Falco, an Peter Kruders langjährige Zusammenarbeit mit dem Modedesigner Helmut Lang – und beschreiben, wie der berühmte Wiener Schmäh ihre Musik und ihre Haltung zum Leben geprägt hat. Am Ende der Podcastfolge stellen die beiden Musiker spontan einen Kruder-&-Dorfmeister-Kanon auf: die zehn besten Songs aller Zeiten. Und verraten, dass sie erstmals seit 1998 neue Songs zusammen aufgenommen haben. Das nächste Album von Kruder & Dorfmeister erscheint im Frühjahr 2027.<br><br>Nach 3 Stunden und 31 Minuten beenden die beiden das Gespräch, denn das dürfen bei »Alles gesagt?« nur die Gäste.<br><br><i>Produktion: Pool Artists</i><br><i>Redaktion: Svenja Heinrichs (freie Mitarbeit), Hannah Schraven, Sophie Hübner, Vincent Mank</i><br><i>Gästemanagement: Paula Georgi, Anna Vahldick</i><br>Fragen, Kritik, Anregungen? Schreiben Sie eine Mail an: allesgesagt@zeit.de </a></p>\n<p><p>Seit dem 15.01.2025 sind Teile des Archivs von <i>Alles gesagt?</i> nur noch exklusiv mit einem Digital- oder Podcastabo der ZEIT zu hören – auf <a href=\"https://www.zeit.de/alles-gesagt\" rel=\"noopener\" target=\"_blank\"><strong>zeit.de</strong></a><strong>, </strong>auf Apple Podcasts und auf Spotify. Ein kostenloses Probeabo können Sie <a href=\"https://www.zeit.de/mehr-hoeren\" rel=\"noopener\" target=\"_blank\">hier</a> abschließen. Wie Sie Ihr Abo mit Spotify oder Apple Podcasts verbinden, lesen Sie <a href=\"https://premium.zeit.de/faq/audio#Audio_Spotify\" rel=\"noopener\" target=\"_blank\">hie<strong>r</strong></a><strong>.</strong></p><p><a href=\"https://cmk.zeit.de/cms/articles/15599/anzeige/podcast-werbepartnerinnen/hier-gibt-s-weitere-infos-zu-den-angeboten-unserer-werbepartner-innen\" rel=\"noopener\" target=\"_blank\"><strong>[ANZEIGE] Mehr über die Angebote unserer Werbepartnerinnen und -partner finden Sie HIER</strong></a><strong>.</strong></p><p><strong>[ANZEIGE] </strong>Mehr hören? Dann testen Sie unser <strong>Podcastabo</strong> mit Zugriff auf alle Dokupodcasts und unser Podcastarchiv. <a href=\"https://premium.zeit.de/bestellung/4000032#start\" rel=\"noopener\" target=\"_blank\">Jetzt 4 Wochen kostenl<strong>os testen</strong></a><strong>.</strong><br>Und falls Sie uns nicht nur hören, sondern auch lesen möchten, testen Sie jetzt <strong>4 Wochen kostenlos DIE ZEIT.</strong> <a href=\"https://abo.zeit.de/podcast/?icode=01w0151k1100angaudall2312&utm_medium=audio&utm_source=podcast&utm_campaign=podcast_shownotes&utm_content=01w0151k1100angaudall2312&wt_zmc=audall.Int.zabo.podcast.podcast_shownotes.x\" rel=\"noopener\" target=\"_blank\">Hier geht's zum Ange<strong>bot</strong></a><strong>. </strong></p>",
     "date": "2026-12-04T04:55:00.000Z",
     "url": "http://www.zeit.de/serie/alles-gesagt",
     "image": "https://image.simplecastcdn.com/images/d51f2924-ec7a-47a6-bcfe-0645013e5925/2ba64ac6-36cb-4c7b-b41c-565848179b0b/property-201-wei-c3-9fes-20z-20-5.jpg",
@@ -182,6 +312,32 @@
     "language": "de"
   },
   {
+    "id": "dlf-tatort-kunst:98071cb0-d160-54c4-9bd2-7a6de2b76a1c",
+    "source": "dlf-tatort-kunst",
+    "sourceTitle": "Tatort Kunst – Deutschlandfunk",
+    "type": "rss",
+    "title": "Trailer - Tatort Kunst: Der neue Fall 2026",
+    "summary": "Mit einem Weihnachtsspecial meldet sich \"Tatort Kunst\" zurück: Stammt eines der berühmtesten Gemälde der deutschen Romantik, der „Wanderer über dem Nebelmeer“, tatsächlich von Caspar David Friedrich? Die Spuren führen zurück in die NS-Zeit. Quirin, Anne",
+    "date": "2026-12-03T05:00:00.000Z",
+    "url": "https://www.deutschlandfunk.de/trailer-tatort-kunst-der-neue-fall-100.html",
+    "image": "https://bilder.deutschlandfunk.de/5b/e7/8e/e4/5be78ee4-9d4a-45c1-8d45-260fe0ce8bdc/trailer-tatort-kunst-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/trailer_tatort_kunst_der_neue_fall_2026_dlf_20261203_0600_2ae86ae6.mp3?refId=tatort-kunst-102",
+    "duration": "2 Min",
+    "tags": [
+      "kunst",
+      "kunstmarkt",
+      "true-crime",
+      "kultur",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kunst",
+      "Kultur",
+      "True Crime"
+    ],
+    "language": "de"
+  },
+  {
     "id": "ndr-being-the-beatles:rnd0-3698389725578527",
     "source": "ndr-being-the-beatles",
     "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
@@ -203,136 +359,6 @@
     "category": [
       "Musik",
       "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:f21eb557-9fd1-54a7-a2be-6586a3cfffda",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Rassismus-Debatte - Flughafen streicht John Wayne aus dem Namen",
-    "summary": "Reimann, Christoph www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-02T14:50:00.000Z",
-    "url": "https://www.deutschlandfunk.de/rassismus-debatte-flughafen-streicht-john-wayne-aus-dem-namen-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/02/rassismus_debatte_flughafen_streicht_john_wayne_aus_dem_dlf_20261202_1550_6e6c745d.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:58b12dd8-8301-5ed4-97cf-fb89f9b9115f",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"SurFace. ÜBER HAUT\" - Grafische Kunst im Frankfurter Städel Museum",
-    "summary": "Reinhardt, Anja www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-02T14:43:00.000Z",
-    "url": "https://www.deutschlandfunk.de/surface-ueber-haut-grafische-kunst-im-frankfurter-staedel-museum-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/02/surface_ueber_haut_grafische_kunst_im_frankfurter_staedel_dlf_20261202_1543_e06737f3.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:2170d0a5-5592-5866-8364-07584384b5c2",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Nicht weit von hier\" - Der neue Roman von Kira Jarmysch",
-    "summary": "Mengeringhaus, Maximilian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-02T14:39:00.000Z",
-    "url": "https://www.deutschlandfunk.de/nicht-weit-von-hier-der-neue-roman-von-kira-jarmysch-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/02/nicht_weit_von_hier_der_neue_roman_von_kira_jarmysch_dlf_20261202_1539_e164063a.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:9be9e94b-ed21-50f3-b6c4-71e3ef6e09a0",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Gaming für Democrazy? Johanna Pirker über das Demokratiepotential in Games",
-    "summary": "Plodroch, Ina www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-02T14:30:00.000Z",
-    "url": "https://www.deutschlandfunk.de/gaming-fuer-democrazy-johanna-pirker-ueber-das-demokratiepotential-in-games-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/02/gaming_fuer_democrazy_johanna_pirker_ueber_das_dlf_20261202_1530_286251f3.mp3?refId=kultur-heute-104",
-    "duration": "9 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:7401ff56-39a8-56c2-88c7-97b4bd0efb09",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Die Top 3 Games des Jahres und ihr Demokratiepotenzial",
-    "summary": "Terschüren, Hagen www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-02T14:25:00.000Z",
-    "url": "https://www.deutschlandfunk.de/die-top-3-games-des-jahres-und-ihr-demokratiepotenzial-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/02/die_top_3_games_des_jahres_und_ihr_demokratiepotenzial_dlf_20261202_1525_b460674c.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
     ],
     "language": "de"
   },
@@ -2192,32 +2218,6 @@
     "image": "https://bilder.deutschlandfunk.de/99/0b/bb/16/990bbb16-3afb-4e67-83cd-743a19b270da/tatort-kunst-gold-der-preis-der-gier-2-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2025/11/06/gold_der_preis_der_gier_22_dlf_20251106_0600_901d340b.mp3?refId=tatort-kunst-102",
     "duration": "46 Min",
-    "tags": [
-      "kunst",
-      "kunstmarkt",
-      "true-crime",
-      "kultur",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kunst",
-      "Kultur",
-      "True Crime"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-tatort-kunst:https-podcast-mp3-dradio-de-podcast-2025-11-06-gold-der-preis-der-gier-12-dlf-20251106-0600-6419b159-mp3-refid-tatort-kunst-102",
-    "source": "dlf-tatort-kunst",
-    "sourceTitle": "Tatort Kunst – Deutschlandfunk",
-    "type": "rss",
-    "title": "Gold - Der Preis der Gier (1/2)",
-    "summary": "Seit Jahren werden Goldschätze aus Museen gestohlen und zu Geld gemacht. Als keltische Münzen aus Manching geklaut werden, beginnt für die Ermittler ein Wettlauf gegen die Zeit. Können sie das Keltengold retten? Ein Fall für Tatort Kunst. <br> <br><strong>Das erwartet Euch in dieser Episode: </strong><br>(00:00) – „Die sprechen von unserem Goldschatz“ <br>(03:10) – Der Schatz im Spargelacker <br>(09:38) – Diebstahl im Museum <br>(13:00) – Der Wert des Goldes <br>(16:53) – Ermittlungen <br>(24:11) – Fragen zur Museumssicherheit <br>(26:46) – Zu Besuch bei der Goldschmiedin <br>(33:48) – Fahndungsdruck <br> <br><strong>Das Team für diesen Fall: </strong><br>Host Rahel Klein gehört seit Jahren zu den Stimmen von Deutschlandfunk Nova. Sie liebt komplexe Geschichten und investigative Recherchen. <br> <br>Host Stefan Koldehoff ist Chefreporter Kultur des Deutschlandradios. Seit mehr als dreißig Jahren recherchiert er im Kunstbetrieb und weiß, wo man mal genauer hinschauen sollte. <br> <br>Reporterin Katja Paysen-Petersen recherchiert für investigative Podcasts – vor allem im Sektenmilieu, wenn sie sich nicht gerade für Gold interessiert. <br> <br>Künstlerische Gesamtleitung & Storytelling: Anne Preger <br>Regie: Anne Preger <br>Sounddesign: Timo Ackermann <br> <br><strong>Außerdem kommen zu Wort: </strong><br><ul><li>Christian Klein, Leiter der Kunstfahndung im Bayerischen Landeskriminalamt </li><li>Matthias Leicht, Archäologe und Finder des Manchinger Kelten-Schatzes </li><li>Hans Zehetmair, ehemaliger bayerischer Staatsminister für Wissenschaft und Kunst </li><li>Herbert Nerb, Bürgermeister Markt Manching </li><li>Cordula Rössler, Goldschmiedin  </li></ul> <br>++++ <br><strong>Mehr zum Thema in der Deutschlandfunk App: </strong><br><ul><li><a href=\"https://www.deutschlandfunk.de/archaeologie-frauenpower-bei-den-kelten-100.html\" rel=\"noopener\" target=\"_blank\">Archäologie – Frauenpower bei den Kelten</a>  </li></ul> <br><strong>Weiterführende Links und Quellen: </strong><br><ul><li><a href=\"https://www.museum-manching.de/\" rel=\"noopener\" target=\"_blank\">„kelten römer museum“ Manching</a></li><li><a href=\"https://www.manching.de/buergerservice/informationen/aktuelles/2025/linksammlung-zum-golddiebstahl-2022\" rel=\"noopener\" target=\"_blank\">Linksammlung zum Golddiebstahl des Markts Manching</a></li></ul>  <br>++++ <br><strong>Podcast-Tipps: </strong><br><ul><li><a href=\"https://open.spotify.com/show/1HCF9OMp8ItCvFT1P3rC7x\" rel=\"noopener\" target=\"_blank\">„Terra X History“ vom ZDF</a> </li><li>\"Telephobia - dieser eine Anruf\" ist zurück mit Staffel 4. Host Lea Utz hilft euch endlich wieder bei diesem einen Anruf, den ihr schon viel zu lange aufschiebt. </li></ul><a href=\"https://1.ard.de/telephobia4?cp=tatortkunst\" rel=\"noopener\" target=\"_blank\">Die neuen Folgen findet Ihr hier</a>. <br><br>Ihr könnt Tatort Kunst mit Rahel Klein und Stefan Koldehoff live auf der Bühne hören und sehen! Am 17. Januar 2026 auf dem Deutschlandfunk-Podcastfestival “History Talks” in Köln - <a href=\"https://anmeldung.deutschlandradio.de/event.php?vnrtoken=JF1WGueYUNARv2Kn5sXhgLw5U3LddxbOKZ+1pJkJKyPSNT/hIOPK7OKjNiQMBbQKA487HB+G0iEAEOKq9F8brj7DJI65FjIz5tat8xQRrJ3d96/hwfTfrl+bvWOiYWPvCgxB+TKUSyDB1uti0uXerMrFM7id3LbuZQiKzUE91PpzsXjQi856eHeBkuZceNrD8Z6E1q0T5A67Cu84DF77xaXHfgpAPDaj1S6A0kF3WF9G8b/tM3GaU96/aXpmxfRMnWmV8RRjLDhxI5rNTrCWF4S0YISUvIvLzsRYj+pFfZY71r5hST04xKCYUEpC0BZdO+2PDE1YuwlYglta4bpFJj4qr92S6AFRvCoMKLzVsEEgSWrZbO6rYZMoOi2Zp3npTxJBzrp6JFawYD5fbcpv48ZZlSRuiP9Lm9l9YEDvcK/bJRB3RPh4q/RRBhXxZFatP4e6o7ixzRprBFJ7VHwdXHI=\" rel=\"noopener\" target=\"_blank\">hier geht es zur kostenlosen Anmeldung</a>. <br> <br>++++ <br>Wenn Euch \"Tatort Kunst\" gefällt, abonniert uns, und empfehlt uns weiter. Feedback gerne an tatortkunst@deutschlandfunk.de</a>. <br><br>Noch mehr spannende Podcasts gibt’s in der Deutschlandfunk App. Zu finden in den App-Stores von <a href=\"https://apps.apple.com/de/app/dlf-audiothek/id1255398824\" rel=\"noopener\" target=\"_blank\">Apple</a> und <a href=\"https://play.google.com/store/apps/details?id=de.deutschlandfunk.dlfaudiothek\" rel=\"noopener\" target=\"_blank\">Google</a>.<br>Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
-    "date": "2025-11-06T05:00:00.000Z",
-    "url": "https://www.deutschlandfunk.de/tatort-kunst-museum-gold-diebstahl-preis-der-gier-teil-eins-100.html",
-    "image": "https://bilder.deutschlandfunk.de/40/82/29/58/40822958-40ce-46d6-943d-b1b566e45d00/tatort-kunst-gold-der-preis-der-gier-1-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2025/11/06/gold_der_preis_der_gier_12_dlf_20251106_0600_6419b159.mp3?refId=tatort-kunst-102",
-    "duration": "41 Min",
     "tags": [
       "kunst",
       "kunstmarkt",

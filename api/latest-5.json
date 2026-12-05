@@ -1,15 +1,42 @@
 [
   {
-    "id": "zeitzeichen:f3f9e5d5d63704836e8f143e8f258371",
+    "id": "dlf-zeitzeugen-im-gespraech:a19ee3dd-dddf-55d1-9e90-b41aec02c6b0",
+    "source": "dlf-zeitzeugen-im-gespraech",
+    "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
+    "type": "rss",
+    "title": "Höhenbergsteigerin Billi Bierling: \"Der Gipfel ist das Tüpfelchen auf dem i\"",
+    "summary": "Baetz, Brigitte www.deutschlandfunk.de, Köpfe",
+    "date": "2026-12-05T10:05:00.000Z",
+    "url": "https://www.deutschlandfunk.de/hoehenbergsteigerin-billi-bierling-der-gipfel-ist-das-tuepfelchen-auf-dem-i-100.html",
+    "image": "https://bilder.deutschlandfunk.de/a5/5b/41/71/a55b4171-1939-461b-959a-a39f6e415b04/koepfe-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/05/hoehenbergsteigerin_billi_bierling_der_gipfel_ist_das_dlf_20261205_1105_a300b8b8.mp3?refId=zeitzeugen-im-gespraech-102",
+    "duration": "55 Min",
+    "tags": [
+      "zeitzeugen",
+      "geschichte",
+      "biografie",
+      "interview",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Geschichte",
+      "Gesellschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeitzeichen:b0dea71479646fa80b33657a4d499f21",
     "source": "zeitzeichen",
     "sourceTitle": "WDR Zeitzeichen",
     "type": "rss",
-    "title": "Marie Tussaud und die Kammer des Schreckens",
-    "summary": "<p>Sie gilt als die Mutter der Wachsmutanten: Marie Tussaud, geboren im Dezember 1761, schreibt mit schauerhaften Inszenierungen von Totenmasken und Wachsfiguren eine Erfolgsgeschichte, die bis heute andauert.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Heiner Wember:</strong><br><ul><li>wie Marie Tussaud ihre Ausstellung immer wieder an die Neugier des Publikums anpasst,</li><li>weshalb die Französische Revolution zum Fundament ihres späteren Erfolgs wird,</li><li>wie aus einer Wanderschau in einem Reisewagen eine feste Attraktion in London entsteht,</li><li>warum Mörder, Könige und abgeschlagene Köpfe oft die größten Besuchermagnete sind,</li><li>wie Tussaud lange vor Social Media die Kunst der Selbstvermarktung beherrscht.</li></ul><br>Marie Tussaud erlebt am Ende des 18. Jahrhunderts in Paris die gesellschaftlichen Umbrüche aus nächster Nähe. Gemeinsam mit ihrem Förderer Philippe Curtius lernt sie, wie man berühmte Persönlichkeiten in Wachs festhält und öffentlich inszeniert. Bald entwickelt sie daraus ihre eigene Strategie, um Aufmerksamkeit zu erzeugen und Publikum anzulocken.<br><br>Besonders erfolgreich wird die Verbindung von Prominenz, Geschichte und Grusel. Daraus entsteht eines der bekanntesten Unterhaltungskonzepte der Welt. \"Madame Tussaud's\" ist bis heute eine internationale Kette von Wachsfigurenkabinetten.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Uta Kornmeier (Kuratorin für Wissenschaft und Forschung bei der Stiftung Humboldt Forum im Berliner Schloss)</li><li>Uta Kornmeier: Taken from Life. Madame Tussaud und die Geschichte des Wachsfigurenkabinetts vom 17. bis frühen 20. Jahrhundert. Berlin 2006</li><li>Gabrielle Wittkop-Ménardeau: Madame Tussaud. Das seltsame Leben der Herrscherin im Reich der Wachsfiguren. Zürich und Stuttgart 1973</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Deutsche Welle: <a href=\"https://www.youtube.com/watch?v=zudrK-WswIg\" rel=\"noopener\" target=\"_blank\">Die Geschichte des Wachsfigurenkabinetts \"Madame Tussaud's\"</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/geschichte/neuzeit/die_franzoesische_revolution/index.html\" rel=\"noopener\" target=\"_blank\">Die Französische Revolution</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Heiner Wember<br>Redaktion: Emily Jeuckens und Frank Zirpins<br>Technik: Moritz Raestrup",
-    "date": "2026-12-04T05:00:33.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-marie-tussaud-und-die-kammer-des-schreckens-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-madame-tussaud-100~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/30/827b8f77-0afe-4846-8cc6-879b4ccab6bb/827b8f77-0afe-4846-8cc6-879b4ccab6bb_MP3-128.mp3",
+    "title": "Claude Monet: Wie der Impressionismus das Sehen veränderte",
+    "summary": "<p>Seine Seerosen kennt fast jeder. Claude Monet will nicht zeigen, wie die Welt aussieht, sondern wie sie sich im Augenblick anfühlt. Am 5. Dezember 1926 stirbt der Visionär.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Maren Gottschalk:</strong><br><ul><li>welche Rolle Monets Tante Marie-Jeanne Lecadre für seine künstlerische Entwicklung spielt,</li><li>weshalb seine Zeitgenossen in seinen Gemälden zunächst oft nur Farbflecken erkennen,</li><li>wie Monet aus immer demselben Motiv völlig unterschiedliche Bilder entstehen lässt,</li><li>welche radikale Botschaft hinter seinem Pariser Gemälde \"Quai de Louvre\" steckt,</li><li>weshalb der Maler auch als Wegbereiter der Moderne gilt.</li></ul><br>Claude Monet gehört zu den bekanntesten Malern der Kunstgeschichte. Seine Seerosen, Heuhaufen und Ansichten der Kathedrale von Rouen sind Teil des kollektiven Bildgedächtnisses. Doch seine eigentliche Leistung liegt tiefer: Er interessiert sich nicht für die Dinge selbst, sondern dafür, wie sie im wechselnden Licht erscheinen.<br><br>Dafür arbeitet er oft unter freiem Himmel und kehrt immer wieder an dieselben Orte zurück. Vom Hafen von Le Havre über die Straßen von Paris bis zu den Wasserflächen seines Gartens in Giverny in der Normandie verfolgt er beharrlich ein Ziel: die Flüchtigkeit eines Augenblicks sichtbar zu machen.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Felix Krämer (Leiter des Museums Kunstpalast in Düsseldorf)</li><li>Felix Krämer: Claude Monet. München 2017</li><li>Ulf Küster: Claude Monet. Ich will das Unmögliche. Berlin 2017</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/kunst/beruehmte_kuenstler/kunst-claude-monets-garten-in-giverny-100.html\" rel=\"noopener\" target=\"_blank\">Claude Monets Garten in Giverny</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-pierre-auguste-renoir-104.html\" rel=\"noopener\" target=\"_blank\">25.02.1841: Geburtstag des französischen Malers Pierre-Auguste Renoir</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/turner-110.html\" rel=\"noopener\" target=\"_blank\">23.04.1775 - Geburtstag des Malers William Turner </a></li></ul><br><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autorin: Maren Gottschalk <br>Redaktion: Sefa Inci Suvak<br>Technik: Sascha Schiemann",
+    "date": "2026-12-05T05:00:55.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-claude-monet-wie-der-impressionismus-das-sehen-veraenderte-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-claude-monet-102~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/30/120f850e-00b4-4639-809c-8c2711ff1283/120f850e-00b4-4639-809c-8c2711ff1283_MP3-128.mp3",
     "duration": "15 Min",
     "tags": [
       "geschichte",
@@ -23,68 +50,42 @@
     "language": "de"
   },
   {
-    "id": "zeit-alles-gesagt:e9dec730-f161-49b7-9a4a-65d4761f973a",
-    "source": "zeit-alles-gesagt",
-    "sourceTitle": "Alles gesagt? – DIE ZEIT",
-    "type": "rss",
-    "title": "Kruder & Dorfmeister, was ist das Geheimnis Ihres Sounds?",
-    "summary": "<p>Sie prägten den Klang der 1990er Jahre wie wenig andere, verkauften fast drei Millionen Platten, tourten um die Welt und produzierten Remixe für Madonna und Depeche Mode. Jetzt sind Peter Kruder und Richard Dorfmeister, bekannt als das legendäre Wiener DJ-Duo Kruder & Dorfmeister, zu Gast im unendlichen Podcast.</p><p>Im Gespräch erzählen die beiden, warum ein altes Plattencover von Simon & Garfunkel sie zusammenbrachte, wieso sie es abgelehnt haben, den von ihnen bewunderten David Bowie zu remixen - und warum ihr Debütalbum mit einer Verspätung von eineinhalb Jahrzehnten erschienen ist. Sie erklären, wie sie zu ihrem besonderen Sound gefunden haben, der in den 1990er Jahren weltweit in jedem zweiten Großstadt-Café lief - und von den Schriftstellern Bret Easton Ellis und Robert Menasse auch literarisch gewürdigt wurde.<br><br>Peter Kruder wurde 1967 in Wien geboren, brach die Schule ab, lernte kurz bei der österreichischen Post und machte dann eine Fiseurlehre. Früh begann er als Hairstylist bei Mode- und Werbeaufnahmen zu arbeiten und finanzierte sich dadurch, die Musik zu machen, die er wollte. Richard Dorfmeister wurde 1968 in Wien geboren, besuchte früh die Musikschule und spielte Querflöte, bis er erst die Gitarre und dann das Sampeln für sich entdeckte. Kruder & Dorfmeister lernten sich Anfang der 1990er kennen. Ihre Debüt EP G-Stoned erschien 1993 und machte sie in der internationalen Clubszene bekannt. Ihr Mixalbum DJ-Kicks erschien 1996 und wurde ein weltweiter Erfolg. Ihr Doppelalbum K&D Sessions, das viele ihrer Remixe versammelte, erschien 1998 und verkaufte sich über eine Million mal.<br><br>Im Podcast erzählen Kruder & Dorfmeister, wie es zu ihrer zwischenzeitlichen Trennung kam - und dass erst ein von Peter Kruder zufällig gefundener Brief der Stadt Wien sie nach jahrelanger Funkstille wieder zusammenbrachte. Seitdem tritt das Duo auch mit Band in den USA und in Europa auf, etwa in der Hamburger Elbphilharmonie und in der Philharmonie Berlin. Die Musiker erinnern sich an eine denkwürdige Begegnung mit dem österreichischen Popstar Falco, an Peter Kruders langjährige Zusammenarbeit mit dem Modedesigner Helmut Lang - und beschreiben, wie der berühmte Wiener Schmäh ihre Musik und ihre Haltung zum Leben geprägt hat. Am Ende der Podcastfolge stellen die beiden Musiker spontan einen Kruder & Dorfmeister-Kanon auf: die zehn besten Songs aller Zeiten. Und verraten, dass sie erstmals seit 1998 neue Songs zusammen aufgenommen haben. Das nächste Kruder & Dorfmeister Album erscheint im Frühjahr 2027.<br><br>Nach 3 Stunden und 31 Minuten beenden die beiden das Gespräch, denn das dürfen bei Alles Gesagt? nur die Gäste.<br><br><i>Produktion: Pool Artists</i><br><i>Redaktion: Svenja Heinrichs (freie Mitarbeit), Hannah Schraven, Sophie Hübner, Vincent Mank</i><br><i>Gästemanagement: Paula Georgi, Anna Vahldick</i><br>Fragen, Kritik, Anregungen? Schreiben Sie eine Mail an: allesgesagt@zeit.de </a></p>\n<p><p>Seit dem 15.01.2025 sind Teile des Archivs von <i>Alles gesagt?</i> nur noch exklusiv mit einem Digital- oder Podcastabo der ZEIT zu hören – auf <a href=\"https://www.zeit.de/alles-gesagt\" rel=\"noopener\" target=\"_blank\"><strong>zeit.de</strong></a><strong>, </strong>auf Apple Podcasts und auf Spotify. Ein kostenloses Probeabo können Sie <a href=\"https://www.zeit.de/mehr-hoeren\" rel=\"noopener\" target=\"_blank\">hier</a> abschließen. Wie Sie Ihr Abo mit Spotify oder Apple Podcasts verbinden, lesen Sie <a href=\"https://premium.zeit.de/faq/audio#Audio_Spotify\" rel=\"noopener\" target=\"_blank\">hie<strong>r</strong></a><strong>.</strong></p><p><a href=\"https://cmk.zeit.de/cms/articles/15599/anzeige/podcast-werbepartnerinnen/hier-gibt-s-weitere-infos-zu-den-angeboten-unserer-werbepartner-innen\" rel=\"noopener\" target=\"_blank\"><strong>[ANZEIGE] Mehr über die Angebote unserer Werbepartnerinnen und -partner finden Sie HIER</strong></a><strong>.</strong></p><p><strong>[ANZEIGE] </strong>Mehr hören? Dann testen Sie unser <strong>Podcastabo</strong> mit Zugriff auf alle Dokupodcasts und unser Podcastarchiv. <a href=\"https://premium.zeit.de/bestellung/4000032#start\" rel=\"noopener\" target=\"_blank\">Jetzt 4 Wochen kostenl<strong>os testen</strong></a><strong>.</strong><br>Und falls Sie uns nicht nur hören, sondern auch lesen möchten, testen Sie jetzt <strong>4 Wochen kostenlos DIE ZEIT.</strong> <a href=\"https://abo.zeit.de/podcast/?icode=01w0151k1100angaudall2312&utm_medium=audio&utm_source=podcast&utm_campaign=podcast_shownotes&utm_content=01w0151k1100angaudall2312&wt_zmc=audall.Int.zabo.podcast.podcast_shownotes.x\" rel=\"noopener\" target=\"_blank\">Hier geht's zum Ange<strong>bot</strong></a><strong>. </strong></p>",
-    "date": "2026-12-04T04:55:00.000Z",
-    "url": "http://www.zeit.de/serie/alles-gesagt",
-    "image": "https://image.simplecastcdn.com/images/d51f2924-ec7a-47a6-bcfe-0645013e5925/2ba64ac6-36cb-4c7b-b41c-565848179b0b/property-201-wei-c3-9fes-20z-20-5.jpg",
-    "audio": "https://zeitonline.simplecastaudio.com/01b8f64d-b315-4918-bacd-dbcfa0b0069f/episodes/2c5a3518-1a7c-4179-a4f2-ad4d2ee96173/audio/128/default.mp3?aid=rss_feed&awCollectionId=01b8f64d-b315-4918-bacd-dbcfa0b0069f&awEpisodeId=2c5a3518-1a7c-4179-a4f2-ad4d2ee96173&feed=Y_bRXaw2",
-    "duration": "3 Std 32 Min",
-    "tags": [
-      "interview",
-      "gesellschaft",
-      "kultur",
-      "zeit",
-      "langform",
-      "bildung"
-    ],
-    "category": [
-      "Gesellschaft",
-      "Kultur",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-7524298500808663",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Blickt auf eine einzigartige Karriere zurück: Box-Weltmeisterin Regina Halmich",
-    "summary": "Zu den großen Erfolgen Regina Halmichs zählt auch, dass sie das Patriarchat im Boxen gehörig aufgemischt hat. Die Sportlerin blickt auf eine einzigartige Karriere zurück, die mit Judo, Karate sowie Kick- und Thaiboxen begann - bis sie schließlich zum Faustkampf kam. Zu ihrem 50. Geburtstag hat Regina Halmich nun ihre Herausforderungen, Triumphe und Rückschläge in der Autobiografie \"Herrin der Ringe\" zusammengefasst. Auf dem Roten Sofa wollen wir von ihr wissen, ob sich der Schmerz gelohnt hat.",
-    "date": "2026-12-03T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/blickt-auf-eine-einzigartige-karriere-zurueck-box-weltmeisterin-regina-halmich,audio-3635178.html",
-    "image": "https://images.ndr.de/image/1e1d98f0-cea2-4265-a7aa-f899433fd18a/AAABoj1e3yg/AAABnSStX0g/1x1-big/screenshot-271874.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1203/AU-20261203-2104-0900.mp3",
-    "duration": "38 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:d1cb4740-0d00-5318-ad9e-d0ce90546125",
+    "id": "dlf-kultur-heute:3c368ad8-c844-5d72-9fcd-6a8d158541dc",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Schluss mit Blackfacing - Mailänder Scala verzichtet auf Schminke für Otello",
-    "summary": "Allroggen, Antje www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-03T14:53:00.000Z",
-    "url": "https://www.deutschlandfunk.de/schluss-mit-blackfacing-mailaender-scala-verzichtet-auf-schminke-fuer-otello-100.html",
+    "title": "Opfergruppen kritisieren Weimers Kolonialismus-Konzept",
+    "summary": "Rau, Hannah www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-04T14:52:00.000Z",
+    "url": "https://www.deutschlandfunk.de/opfergruppen-kritisieren-weimers-kolonialismus-konzept-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/schluss_mit_blackfacing_mailaender_scala_verzichtet_auf_dlf_20261203_1553_b5982dfb.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/opfergruppen_kritisieren_weimers_kolonialismus_konzept_dlf_20261204_1552_5ecc6bcd.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:98b8723c-fdce-5b64-94ed-b6c011c25448",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Geschichten aus der Sahara\" - Erzählungen von Sanmao",
+    "summary": "Lehmkuhl, Tobias www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-04T14:46:00.000Z",
+    "url": "https://www.deutschlandfunk.de/geschichten-aus-der-sahara-erzaehlungen-von-sanmao-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/geschichten_aus_der_sahara_erzaehlungen_von_sanmao_dlf_20261204_1546_93df065f.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
     "tags": [
       "kultur",
@@ -101,17 +102,17 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:dd0b5d76-b148-51ef-95b2-155cfc53f930",
+    "id": "dlf-kultur-heute:03c4e2ad-f49e-5a0d-8896-6551e146697b",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Design für Alle” - Objekte für Menschen mit Einschränkungen in München",
-    "summary": "Plodroch, Ina; Fuchs, Caroline; Petry, Frauke www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-03T14:43:00.000Z",
-    "url": "https://www.deutschlandfunk.de/design-fuer-alle-objekte-fuer-menschen-mit-einschraenkungen-in-muenchen-100.html",
+    "title": "\"Das Hörrohr\" - Ulrike Ottinger inszeniert den Roman von L. Carrington am Gorki",
+    "summary": "Spreng, Eberhard www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-04T14:40:00.000Z",
+    "url": "https://www.deutschlandfunk.de/das-hoerrohr-ulrike-ottinger-inszeniert-den-roman-von-l-carrington-am-gorki-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/design_fuer_alle_objekte_fuer_menschen_mit_einschraenkungen_dlf_20261203_1543_e3900d46.mp3?refId=kultur-heute-104",
-    "duration": "8 Min",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/das_hoerrohr_ulrike_ottinger_inszeniert_den_roman_von_l_dlf_20261204_1540_74ddd12a.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
     "tags": [
       "kultur",
       "theater",
