@@ -1,5 +1,80 @@
 [
   {
+    "id": "ndr-being-the-beatles:rnd0-363322350360179",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Aktuell in der \"Der größte Wunsch\" zu sehen: Schauspieler Kai Schumann",
+    "summary": "Es wird gehörig turbulent im neuesten Film von Kai Schumann. Der 50-jährige Kölner spielt in \"Der größte Wunsch\" den ein Jahr zuvor an Heiligabend verstorbenen Ehemann und Vater, der rechtzeitig zum Fest als humanoider Roboter zur Familie zurückkehrt. Als täuschend echtes und auch verbessertes Replikat löst er im vielschichtig, warmherzig, besinnlich und humorvoll erzählten ARD Weihnachtsstreifen allerhand Komplikationen aus.",
+    "date": "2026-12-07T09:15:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/aktuell-in-der-der-groesste-wunsch-zu-sehen-schauspieler-kai-schumann,audio-3640914.html",
+    "image": "https://images.ndr.de/image/6068caf0-62da-432c-a102-f6e80da5229a/AAABokJ6mfQ/AAABnSStX0g/1x1-big/screenshot-272532.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-1015-1300.mp3",
+    "duration": "39 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-3082660564662646",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Große Liedersause mit mit Joja Wendt, Stefan Gwildis und Rolf Claussen",
+    "summary": "Auch in diesem Jahr heißt es wieder: \"DAS! ist mein Song\". Und es treten selbstverständlich auf: der Pianist und Entertainer Joja Wendt, unterstützt von Stefan Gwildis und Rolf Claussen, mit denen er die Formation Söhne Hamburgs bildet. Am Roten Sofa bringen sie Lieblingssongs unserer Zuschauerinnen und Zuschauer zur Aufführung - von Ballade bis Rock ‘n’ Roll.",
+    "date": "2026-12-06T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/grosse-liedersause-mit-mit-joja-wendt-stefan-gwildis-und-rolf-claussen,audio-3640926.html",
+    "image": "https://images.ndr.de/image/78365aed-0f8e-42ae-8161-46fc72fac9e7/AAABokzHoWA/AAABnSStX0g/1x1-big/screenshot-273214.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-1020-2600.mp3",
+    "duration": "44 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-5926549488047852",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Schlägt ein ganz neues Kapitel auf: Hundetrainer und Autor Martin Rütter",
+    "summary": "Martin Rütter gilt seit über zwei Jahrzehnten als Deutschlands bester Experte auf seinem Gebiet. Doch jetzt schlägt der beliebte Bestsellerautor und Entertainer ein ganz neues Kapitel auf. Unter dem Titel \"SCHLUSS! AUS!\" ist der 56-Jährige gestartet, um sich nach gut 25 Jahren und über 1.500 Live-Shows von den großen Arenen zu verabschieden. Warum ihm Tierschutz heute wichtiger ist als tosender Applaus und welche verrückten Anekdoten aus drei Jahrzehnten Hundeerziehung er im Gepäck hat, erzählt er auf dem Roten Sofa. Und er verrät, worauf sich seine Fans in Zukunft freuen dürfen.",
+    "date": "2026-12-05T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/schlaegt-ein-ganz-neues-kapitel-auf-hundetrainer-und-autor-martin-ruetter,audio-3640918.html",
+    "image": "https://images.ndr.de/image/c4ea3f99-052d-45c1-91eb-903b2a56b619/AAABoke0A6g/AAABnSStX0g/1x1-big/screenshot-272886.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-1015-5300.mp3",
+    "duration": "41 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
     "id": "ndr-being-the-beatles:rnd0-7524298500808663",
     "source": "ndr-being-the-beatles",
     "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
@@ -61,81 +136,6 @@
     "image": "https://images.ndr.de/image/af665de0-e5b4-476c-83d8-a6b8565de79a/AAABojLW8N4/AAABnSStX0g/1x1-big/screenshot-270490.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1201/AU-20261201-2259-2500.mp3",
     "duration": "39 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-5994802967705927",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Backzauber mit Stefanie Hertel, Johanna Mross und Lanny Lanner",
-    "summary": "Gemeinsam bildet die Familie die Country-Band \"More Than Words\". Auf dem Roten Sofa sprechen sie auch über ihre Leidenschaft fürs Backen.",
-    "date": "2026-11-30T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/backzauber-mit-stefanie-hertel-johanna-mross-und-lanny-lanner,audio-3628656.html",
-    "image": "https://images.ndr.de/image/7b0f9cbb-5155-448e-8e8e-79ae8b51f1d6/AAABoi3uMVQ/AAABnSStX0g/1x1-big/screenshot-269986.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1201/AU-20261201-0804-4000.mp3",
-    "duration": "39 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-8554136845470505",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Spielt in \"Zwei an Weihnachten\" im ZDF-Herzkino: Schauspieler Merlin Rose",
-    "summary": "Merlin Rose war schon früh klar, dass er Schauspieler werden will. Sein Weg beginnt mit vielen kleinen Rollen auch in Kurzfilmen und führt ihn zunächst zum Fernsehen, wo er in Krimis, TV-Dramen und Komödien spielt - aber nicht nur das. Mittlerweile wandelt der 33-Jährige zwischen anspruchsvollem Arthouse-Kino und internationalen Serien-Großproduktionen. Auf dem Roten Sofa hingegen wird es mit Merlin Rose ganz romantisch. Wir blicken mit ihm auf den neuesten ZDF-Herzkino-Film \"Zwei an Weihnachten\", der von einer wechselhaften Liebesgeschichte erzählt.",
-    "date": "2026-11-29T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/spielt-in-zwei-an-weihnachten-im-zdf-herzkino-schauspieler-merlin-rose,audio-3626380.html",
-    "image": "https://images.ndr.de/image/6752eb77-c67d-4998-aa6e-4d3cb64a6e73/AAABoih5s9E/AAABnSStX0g/1x1-big/screenshot-269478.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1130/AU-20261130-0819-2800.mp3",
-    "duration": "41 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-2763380652293441",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Schlittenhundesportlerin Marina Brutscher über ihr Siberian-Husky-Rudel",
-    "summary": "Ein Dorf am Fuße der Allgäuer Alpen ist die Heimat von Marina Brutscher. Dort lebt und trainiert die Schlittenhundesportlerin mit ihrer Familie und einem zehnköpfigen Siberian-Husky-Rudel. Vor Jahren entdeckte sie ihre tiefe Verbundenheit zu den nordischen Hunden, wagte den Einstieg in den professionellen Hundeschlittensport und fuhr gemeinsam mit ihren Tieren schnell zu nationalen wie internationalen Erfolgen. Heute gehört sie zum A-Kader der Deutschen Schlittenhunde-Nationalmannschaft. Aufs Rote Sofa bringt Marina Brutscher das autobiografisch gefärbte Buch \"Wilder Ruf\" mit.",
-    "date": "2026-11-28T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/schlittenhundesportlerin-marina-brutscher-ueber-ihr-siberian-husky-rudel,audio-3626378.html",
-    "image": "https://images.ndr.de/image/e597b60e-4504-496c-a11d-67f445f26683/AAABoiNMgNI/AAABnSStX0g/1x1-big/screenshot-269080.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1130/AU-20261130-0818-4900.mp3",
-    "duration": "43 Min",
     "tags": [
       "beatles",
       "popgeschichte",

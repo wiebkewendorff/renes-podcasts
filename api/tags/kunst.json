@@ -1,41 +1,15 @@
 [
   {
-    "id": "dlf-kultur-heute:3c368ad8-c844-5d72-9fcd-6a8d158541dc",
+    "id": "dlf-kultur-heute:a9518445-a3ca-5b4a-a178-8f5992df28ed",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Opfergruppen kritisieren Weimers Kolonialismus-Konzept",
-    "summary": "Rau, Hannah www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-04T14:52:00.000Z",
-    "url": "https://www.deutschlandfunk.de/opfergruppen-kritisieren-weimers-kolonialismus-konzept-100.html",
+    "title": "Start in die Oscar-Saison mit den Golden-Globe-Nominierungen",
+    "summary": "Schäfer-Noske, Doris www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-07T14:52:00.000Z",
+    "url": "https://www.deutschlandfunk.de/start-in-die-oscar-saison-mit-den-golden-globe-nominierungen-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/opfergruppen_kritisieren_weimers_kolonialismus_konzept_dlf_20261204_1552_5ecc6bcd.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:98b8723c-fdce-5b64-94ed-b6c011c25448",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Geschichten aus der Sahara\" - Erzählungen von Sanmao",
-    "summary": "Lehmkuhl, Tobias www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-04T14:46:00.000Z",
-    "url": "https://www.deutschlandfunk.de/geschichten-aus-der-sahara-erzaehlungen-von-sanmao-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/geschichten_aus_der_sahara_erzaehlungen_von_sanmao_dlf_20261204_1546_93df065f.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/start_in_die_oscar_saison_mit_den_golden_globe_nominierungen_dlf_20261207_1552_8e199546.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
     "tags": [
       "kultur",
@@ -52,42 +26,16 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:03c4e2ad-f49e-5a0d-8896-6551e146697b",
+    "id": "dlf-kultur-heute:2bdf247f-8590-52df-896f-fc265685f0eb",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "\"Das Hörrohr\" - Ulrike Ottinger inszeniert den Roman von L. Carrington am Gorki",
-    "summary": "Spreng, Eberhard www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-04T14:40:00.000Z",
-    "url": "https://www.deutschlandfunk.de/das-hoerrohr-ulrike-ottinger-inszeniert-den-roman-von-l-carrington-am-gorki-100.html",
+    "title": "India Biennale - Zeitgenössische Kunst in historischen Stätten",
+    "summary": "Bodewein, Lena www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-07T14:47:00.000Z",
+    "url": "https://www.deutschlandfunk.de/india-biennale-zeitgenoessische-kunst-in-historischen-staetten-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/das_hoerrohr_ulrike_ottinger_inszeniert_den_roman_von_l_dlf_20261204_1540_74ddd12a.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:eeebdb3e-012a-5877-9579-2271d7b99536",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kultur in Berlin - Enttäuschung über Koalitionsverhandlungen",
-    "summary": "van Laak, Claudia www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-04T14:28:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kultur-in-berlin-enttaeuschung-ueber-koalitionsverhandlungen-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/kultur_in_berlin_enttaeuschung_ueber_koalitionsverhandlungen_dlf_20261204_1528_8bd39133.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/india_biennale_zeitgenoessische_kunst_in_historischen_dlf_20261207_1547_4217d8c3.mp3?refId=kultur-heute-104",
     "duration": "5 Min",
     "tags": [
       "kultur",
@@ -104,42 +52,16 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:9bb944e6-65d1-550a-9e9b-0eccf7a6b4b3",
+    "id": "dlf-kultur-heute:e0a9089b-62ab-543b-b5a7-f5b24a08c49a",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "100 Jahre Bauhaus. Die AfD und die Kulturpolitik in Sachsen-Anhalt",
-    "summary": "Kröger, Jasmin; Wittstock, Ulrich www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-04T14:12:00.000Z",
-    "url": "https://www.deutschlandfunk.de/100-jahre-bauhaus-die-afd-und-die-kulturpolitik-in-sachsen-anhalt-100.html",
+    "title": "Die Virtuosin - Zum Tod der Schriftstellerin Margriet de Moor",
+    "summary": "Zetzsche, Cornelia www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-07T14:41:00.000Z",
+    "url": "https://www.deutschlandfunk.de/die-virtuosin-zum-tod-der-schriftstellerin-margriet-de-moor-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/100_jahre_bauhaus_die_afd_und_die_kulturpolitik_in_sachsen_dlf_20261204_1512_bad133b2.mp3?refId=kultur-heute-104",
-    "duration": "16 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:d1cb4740-0d00-5318-ad9e-d0ce90546125",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Schluss mit Blackfacing - Mailänder Scala verzichtet auf Schminke für Otello",
-    "summary": "Allroggen, Antje www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-03T14:53:00.000Z",
-    "url": "https://www.deutschlandfunk.de/schluss-mit-blackfacing-mailaender-scala-verzichtet-auf-schminke-fuer-otello-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/schluss_mit_blackfacing_mailaender_scala_verzichtet_auf_dlf_20261203_1553_b5982dfb.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/die_virtuosin_zum_tod_der_schriftstellerin_margriet_de_moor_dlf_20261207_1541_2a15b3d5.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
     "tags": [
       "kultur",
@@ -156,42 +78,16 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:dd0b5d76-b148-51ef-95b2-155cfc53f930",
+    "id": "dlf-kultur-heute:4177134c-f15a-592c-8e2c-2704feb70765",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Design für Alle” - Objekte für Menschen mit Einschränkungen in München",
-    "summary": "Plodroch, Ina; Fuchs, Caroline; Petry, Frauke www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-03T14:43:00.000Z",
-    "url": "https://www.deutschlandfunk.de/design-fuer-alle-objekte-fuer-menschen-mit-einschraenkungen-in-muenchen-100.html",
+    "title": "Gary Shteyngart: \"Vera oder die Wahrheit über Amerika\"",
+    "summary": "Falcke, Eberhard www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-07T14:34:00.000Z",
+    "url": "https://www.deutschlandfunk.de/gary-shteyngart-vera-oder-die-wahrheit-ueber-amerika-104.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/design_fuer_alle_objekte_fuer_menschen_mit_einschraenkungen_dlf_20261203_1543_e3900d46.mp3?refId=kultur-heute-104",
-    "duration": "8 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:4b08c4d8-8844-5c6b-8b94-7abd954e59c3",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Delphine Horvilleur: \"Sermons sous les décombres\" - Predigten unter Trümmern",
-    "summary": "Krause, Suzanne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-03T14:36:00.000Z",
-    "url": "https://www.deutschlandfunk.de/delphine-horvilleur-sermons-sous-les-d-combres-predigten-unter-truemmern-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/delphine_horvilleur_sermons_sous_les_decombres_predigten_dlf_20261203_1536_fd8b3d6a.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/gary_shteyngart_vera_oder_die_wahrheit_ueber_amerika_dlf_20261207_1534_bc142de5.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
     "tags": [
       "kultur",
@@ -208,16 +104,16 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:158ef1ee-b1d4-5d5d-b492-103daa64617c",
+    "id": "dlf-kultur-heute:5d67e021-b2d0-5573-b584-5fdf914be90a",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Kritische Stimme: Nachruf auf den israelischen Historiker Moshe Zimmermann",
-    "summary": "Engelbrecht, Sebastian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-03T14:30:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kritische-stimme-nachruf-auf-den-israelischen-historiker-moshe-zimmermann-100.html",
+    "title": "Virtuelle Bühne, echtes Popereignis? Drake live in Fortnite",
+    "summary": "Beger, Lars Hendrik www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-07T14:27:00.000Z",
+    "url": "https://www.deutschlandfunk.de/virtuelle-buehne-echtes-popereignis-drake-live-in-fortnite-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/kritische_stimme_nachruf_auf_den_israelischen_historiker_dlf_20261203_1530_9788cfcf.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/virtuelle_buehne_echtes_popereignis_drake_live_in_fortnite_dlf_20261207_1527_021204a6.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
     "tags": [
       "kultur",
@@ -234,17 +130,121 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:bcc6918f-fdbb-552a-a518-fd5f6dc43b36",
+    "id": "dlf-kultur-heute:d9d1c9a9-e2cb-5b51-9f3d-e97c27989670",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Film „You Can See Everything“ - Wer manipuliert hier eigentlich wen?",
-    "summary": "Mit dem Unternehmen Theranos täuschte Elizabeth Holmes alle. In „You Can See Everything“ trifft die verurteilte Betrügerin auf den Comedian Nathan Fielder. In dem Duell der Inszenierungen verschwimmen die Grenzen zwischen Dokumentation und Fiktion. Nicodemus, Katja; Burg, Susanne; Raith, Anne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-03T14:15:00.000Z",
-    "url": "https://www.deutschlandfunk.de/filmstart-you-can-see-everything-100.html",
-    "image": "https://bilder.deutschlandfunk.de/a4/5f/04/37/a45f0437-2800-4844-a958-6ad90306e6b1/holmes-fielder-you-can-see-everything-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/filmstart_you_can_see_everything_dlf_20261203_1515_27852dc6.mp3?refId=kultur-heute-104",
-    "duration": "16 Min",
+    "title": "K-Pop und Asian Skin Care: Südkorea - Die neue popkulturelle Superpower?",
+    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-07T14:11:00.000Z",
+    "url": "https://www.deutschlandfunk.de/k-pop-und-asian-skin-care-suedkorea-die-neue-popkulturelle-superpower-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/k_pop_und_asian_skin_care_suedkorea_die_neue_popkulturelle_dlf_20261207_1511_610fdffa.mp3?refId=kultur-heute-104",
+    "duration": "15 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:564a8bd8-e03a-5038-91e2-c0cb4661c242",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Therapeut der Republik\" - Historiker Hannes Heer mit 85 Jahren gestorben",
+    "summary": "Fitzel, Tomas www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-06T13:43:00.000Z",
+    "url": "https://www.deutschlandfunk.de/therapeut-der-republik-historiker-hannes-heer-mit-85-jahren-gestorben-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/06/therapeut_der_republik_historiker_hannes_heer_mit_85_jahren_dlf_20261206_1443_17b9a4e1.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:1198ef1f-ccbc-5c64-8795-b80c96f249cd",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Der Herzog und ich\" - Musical über den Theater-Herzog Georg II in Meiningen",
+    "summary": "Friedrich, Uwe www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-06T13:34:00.000Z",
+    "url": "https://www.deutschlandfunk.de/der-herzog-und-ich-musical-ueber-den-theater-herzog-georg-ii-in-meiningen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/06/der_herzog_und_ich_musical_ueber_den_theater_herzog_georg_ii_dlf_20261206_1434_8db7fe87.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:ed565baa-0850-5131-861d-7148b5c49334",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Echt Foto! Fotografie zwischen Papier und Pixel im Museum für Fotografie, Berlin",
+    "summary": "Probst, Carsten www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-06T13:27:00.000Z",
+    "url": "https://www.deutschlandfunk.de/echt-foto-fotografie-zwischen-papier-und-pixel-im-museum-fuer-fotografie-berlin-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/06/echt_foto_fotografie_zwischen_papier_und_pixel_im_museum_dlf_20261206_1427_a4b6b861.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:6447b62f-b44c-5326-a87c-088b1eaebdc8",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Wetten, dass...\" - Die Kaulitzbrüder als neue Botschafter des alten Fernsehens?",
+    "summary": "Kröger, Jasmin www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-06T13:06:00.000Z",
+    "url": "https://www.deutschlandfunk.de/wetten-dass-die-kaulitzbrueder-als-neue-botschafter-des-alten-fernsehens-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/06/wetten_dass_die_kaulitzbrueder_als_neue_botschafter_des_dlf_20261206_1406_20b54be6.mp3?refId=kultur-heute-104",
+    "duration": "20 Min",
     "tags": [
       "kultur",
       "theater",

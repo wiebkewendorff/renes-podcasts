@@ -1,5 +1,338 @@
 [
   {
+    "id": "dlf-kultur-heute:a9518445-a3ca-5b4a-a178-8f5992df28ed",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Start in die Oscar-Saison mit den Golden-Globe-Nominierungen",
+    "summary": "Schäfer-Noske, Doris www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-07T14:52:00.000Z",
+    "url": "https://www.deutschlandfunk.de/start-in-die-oscar-saison-mit-den-golden-globe-nominierungen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/start_in_die_oscar_saison_mit_den_golden_globe_nominierungen_dlf_20261207_1552_8e199546.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:2bdf247f-8590-52df-896f-fc265685f0eb",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "India Biennale - Zeitgenössische Kunst in historischen Stätten",
+    "summary": "Bodewein, Lena www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-07T14:47:00.000Z",
+    "url": "https://www.deutschlandfunk.de/india-biennale-zeitgenoessische-kunst-in-historischen-staetten-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/india_biennale_zeitgenoessische_kunst_in_historischen_dlf_20261207_1547_4217d8c3.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:e0a9089b-62ab-543b-b5a7-f5b24a08c49a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Die Virtuosin - Zum Tod der Schriftstellerin Margriet de Moor",
+    "summary": "Zetzsche, Cornelia www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-07T14:41:00.000Z",
+    "url": "https://www.deutschlandfunk.de/die-virtuosin-zum-tod-der-schriftstellerin-margriet-de-moor-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/die_virtuosin_zum_tod_der_schriftstellerin_margriet_de_moor_dlf_20261207_1541_2a15b3d5.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:4177134c-f15a-592c-8e2c-2704feb70765",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Gary Shteyngart: \"Vera oder die Wahrheit über Amerika\"",
+    "summary": "Falcke, Eberhard www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-07T14:34:00.000Z",
+    "url": "https://www.deutschlandfunk.de/gary-shteyngart-vera-oder-die-wahrheit-ueber-amerika-104.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/gary_shteyngart_vera_oder_die_wahrheit_ueber_amerika_dlf_20261207_1534_bc142de5.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:5d67e021-b2d0-5573-b584-5fdf914be90a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Virtuelle Bühne, echtes Popereignis? Drake live in Fortnite",
+    "summary": "Beger, Lars Hendrik www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-07T14:27:00.000Z",
+    "url": "https://www.deutschlandfunk.de/virtuelle-buehne-echtes-popereignis-drake-live-in-fortnite-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/virtuelle_buehne_echtes_popereignis_drake_live_in_fortnite_dlf_20261207_1527_021204a6.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d9d1c9a9-e2cb-5b51-9f3d-e97c27989670",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "K-Pop und Asian Skin Care: Südkorea - Die neue popkulturelle Superpower?",
+    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-07T14:11:00.000Z",
+    "url": "https://www.deutschlandfunk.de/k-pop-und-asian-skin-care-suedkorea-die-neue-popkulturelle-superpower-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/k_pop_und_asian_skin_care_suedkorea_die_neue_popkulturelle_dlf_20261207_1511_610fdffa.mp3?refId=kultur-heute-104",
+    "duration": "15 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-363322350360179",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Aktuell in der \"Der größte Wunsch\" zu sehen: Schauspieler Kai Schumann",
+    "summary": "Es wird gehörig turbulent im neuesten Film von Kai Schumann. Der 50-jährige Kölner spielt in \"Der größte Wunsch\" den ein Jahr zuvor an Heiligabend verstorbenen Ehemann und Vater, der rechtzeitig zum Fest als humanoider Roboter zur Familie zurückkehrt. Als täuschend echtes und auch verbessertes Replikat löst er im vielschichtig, warmherzig, besinnlich und humorvoll erzählten ARD Weihnachtsstreifen allerhand Komplikationen aus.",
+    "date": "2026-12-07T09:15:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/aktuell-in-der-der-groesste-wunsch-zu-sehen-schauspieler-kai-schumann,audio-3640914.html",
+    "image": "https://images.ndr.de/image/6068caf0-62da-432c-a102-f6e80da5229a/AAABokJ6mfQ/AAABnSStX0g/1x1-big/screenshot-272532.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-1015-1300.mp3",
+    "duration": "39 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeitzeichen:d2a43574bde225892b2512d21e30f6d8",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Pearl Harbor: Der Tag, der die USA in den Weltkrieg zog",
+    "summary": "<p>Der 7.12.1941 ist ein Sonntag - der Überraschungsangriff der japanischen Streitkräfte auf den Stützpunkt Pearl Harbor trifft die USA unvorbereitet. Der Tag markiert den Wendepunkt im 2. Weltkrieg.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Christoph Tiemann:</strong><br><ul><li>wie der Krieg in Europa Japan Eroberungschancen in Asien verschafft,</li><li>von Parallelen zwischen der NS -Diktatur und dem japanischen Kaiserreich,</li><li>wie ein US-amerikanisches Ölembargo die Japaner trifft,</li><li>wie Donald Trump Japaner mit einem schlechten Scherz verärgert.</li></ul><br>Admiral Yamamoto Isoroku ist im Zweiten Weltkrieg Oberbefehlshaber der japanischen Flotte. Er kennt die USA gut, hat zwei Jahre in Harvard studiert und war Militärattaché in Washington. Für den Fall, dass es zum Krieg zwischen Japan und den USA kommt, sieht er die einzige Hoffnung für die Japaner darin, die US -Pazifikflotte aus der Luft zu zerstören.<br><br>Der 7. Dezember 1941 ist ein Sonntag. Ein japanischer Spion in Honolulu beobachtet die Truppenbewegungen in Pearl Harbor und empfiehlt diesen Tag für den Angriff. Denn die US-Flotte liegt fast vollständig im Hafen und die Wachsamkeit der Besatzungen ist gering.<br><br>Nach zwei Angriffswellen kehren die japanischen Flugzeuge zu ihrer Flotte zurück. In Pearl Harbor sind über 2.400 Amerikaner gestorben und 1.000 weitere verletzt, fast 20 Schiffe sind versenkt und mehr als 300 Flugzeuge zerstört oder beschädigt.<br><br>Am folgenden Tag erklären die USA Japan den Krieg - und drei Tage später das mit Japan verbündete Deutsche Reich den USA. <br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Dr. Takuma Melber, Historiker</li><li>Takuma Melber: Pearl Harbor. München 2016</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/gesellschaft/politik/us-wahlen/franklin-d-roosevelt-100.html\" rel=\"noopener\" target=\"_blank\">US-Präsidenten - Franklin D. Roosevelt</a></li><li>Planet Wissen: <a href=\"https://www1.wdr.de/www.planet-wissen.de/geschichte/nationalsozialismus/der_zweite_weltkrieg/index.html\" rel=\"noopener\" target=\"_blank\">Der Zweite Weltkrieg</a></li><li>Planet Wissen: <a href=\"https://www1.wdr.de/www.planet-wissen.de/kultur/asien/japan/japan-geschichte-100.html\" rel=\"noopener\" target=\"_blank\">Die Geschichte Japans</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Christoph Tiemann<br>Redaktion: Greta Hey und Frank Zirpins<br>Technik: Moritz Raestrup",
+    "date": "2026-12-07T05:00:38.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-pearl-harbor-der-tag-der-die-usa-in-den-weltkrieg-zog-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-angriff-pearl-harbor-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/03/043d52ef-73f1-4957-a6cd-9406fac4fc95/043d52ef-73f1-4957-a6cd-9406fac4fc95_MP3-128.mp3",
+    "duration": "15 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-3082660564662646",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Große Liedersause mit mit Joja Wendt, Stefan Gwildis und Rolf Claussen",
+    "summary": "Auch in diesem Jahr heißt es wieder: \"DAS! ist mein Song\". Und es treten selbstverständlich auf: der Pianist und Entertainer Joja Wendt, unterstützt von Stefan Gwildis und Rolf Claussen, mit denen er die Formation Söhne Hamburgs bildet. Am Roten Sofa bringen sie Lieblingssongs unserer Zuschauerinnen und Zuschauer zur Aufführung - von Ballade bis Rock ‘n’ Roll.",
+    "date": "2026-12-06T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/grosse-liedersause-mit-mit-joja-wendt-stefan-gwildis-und-rolf-claussen,audio-3640926.html",
+    "image": "https://images.ndr.de/image/78365aed-0f8e-42ae-8161-46fc72fac9e7/AAABokzHoWA/AAABnSStX0g/1x1-big/screenshot-273214.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-1020-2600.mp3",
+    "duration": "44 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:564a8bd8-e03a-5038-91e2-c0cb4661c242",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Therapeut der Republik\" - Historiker Hannes Heer mit 85 Jahren gestorben",
+    "summary": "Fitzel, Tomas www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-06T13:43:00.000Z",
+    "url": "https://www.deutschlandfunk.de/therapeut-der-republik-historiker-hannes-heer-mit-85-jahren-gestorben-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/06/therapeut_der_republik_historiker_hannes_heer_mit_85_jahren_dlf_20261206_1443_17b9a4e1.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:1198ef1f-ccbc-5c64-8795-b80c96f249cd",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Der Herzog und ich\" - Musical über den Theater-Herzog Georg II in Meiningen",
+    "summary": "Friedrich, Uwe www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-06T13:34:00.000Z",
+    "url": "https://www.deutschlandfunk.de/der-herzog-und-ich-musical-ueber-den-theater-herzog-georg-ii-in-meiningen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/06/der_herzog_und_ich_musical_ueber_den_theater_herzog_georg_ii_dlf_20261206_1434_8db7fe87.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:ed565baa-0850-5131-861d-7148b5c49334",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Echt Foto! Fotografie zwischen Papier und Pixel im Museum für Fotografie, Berlin",
+    "summary": "Probst, Carsten www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-06T13:27:00.000Z",
+    "url": "https://www.deutschlandfunk.de/echt-foto-fotografie-zwischen-papier-und-pixel-im-museum-fuer-fotografie-berlin-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/06/echt_foto_fotografie_zwischen_papier_und_pixel_im_museum_dlf_20261206_1427_a4b6b861.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:6447b62f-b44c-5326-a87c-088b1eaebdc8",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Wetten, dass...\" - Die Kaulitzbrüder als neue Botschafter des alten Fernsehens?",
+    "summary": "Kröger, Jasmin www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-06T13:06:00.000Z",
+    "url": "https://www.deutschlandfunk.de/wetten-dass-die-kaulitzbrueder-als-neue-botschafter-des-alten-fernsehens-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/06/wetten_dass_die_kaulitzbrueder_als_neue_botschafter_des_dlf_20261206_1406_20b54be6.mp3?refId=kultur-heute-104",
+    "duration": "20 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "zeitzeichen:74f3cdbe745f2f5409932d7b09ad65e4",
     "source": "zeitzeichen",
     "sourceTitle": "WDR Zeitzeichen",
@@ -19,6 +352,31 @@
     "category": [
       "Geschichte",
       "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-5926549488047852",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Schlägt ein ganz neues Kapitel auf: Hundetrainer und Autor Martin Rütter",
+    "summary": "Martin Rütter gilt seit über zwei Jahrzehnten als Deutschlands bester Experte auf seinem Gebiet. Doch jetzt schlägt der beliebte Bestsellerautor und Entertainer ein ganz neues Kapitel auf. Unter dem Titel \"SCHLUSS! AUS!\" ist der 56-Jährige gestartet, um sich nach gut 25 Jahren und über 1.500 Live-Shows von den großen Arenen zu verabschieden. Warum ihm Tierschutz heute wichtiger ist als tosender Applaus und welche verrückten Anekdoten aus drei Jahrzehnten Hundeerziehung er im Gepäck hat, erzählt er auf dem Roten Sofa. Und er verrät, worauf sich seine Fans in Zukunft freuen dürfen.",
+    "date": "2026-12-05T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/schlaegt-ein-ganz-neues-kapitel-auf-hundetrainer-und-autor-martin-ruetter,audio-3640918.html",
+    "image": "https://images.ndr.de/image/c4ea3f99-052d-45c1-91eb-903b2a56b619/AAABoke0A6g/AAABnSStX0g/1x1-big/screenshot-272886.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-1015-5300.mp3",
+    "duration": "41 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
     ],
     "language": "de"
   },
@@ -69,136 +427,6 @@
     "category": [
       "Geschichte",
       "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:3c368ad8-c844-5d72-9fcd-6a8d158541dc",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Opfergruppen kritisieren Weimers Kolonialismus-Konzept",
-    "summary": "Rau, Hannah www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-04T14:52:00.000Z",
-    "url": "https://www.deutschlandfunk.de/opfergruppen-kritisieren-weimers-kolonialismus-konzept-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/opfergruppen_kritisieren_weimers_kolonialismus_konzept_dlf_20261204_1552_5ecc6bcd.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:98b8723c-fdce-5b64-94ed-b6c011c25448",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Geschichten aus der Sahara\" - Erzählungen von Sanmao",
-    "summary": "Lehmkuhl, Tobias www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-04T14:46:00.000Z",
-    "url": "https://www.deutschlandfunk.de/geschichten-aus-der-sahara-erzaehlungen-von-sanmao-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/geschichten_aus_der_sahara_erzaehlungen_von_sanmao_dlf_20261204_1546_93df065f.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:03c4e2ad-f49e-5a0d-8896-6551e146697b",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Das Hörrohr\" - Ulrike Ottinger inszeniert den Roman von L. Carrington am Gorki",
-    "summary": "Spreng, Eberhard www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-04T14:40:00.000Z",
-    "url": "https://www.deutschlandfunk.de/das-hoerrohr-ulrike-ottinger-inszeniert-den-roman-von-l-carrington-am-gorki-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/das_hoerrohr_ulrike_ottinger_inszeniert_den_roman_von_l_dlf_20261204_1540_74ddd12a.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:eeebdb3e-012a-5877-9579-2271d7b99536",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kultur in Berlin - Enttäuschung über Koalitionsverhandlungen",
-    "summary": "van Laak, Claudia www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-04T14:28:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kultur-in-berlin-enttaeuschung-ueber-koalitionsverhandlungen-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/kultur_in_berlin_enttaeuschung_ueber_koalitionsverhandlungen_dlf_20261204_1528_8bd39133.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:9bb944e6-65d1-550a-9e9b-0eccf7a6b4b3",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "100 Jahre Bauhaus. Die AfD und die Kulturpolitik in Sachsen-Anhalt",
-    "summary": "Kröger, Jasmin; Wittstock, Ulrich www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-04T14:12:00.000Z",
-    "url": "https://www.deutschlandfunk.de/100-jahre-bauhaus-die-afd-und-die-kulturpolitik-in-sachsen-anhalt-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/04/100_jahre_bauhaus_die_afd_und_die_kulturpolitik_in_sachsen_dlf_20261204_1512_bad133b2.mp3?refId=kultur-heute-104",
-    "duration": "16 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
     ],
     "language": "de"
   },
@@ -273,233 +501,6 @@
     "category": [
       "Wissenschaft",
       "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "detektor-fm-spektrum:b2e61042-6eb1-4d92-a832-e7578dbf5247",
-    "source": "detektor-fm-spektrum",
-    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
-    "type": "rss",
-    "title": "Interview: Wie kommt die Bikepacking Bande in euer Buch, Eva und Stefan?",
-    "summary": "<p>In dieser Ausgabe von „Antritt“ geht es mit <strong>Eva Doschek und Stefan Barth</strong> um ihr Kinderbuchprojekt „Bikepacking Bande“, dessen erster Band im September 2026 erschienen ist.</p>\nÜbers Buch aufs Rad\n<p>Wie kommen Kinder heute eigentlich aufs Rad? Stefan Barth und Eva Doschek haben sich diese Frage gestellt und auf einer großen Tischdecke eine Idee entwickelt. Der Bikepacker und Ultracycling-Coach und die Sozialpädagogin, die in einer KiTa-Leitung tätig ist, haben sich die Bikepacking Bande ausgedacht. Dabei handelt es sich um die Geschichte der Freundschaft von Alpay, Tilda und Timothy, die gemeinsam Abenteuer erleben – auf und neben dem Rad. Der Auftakt dieser Geschichte ist im September 2026 unter dem Titel „Bikepacking Bande – Der Fahrradführerschein“ als Buch erschienen.</p>\nBikepacking Bande mit Buch, Podcast und Tutorials\n<p>Dabei handelt es sich um Band 1 der Kinderbuchreihe rund ums Fahrrad, der sich vor allem an Kinder im Grundschulalter richtet. Begleitend zum Buch gibt es außerdem einen Podcast, in dem einzelne Kapitel des ersten Bandes von bekannten Fahrradmenschen wie Nina Hoffmann, André Greipel, Jana Kesenheimer und einigen anderen vorgelesen werden. Außerdem stellen Eva und Stefan Tutorials zur Verfügung, in denen es um Themen wie Vorfahrtsregeln, Gefahrenbremsungen und mehr geht.</p>\n<p>Woher die Idee zur Bikepacking Bande stammt und was sie mit der Reihe vorhaben, worauf es ihnen in ihrem Kinderfahrradbuchprojekt ankommt und auf welche Lieblingsszene sie sich einigen können, darüber spricht Gerolf in dieser Ausgabe des „Antritts“ mit Eva Doschek und Stefan Barth.</p>\nAntritt bei Steady und Apple Rückenwind geben\n<p>Der „Antritt“ ist für alle hörbar, weil uns ein wunderbares Antritt-Peloton auf Steady unterstützt. Wer uns dort Rückenwind gibt, kann unsere Folgen früher hören, sich an speziellen Peloton-Episoden beteiligen und die eigenen Themen im „Antritt“ platzieren. Diese und noch mehr Vorteile gibt es schon ab 3 Euro im Monat. Für Ende 2026 haben wir ein Ziel: Wir wollen 400 Menschen im Peloton werden! Schaut doch mal bei Steady vorbei, wenn ihr uns unterstützen wollt.</p>\n<p>Übrigens: Auch bei Apple Podcasts Abonnements könnt ihr unseren Fahrradpodcast regelmäßig unterstützen und Episoden früher hören.</p>\n<p> </p>",
-    "date": "2026-12-04T04:15:52.000Z",
-    "url": "https://feedpress.me/link/19604/17556061/antritt-das-kinderbuchprojekt-bikepacking-bande-mit-eva-doschek-und-stefan-barth",
-    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261204antrittbikepackingbande.63.mp3",
-    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261204antrittbikepackingbande.63.mp3",
-    "duration": "48 Min",
-    "tags": [
-      "wissenschaft",
-      "forschung",
-      "bildung",
-      "gesellschaft"
-    ],
-    "category": [
-      "Wissenschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "detektor-fm-spektrum:https-detektor-fm-p-4118141",
-    "source": "detektor-fm-spektrum",
-    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
-    "type": "rss",
-    "title": "Straßennetz der alten Römer: Rückgrat des Reiches?",
-    "summary": "<p>Die alten Römer verbanden ihr gesamtes Imperium durch ein verzweigtes Netz an Straßen und Wegen. Diese waren für den Handel und den Austausch von Ideen wichtig, sowie für die Versorgung und Verlegung militärischer Truppen im Reich.</p>\n<p>Dieses Straßennetz war offenbar viel größer als bisher angenommen. Eine neue, hochauflösende digitale Karte, der frei zugängliche Online-Atlas „Itiner-e“, zeigt: Im 2. Jahrhundert n. Chr., zur Zeit der größten Ausdehnung des Imperiums, umfasste es vermutlich rund 300.000 Kilometer. Das sind etwa 111.000 Kilometer mehr als bislang bekannt.</p>\n<p>Ein internationales Forschungsteam hat dafür historische Quellen, archäologische Funde, topografische Karten und Satellitenaufnahmen miteinander kombiniert. Eine wichtige Rolle spielten dabei sogenannte Meilensteine. Die beschrifteten Steinsäulen markierten Entfernungen und verrieten den Forschenden, wo Straßen verliefen. Mehr als 8.000 Meilenstein-Standorte und rund 14.000 antike Orte flossen in die digitale Kartierung ein.</p>\nDie verschollenen Straßen der Römer\n<p>Dabei zeigt sich auch, dass die Römer keineswegs alle Straßen selbst erfanden. Vielmehr übernahmen sie bestehende Verkehrswege aus eroberten Gebieten und verbanden lokale Straßensysteme zu einem zusammenhängenden Netz, das das gesamte Reich durchzog.</p>\n<p>Allerdings ist der genaue Verlauf von gerade einmal 2,7 Prozent dieser Straßen gesichert. Deshalb dokumentiert die Karte nicht nur das Wissen über das römische Straßennetz, sondern auch die Unsicherheiten. Er soll Forschenden weltweit helfen, gezielt nach weiteren Überresten zu suchen. Die Entdeckungsgeschichte der römischen Straßen ist damit längst nicht abgeschlossen.</p>\n<p>Die Suche nach den verschollenen Straßen ist allerdings schwierig. Manche antiken Städte liegen heute unter Stauseen, andere Straßen wurden durch moderne Bebauung zerstört oder von veränderten Landschaften überdeckt. Historische Satellitenbilder aus der Zeit des Kalten Kriegs, alte Militärkarten und Rekonstruktionen antiker Landschaften helfen, solche Spuren wiederzuentdecken. Karina Schlott sagt: „Die Straßen waren das Rückgrat des römischen Reiches“.</p>\n<p><strong>Karin Schlott</strong> ist Redakteurin für Archäologie und Geschichte bei <em>Spektrum der Wissenschaft</em>. Im Gespräch mit <em>detektor.fm</em>-Moderator Marc Zimmer erklärt sie, wie wichtig das Straßennetz für die alten Römer war und welche neuen Erkenntnisse die digitale Karte liefert.</p>",
-    "date": "2026-12-04T04:00:55.000Z",
-    "url": "https://feedpress.me/link/19604/17556062/spektrum-podcast-roemer-strassen",
-    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261204spektrum-podcaststrasserom.63.mp3",
-    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261204spektrum-podcaststrasserom.63.mp3",
-    "duration": "25 Min",
-    "tags": [
-      "wissenschaft",
-      "forschung",
-      "bildung",
-      "gesellschaft"
-    ],
-    "category": [
-      "Wissenschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "detektor-fm-spektrum:https-detektor-fm-p-4119844",
-    "source": "detektor-fm-spektrum",
-    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
-    "type": "rss",
-    "title": "Dezember 2026: DAZWISCHEN beim Grimme Online Award 2026",
-    "summary": "In bester Gesellschaft beim Grimme Online Award\n<p>Der Grimme Online Award zeichnet herausragende journalistische und publizistische Angebote im Netz aus. Für detektor.fm ist schon die Nominierung unseres Podcasts DAZWISCHEN ein Erfolg: Sie rückt Sachsen-Anhalt und die Menschen, die sich dort für Demokratie und ein gutes Miteinander einsetzen, ins Rampenlicht und auf eine bundesweite Bühne.</p>\n<p>Damit steht DAZWISCHEN nicht allein da: Auch andere nominierte und ausgezeichnete Projekte beschäftigen sich mit Ostdeutschland, darunter das Online-Portal „Auf der Suche nach der DNA des Ostens“ oder der YouTube-Channel von Marc Keller aka „Marcant“. Bei der Preisverleihung wurde deutlich, wie viele unterschiedliche Projekte sich derzeit für Aufklärung, Journalismus und demokratische Werte starkmachen.</p>\nMinisterpräsidentenwahl in Magdeburg\n<p>In dieser Ausgabe „detektor.fm destilliert“ schildern <strong>Christian Bollert,</strong> <strong>Marie Landes</strong> und <strong>Leonard Schubert</strong> ihre Eindrücke vom Grimme Onliner Award 2026 und berichten, was euch demnächst bei DAZWISCHEN erwartet: In den kommenden Folgen stehen die Ministerpräsidentenwahl in Sachsen-Anhalt am 8. Dezember 2026 und die möglichen Folgen für das Land im Mittelpunkt.</p>\n<p>Im neuen Jahr startet der Podcast mit einem Gespräch mit Bischof Friedrich Kramer, dem Friedensbeauftragten der Evangelischen Kirche in Deutschland. Dabei soll es unter anderem um die gesellschaftliche Rolle der Kirche, mögliche Kürzungen und die Folgen für ihre karitative Arbeit gehen.</p>",
-    "date": "2026-12-04T04:00:21.000Z",
-    "url": "https://feedpress.me/link/19604/17556063/destilliert-dezember-2026-dazwischen-beim-grimme-online-award-2026",
-    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/021226destilliertdez26.63.mp3",
-    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/021226destilliertdez26.63.mp3",
-    "duration": "15 Min",
-    "tags": [
-      "wissenschaft",
-      "forschung",
-      "bildung",
-      "gesellschaft"
-    ],
-    "category": [
-      "Wissenschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-7524298500808663",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Blickt auf eine einzigartige Karriere zurück: Box-Weltmeisterin Regina Halmich",
-    "summary": "Zu den großen Erfolgen Regina Halmichs zählt auch, dass sie das Patriarchat im Boxen gehörig aufgemischt hat. Die Sportlerin blickt auf eine einzigartige Karriere zurück, die mit Judo, Karate sowie Kick- und Thaiboxen begann - bis sie schließlich zum Faustkampf kam. Zu ihrem 50. Geburtstag hat Regina Halmich nun ihre Herausforderungen, Triumphe und Rückschläge in der Autobiografie \"Herrin der Ringe\" zusammengefasst. Auf dem Roten Sofa wollen wir von ihr wissen, ob sich der Schmerz gelohnt hat.",
-    "date": "2026-12-03T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/blickt-auf-eine-einzigartige-karriere-zurueck-box-weltmeisterin-regina-halmich,audio-3635178.html",
-    "image": "https://images.ndr.de/image/1e1d98f0-cea2-4265-a7aa-f899433fd18a/AAABoj1e3yg/AAABnSStX0g/1x1-big/screenshot-271874.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1203/AU-20261203-2104-0900.mp3",
-    "duration": "38 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:d1cb4740-0d00-5318-ad9e-d0ce90546125",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Schluss mit Blackfacing - Mailänder Scala verzichtet auf Schminke für Otello",
-    "summary": "Allroggen, Antje www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-03T14:53:00.000Z",
-    "url": "https://www.deutschlandfunk.de/schluss-mit-blackfacing-mailaender-scala-verzichtet-auf-schminke-fuer-otello-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/schluss_mit_blackfacing_mailaender_scala_verzichtet_auf_dlf_20261203_1553_b5982dfb.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:dd0b5d76-b148-51ef-95b2-155cfc53f930",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Design für Alle” - Objekte für Menschen mit Einschränkungen in München",
-    "summary": "Plodroch, Ina; Fuchs, Caroline; Petry, Frauke www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-03T14:43:00.000Z",
-    "url": "https://www.deutschlandfunk.de/design-fuer-alle-objekte-fuer-menschen-mit-einschraenkungen-in-muenchen-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/design_fuer_alle_objekte_fuer_menschen_mit_einschraenkungen_dlf_20261203_1543_e3900d46.mp3?refId=kultur-heute-104",
-    "duration": "8 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:4b08c4d8-8844-5c6b-8b94-7abd954e59c3",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Delphine Horvilleur: \"Sermons sous les décombres\" - Predigten unter Trümmern",
-    "summary": "Krause, Suzanne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-03T14:36:00.000Z",
-    "url": "https://www.deutschlandfunk.de/delphine-horvilleur-sermons-sous-les-d-combres-predigten-unter-truemmern-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/delphine_horvilleur_sermons_sous_les_decombres_predigten_dlf_20261203_1536_fd8b3d6a.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:158ef1ee-b1d4-5d5d-b492-103daa64617c",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kritische Stimme: Nachruf auf den israelischen Historiker Moshe Zimmermann",
-    "summary": "Engelbrecht, Sebastian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-03T14:30:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kritische-stimme-nachruf-auf-den-israelischen-historiker-moshe-zimmermann-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/kritische_stimme_nachruf_auf_den_israelischen_historiker_dlf_20261203_1530_9788cfcf.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:bcc6918f-fdbb-552a-a518-fd5f6dc43b36",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Film „You Can See Everything“ - Wer manipuliert hier eigentlich wen?",
-    "summary": "Mit dem Unternehmen Theranos täuschte Elizabeth Holmes alle. In „You Can See Everything“ trifft die verurteilte Betrügerin auf den Comedian Nathan Fielder. In dem Duell der Inszenierungen verschwimmen die Grenzen zwischen Dokumentation und Fiktion. Nicodemus, Katja; Burg, Susanne; Raith, Anne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-03T14:15:00.000Z",
-    "url": "https://www.deutschlandfunk.de/filmstart-you-can-see-everything-100.html",
-    "image": "https://bilder.deutschlandfunk.de/a4/5f/04/37/a45f0437-2800-4844-a958-6ad90306e6b1/holmes-fielder-you-can-see-everything-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/03/filmstart_you_can_see_everything_dlf_20261203_1515_27852dc6.mp3?refId=kultur-heute-104",
-    "duration": "16 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
     ],
     "language": "de"
   }

@@ -1,5 +1,28 @@
 [
   {
+    "id": "zeitzeichen:d2a43574bde225892b2512d21e30f6d8",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Pearl Harbor: Der Tag, der die USA in den Weltkrieg zog",
+    "summary": "<p>Der 7.12.1941 ist ein Sonntag - der Überraschungsangriff der japanischen Streitkräfte auf den Stützpunkt Pearl Harbor trifft die USA unvorbereitet. Der Tag markiert den Wendepunkt im 2. Weltkrieg.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Christoph Tiemann:</strong><br><ul><li>wie der Krieg in Europa Japan Eroberungschancen in Asien verschafft,</li><li>von Parallelen zwischen der NS -Diktatur und dem japanischen Kaiserreich,</li><li>wie ein US-amerikanisches Ölembargo die Japaner trifft,</li><li>wie Donald Trump Japaner mit einem schlechten Scherz verärgert.</li></ul><br>Admiral Yamamoto Isoroku ist im Zweiten Weltkrieg Oberbefehlshaber der japanischen Flotte. Er kennt die USA gut, hat zwei Jahre in Harvard studiert und war Militärattaché in Washington. Für den Fall, dass es zum Krieg zwischen Japan und den USA kommt, sieht er die einzige Hoffnung für die Japaner darin, die US -Pazifikflotte aus der Luft zu zerstören.<br><br>Der 7. Dezember 1941 ist ein Sonntag. Ein japanischer Spion in Honolulu beobachtet die Truppenbewegungen in Pearl Harbor und empfiehlt diesen Tag für den Angriff. Denn die US-Flotte liegt fast vollständig im Hafen und die Wachsamkeit der Besatzungen ist gering.<br><br>Nach zwei Angriffswellen kehren die japanischen Flugzeuge zu ihrer Flotte zurück. In Pearl Harbor sind über 2.400 Amerikaner gestorben und 1.000 weitere verletzt, fast 20 Schiffe sind versenkt und mehr als 300 Flugzeuge zerstört oder beschädigt.<br><br>Am folgenden Tag erklären die USA Japan den Krieg - und drei Tage später das mit Japan verbündete Deutsche Reich den USA. <br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Dr. Takuma Melber, Historiker</li><li>Takuma Melber: Pearl Harbor. München 2016</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/gesellschaft/politik/us-wahlen/franklin-d-roosevelt-100.html\" rel=\"noopener\" target=\"_blank\">US-Präsidenten - Franklin D. Roosevelt</a></li><li>Planet Wissen: <a href=\"https://www1.wdr.de/www.planet-wissen.de/geschichte/nationalsozialismus/der_zweite_weltkrieg/index.html\" rel=\"noopener\" target=\"_blank\">Der Zweite Weltkrieg</a></li><li>Planet Wissen: <a href=\"https://www1.wdr.de/www.planet-wissen.de/kultur/asien/japan/japan-geschichte-100.html\" rel=\"noopener\" target=\"_blank\">Die Geschichte Japans</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Christoph Tiemann<br>Redaktion: Greta Hey und Frank Zirpins<br>Technik: Moritz Raestrup",
+    "date": "2026-12-07T05:00:38.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-pearl-harbor-der-tag-der-die-usa-in-den-weltkrieg-zog-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-angriff-pearl-harbor-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/03/043d52ef-73f1-4957-a6cd-9406fac4fc95/043d52ef-73f1-4957-a6cd-9406fac4fc95_MP3-128.mp3",
+    "duration": "15 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "zeitzeichen:74f3cdbe745f2f5409932d7b09ad65e4",
     "source": "zeitzeichen",
     "sourceTitle": "WDR Zeitzeichen",
@@ -542,29 +565,6 @@
     "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-party-bei-tiffany-truman-capotes-black-white-ball-100.html",
     "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-capote-black-and-white-ball-100~_v-Podcast.jpg",
     "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/19/57bbc4d1-89ed-4857-8a03-b203cc61fd32/57bbc4d1-89ed-4857-8a03-b203cc61fd32_MP3-128.mp3",
-    "duration": "15 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeitzeichen:41d3ae66b4bc7a7085f422e7157bedaa",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Chlodwig I.: Wie ein Frankenkönig Gallien erobert",
-    "summary": "<p>Chlodwig besiegt Rivalen, vereint fränkische Teilreiche und lässt sich taufen. Sein Aufstieg prägt Europa weit über das Ende der Antike hinaus. Er stirbt am 27.11.511.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Claudia Friedrich:</strong><br><ul><li>wie Archäologen auf das Grab von Chlodwigs Vater stoßen,</li><li>warum ein Krieger wegen einer Vase sein Leben verliert,</li><li>welche Rolle Chlodwigs Frau bei seiner Annäherung an das Christentum spielt,</li><li>warum Chlodwig später zum Vorbild französischer Könige wird.</li></ul><br>Chlodwig I. wächst in einer Zeit auf, in der das Weströmische Reich zerfällt und zahlreiche Herrscher um die Macht in Gallien kämpfen. Der Spross der Merowinger-Dynastie setzt sich mit militärischem Geschick, politischen Bündnissen und großer Härte gegen Rivalen und den letzten römischen Machthaber nördlich der Alpen durch und schafft das erste fränkische Großreich.<br><br>Zugleich vollzieht er einen folgenreichen Wandel: Der heidnische Krieger lässt sich taufen und bindet die christliche Kirche eng an seine Herrschaft. Sein Frankenreich wird zum Ausgangspunkt der französischen und deutschen Geschichte und prägt die politische Ordnung des frühen Mittelalters weit über seinen Tod am 27. November 511 hinaus. Chlodwig I. geht daher als Begründer Europas in die Geschichte ein.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Matthias Becher (Autor und Professor für mittelalterliche Geschichte an der Universität Bonn) </li><li>Gregor von Tours: Zehn Bücher Geschichten. Vollständig überarbeitete Übersetzung. Wiesbaden 2021</li><li>Matthias Becher: Chlodwig I. Der Aufstieg der Merowinger und das Ende der antiken Welt. München 2011</li><li>Mischa Meier und Steffen Patzold (Hg.): Chlodwigs Welt. Organisation von Herrschaft um 500 (Reihe: Roma Aeterna). Stuttgart 2014</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-karl-martell-schlacht-tours-poitiers-100.html\" rel=\"noopener\" target=\"_blank\">25. Oktober 732 - Karl Martell und die Schlacht bei Tours und Poitiers</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/koenig-pippin-100.html\" rel=\"noopener\" target=\"_blank\">24.09.0768 - Todestag von König Pippin III.</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autorin: Claudia Friedrich<br>Redaktion: Sefa Inci Suvak und Ronald Feisel",
-    "date": "2026-11-27T05:00:14.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-chlodwig-i-wie-ein-frankenkoenig-gallien-erobert-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-chlodwig-I-100~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/17/57fcf588-a519-4e60-819c-0e639c29d239/57fcf588-a519-4e60-819c-0e639c29d239_MP3-128.mp3",
     "duration": "15 Min",
     "tags": [
       "geschichte",
