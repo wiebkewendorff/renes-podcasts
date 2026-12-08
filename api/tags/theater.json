@@ -1,5 +1,161 @@
 [
   {
+    "id": "dlf-kultur-heute:604e0af6-9e3d-5319-bb65-d414685e1cf1",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Buchhändler Thalia will auch KI-Titel verkaufen",
+    "summary": "Herbstreuth, Mike www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-08T14:51:00.000Z",
+    "url": "https://www.deutschlandfunk.de/buchhaendler-thalia-will-auch-ki-titel-verkaufen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/buchhaendler_thalia_will_auch_ki_titel_verkaufen_dlf_20261208_1551_3b5c21da.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:3c3862a1-7efe-5644-ba04-6472017c457b",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Stefan Thurner: \"Die Bubble-Gesellschaft. Wie Gemeinschaften funktionieren ...\"",
+    "summary": "Kaindltorfer, Günter www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-08T14:44:00.000Z",
+    "url": "https://www.deutschlandfunk.de/stefan-thurner-die-bubble-gesellschaft-wie-gemeinschaften-funktionieren-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/stefan_thurner_die_bubble_gesellschaft_wie_gemeinschaften_dlf_20261208_1544_ef67af98.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:a17cd482-5869-5d72-b40c-f440d6f40e99",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Warum die New York Times 330 Millionen Dollar für Filmlaienkritik zahlt",
+    "summary": "Roxborough, Scott www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-08T14:33:00.000Z",
+    "url": "https://www.deutschlandfunk.de/warum-die-new-york-times-330-millionen-dollar-fuer-filmlaienkritik-zahlt-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/warum_die_new_york_times_330_millionen_dollar_fuer_dlf_20261208_1533_e1660afa.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:9108d395-571b-5c91-a9a0-846282c1e5d2",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Nicht nur zum Weltklimatag - Verhältnis Mensch und Natur im Wandel",
+    "summary": "Reinhardt, Anja; Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-08T14:21:00.000Z",
+    "url": "https://www.deutschlandfunk.de/nicht-nur-zum-weltklimatag-verhaeltnis-mensch-und-natur-im-wandel-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/nicht_nur_zum_weltklimatag_verhaeltnis_mensch_und_natur_im_dlf_20261208_1521_bc60c1b1.mp3?refId=kultur-heute-104",
+    "duration": "13 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d95be683-e0db-5f51-85b4-03631f0cf758",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Blitzlicht auf ein Momentum Demokratie-Geschichte - Jana Hensel im Gespräch",
+    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-08T14:13:00.000Z",
+    "url": "https://www.deutschlandfunk.de/blitzlicht-auf-ein-momentum-demokratie-geschichte-jana-hensel-im-gespraech-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/blitzlicht_auf_ein_momentum_demokratie_geschichte_jana_dlf_20261208_1513_d95df561.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:6a776392-3b0b-5f33-93d6-5aa461197b0e",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kultur aktuell 08.12.2026, komplette Sendung",
+    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-08T14:10:00.000Z",
+    "url": "https://www.deutschlandfunk.de/kultur-aktuell-08-12-2026-komplette-sendung-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/kultur_aktuell_08122026_komplette_sendung_dlf_20261208_1510_a34fa939.mp3?refId=kultur-heute-104",
+    "duration": "47 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:a9518445-a3ca-5b4a-a178-8f5992df28ed",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -89,162 +245,6 @@
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/gary_shteyngart_vera_oder_die_wahrheit_ueber_amerika_dlf_20261207_1534_bc142de5.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:5d67e021-b2d0-5573-b584-5fdf914be90a",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Virtuelle Bühne, echtes Popereignis? Drake live in Fortnite",
-    "summary": "Beger, Lars Hendrik www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-07T14:27:00.000Z",
-    "url": "https://www.deutschlandfunk.de/virtuelle-buehne-echtes-popereignis-drake-live-in-fortnite-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/virtuelle_buehne_echtes_popereignis_drake_live_in_fortnite_dlf_20261207_1527_021204a6.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:d9d1c9a9-e2cb-5b51-9f3d-e97c27989670",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "K-Pop und Asian Skin Care: Südkorea - Die neue popkulturelle Superpower?",
-    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-07T14:11:00.000Z",
-    "url": "https://www.deutschlandfunk.de/k-pop-und-asian-skin-care-suedkorea-die-neue-popkulturelle-superpower-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/k_pop_und_asian_skin_care_suedkorea_die_neue_popkulturelle_dlf_20261207_1511_610fdffa.mp3?refId=kultur-heute-104",
-    "duration": "15 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:564a8bd8-e03a-5038-91e2-c0cb4661c242",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Therapeut der Republik\" - Historiker Hannes Heer mit 85 Jahren gestorben",
-    "summary": "Fitzel, Tomas www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-06T13:43:00.000Z",
-    "url": "https://www.deutschlandfunk.de/therapeut-der-republik-historiker-hannes-heer-mit-85-jahren-gestorben-102.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/06/therapeut_der_republik_historiker_hannes_heer_mit_85_jahren_dlf_20261206_1443_17b9a4e1.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:1198ef1f-ccbc-5c64-8795-b80c96f249cd",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Der Herzog und ich\" - Musical über den Theater-Herzog Georg II in Meiningen",
-    "summary": "Friedrich, Uwe www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-06T13:34:00.000Z",
-    "url": "https://www.deutschlandfunk.de/der-herzog-und-ich-musical-ueber-den-theater-herzog-georg-ii-in-meiningen-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/06/der_herzog_und_ich_musical_ueber_den_theater_herzog_georg_ii_dlf_20261206_1434_8db7fe87.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:ed565baa-0850-5131-861d-7148b5c49334",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Echt Foto! Fotografie zwischen Papier und Pixel im Museum für Fotografie, Berlin",
-    "summary": "Probst, Carsten www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-06T13:27:00.000Z",
-    "url": "https://www.deutschlandfunk.de/echt-foto-fotografie-zwischen-papier-und-pixel-im-museum-fuer-fotografie-berlin-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/06/echt_foto_fotografie_zwischen_papier_und_pixel_im_museum_dlf_20261206_1427_a4b6b861.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:6447b62f-b44c-5326-a87c-088b1eaebdc8",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Wetten, dass...\" - Die Kaulitzbrüder als neue Botschafter des alten Fernsehens?",
-    "summary": "Kröger, Jasmin www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-06T13:06:00.000Z",
-    "url": "https://www.deutschlandfunk.de/wetten-dass-die-kaulitzbrueder-als-neue-botschafter-des-alten-fernsehens-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/06/wetten_dass_die_kaulitzbrueder_als_neue_botschafter_des_dlf_20261206_1406_20b54be6.mp3?refId=kultur-heute-104",
-    "duration": "20 Min",
     "tags": [
       "kultur",
       "theater",
