@@ -1,5 +1,28 @@
 [
   {
+    "id": "zeitzeichen:00faed8f5c39e4b89988d1b2bb66a258",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Die Guadalupe: Mexikos verehrte Jungfrau Maria",
+    "summary": "<p>Ein armer Indigener soll am 9. Dezember 1531 der Jungfrau von Guadalupe begegnet sein. Historische Belege fehlen. Wie konnte ihre Geschichte ein ganzes Land bewegen?</p><br><br><p><strong>In diesem Zeitzeichen erzählt Wolfgang Meyer:</strong><br><ul><li>warum die Existenz Juan Diegos bei Historikerinnen und Historikern umstritten ist,</li><li>wie die Azteken unter den spanischen Eroberern leiden,</li><li>wie aus Tenochtitlán das heutige Mexiko-Stadt wird,</li><li>wie Juan Diego am 31. Juli 2002 als erster Amerikaner mit indigener Herkunft in den Stand der Heiligen aufsteigt.</li></ul><br>In der Morgendämmerung des 9. Dezembers 1531 soll ein Mann auf den Berg Tepeyac gegangen sein, nahe dem heutigen Mexiko-Stadt. Er ist vermutlich ein armer Bauer, den die Franziskaner um 1524 auf den Namen Juan Diego getauft haben.<br><br>Oben auf dem Tepeyac steht eine Frau, die zu Juan Diego spricht. Sie sei die Jungfrau Maria und wolle, dass ihr an dieser Stelle eine Kapelle errichtet wird. Juan solle zum Bischof gehen und ihm sagen, dass sie ihn schicke.<br><br>Also geht Juan Diego zum Bischof Juan de Zumárraga. Der hört ihn an, zweifelt und will ein Zeichen. Er wird es bekommen. Juans Onkel wird krank, drei Tage nach der ersten Erscheinung. Juan will einen Priester holen.<br><br>Am Berg begegnet ihm wieder die geheimnisvolle Frau. Der Onkel sei wieder gesund, sagt sie. Juan solle Blumen für den Bischof pflücken. Trotz Schnees findet Juan blühende Rosen und nimmt sie in seinen Mantel. Als er sie vor dem Bischof ausschüttet, zeichnet sich in seinem Mantel das Bild der Jungfrau Maria ab. Der Bischof erkennt darin das Bild der \"Jungfrau von Guadalupe\", worauf er die Erlaubnis zum Bau der Kapelle gibt.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Prof. Dr. Silke Hensel, Professorin für Iberische und Lateinamerikanische Geschichte, Universität zu Köln</li><li>Silke Hensel: \"Von der Eroberin zur Nationalheiligen. Die Virgen de Guadalupe in Mexiko\". In: Dieter R. Bauer, Klaus Herbers, Gabriela Signori (Hg.): Patriotische Heilige. Stuttgart 2007</li><li>Richard Nebel: Santa María Tonantzin, Virgen de Guadalupe. Religiöse Kontinuität und Transformation in Mexiko. Immensee 1992</li><li>Stafford Poole: Our Lady of Guadalupe. The Origins and Sources of a Mexican National Symbol, 1531–1797. Tucson 1995</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/religion/maria_gottes_mutter_und_superheilige/pwiemarienverehrung100.html\" rel=\"noopener\" target=\"_blank\">Marienverehrung</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/metropolen/mexiko_stadt_mega_city_vor_mega_herausforderung/pwiediegeschichtemexikostadts100.html\" rel=\"noopener\" target=\"_blank\">Die Geschichte Mexiko-Stadts</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/voelker/azteken/azteken-intro-100.html\" rel=\"noopener\" target=\"_blank\">Die Azteken</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt</strong></a><strong>.<br></strong><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Wolfgang Meyer<br>Redaktion: Sefa Inci Suvak",
+    "date": "2026-12-09T05:00:54.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-die-guadalupe-mexikos-verehrte-jungfrau-maria-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/juan-diego-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/04/09a363b0-60fa-42e4-a156-3a0ac736c4bd/09a363b0-60fa-42e4-a156-3a0ac736c4bd_MP3-128.mp3",
+    "duration": "15 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "zeitzeichen:ea6ac7da57e43310e58088d7dd598528",
     "source": "zeitzeichen",
     "sourceTitle": "WDR Zeitzeichen",
@@ -248,29 +271,6 @@
     "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-kuenstlerin-marina-abramovic-ein-blick-in-menschliche-abgruende-100.html",
     "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-marina-abramovic-100~_v-Podcast.jpg",
     "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/25/02bde0be-12b7-4c07-a1f4-211401b229c1/02bde0be-12b7-4c07-a1f4-211401b229c1_MP3-128.mp3",
-    "duration": "15 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeitzeichen:ead7fa85a56a0f096f5af598167d9705",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Mord als Versicherungsfall: Das Massaker auf der Zong",
-    "summary": "<p>Für die Crew der \"Zong\" sind die Sklaven an Bord nur Fracht: 132 Menschen werfen sie am 29.11.1781 über Bord, um die Versicherung zu kassieren. Die Tat beschleunigt das Ende des Sklavenhandels.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Heiner Wember:</strong><br><ul><li>welche wirtschaftlichen Interessen hinter dem Massaker auf einem britischen Sklavenschiff stecken,</li><li>warum ein Gerichtsprozess über verlorene \"Fracht\" für große Empörung sorgt,</li><li> wie ausgerechnet eine Zuckerdose zum Symbol des Widerstands gegen die Sklaverei wird.</li></ul><br>Am 29. November 1781 beginnt auf dem britischen Sklavenschiff \"Zong\" ein grausames Massaker. Die Besatzung wirft 132 versklavte Männer, Frauen und Kinder ins Meer, viele von ihnen gefesselt. Angeblich reichen die Trinkwasservorräte nicht mehr aus. Doch hinter der Tat steckt ein wirtschaftliches Kalkül.<br><br>Als der Fall zwei Jahre später vor einem Londoner Gericht landet, geht es nicht um Mord, sondern um Geld. Die Schiffseigner fordern eine Entschädigung für die Sklaven von ihrer Versicherung. Der Prozess sorgt in der Öffentlichkeit für große Empörung und gibt einer noch jungen Bewegung entscheidenden Auftrieb: dem Kampf gegen die Sklaverei.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Andreas Eckert, Historiker mit Schwerpunkt afrikanische Geschichte und Kolonialgeschichte, Humboldt-Universität zu Berlin</li><li>James Walvin (emeritiert), Historiker und Experte für die Geschichte der Sklaverei, University of York, Großbritannien</li><li>James Walvin: The Zong - A Massacre, the Law & the End of Slavery, Yale 2011</li><li>Andreas Eckert: Geschichte der Sklaverei - Von der Antike bis ins 21. Jahrhundert, München 2024</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li><a href=\"https://www.ardsounds.de/episode/urn:ard:episode:99c0171da8f8a9ab/\" rel=\"noopener\" target=\"_blank\">Nat Turners blutige Rebellion: umstrittenes Fanal für Freiheit</a></li><li><a href=\"https://www.ardsounds.de/episode/urn:ard:episode:d0d07cd12f130911/\" rel=\"noopener\" target=\"_blank\">Eine Prinzessin als \"Erlöserin\"? Brasiliens Ende der Sklaverei</a></li><li><a href=\"https://www.ardsounds.de/episode/urn:ard:episode:a7253f3762c0e00f/\" rel=\"noopener\" target=\"_blank\">Der Muskatnuss-Kapitalismus von 1621 und die mörderischen Folgen</a></li><li><a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/sklaven110.html\" rel=\"noopener\" target=\"_blank\">20.08.1619 - Erste Sklaven in Nordamerika</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens!<br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macher hinter diesem Zeitzeichen: </strong><br>Autor: Heiner Wember<br>Redaktion: Frank Zirpins<br>Technik: Moritz Raestrup",
-    "date": "2026-11-29T05:00:08.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-mord-als-versicherungsfall-das-massaker-auf-der-zong-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-zong-massaker-100~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/16/64e00714-5003-45c5-b769-e18ad49c65b6/64e00714-5003-45c5-b769-e18ad49c65b6_MP3-128.mp3",
     "duration": "15 Min",
     "tags": [
       "geschichte",

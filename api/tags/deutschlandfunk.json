@@ -1,5 +1,161 @@
 [
   {
+    "id": "dlf-kultur-heute:82a64303-2161-56f4-80aa-9b57724afe7f",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Batman Sin City - Zum Tod des US-Comiczeichners Frank Miller",
+    "summary": "Dichmann, Markus www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:54:00.000Z",
+    "url": "https://www.deutschlandfunk.de/batman-sin-city-zum-tod-des-us-comiczeichners-frank-miller-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/batman_sin_city_zum_tod_des_us_comiczeichners_frank_miller_dlf_20261209_1554_89809a59.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:61187c3f-f3f0-50bb-bda5-b4ec1e615439",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Dianas \"Revenge Dress\": Sotheby's versteigert ein Stück Selbstermächtigung",
+    "summary": "Kröger, Jasmin www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:47:00.000Z",
+    "url": "https://www.deutschlandfunk.de/dianas-revenge-dress-sotheby-s-versteigert-ein-stueck-selbstermaechtigung-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/dianas_revenge_dress_sothebys_versteigert_ein_stueck_dlf_20261209_1547_088a7da6.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d7957edd-4fd3-504d-b1c4-570cd5cea32b",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Jon Fosse: Vaim. Das Hotel",
+    "summary": "Schröder, Christoph www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:41:00.000Z",
+    "url": "https://www.deutschlandfunk.de/jon-fosse-vaim-das-hotel-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/jon_fosse_vaim_das_hotel_dlf_20261209_1541_0d893c43.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:7aad67c9-fa5d-547d-b163-fca8f8cf682a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Leipziger Buchpreis zur Europäischen Verständigung geht an Tomasz Rózycki",
+    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:34:00.000Z",
+    "url": "https://www.deutschlandfunk.de/leipziger-buchpreis-zur-europaeischen-verstaendigung-geht-an-tomasz-r-zycki-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/leipziger_buchpreis_zur_europaeischen_verstaendigung_geht_an_dlf_20261209_1534_95881801.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:1ee2eb4d-3f99-578b-8ec0-b6a5936ba604",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Nerdige Spiele\" - Die Sieger des Deutschen Entwicklerpreises",
+    "summary": "Reymann-Schneider, Kristina; Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:19:00.000Z",
+    "url": "https://www.deutschlandfunk.de/nerdige-spiele-die-sieger-des-deutschen-entwicklerpreises-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/nerdige_spiele_die_sieger_des_deutschen_entwicklerpreises_dlf_20261209_1519_a5865d49.mp3?refId=kultur-heute-104",
+    "duration": "14 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:9ffd53b5-0f37-51b4-9ba2-636fb16f31e8",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Resignation ist keine Option: Soziologin Katharina Warda zu Sachsen-Anhalt",
+    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:12:00.000Z",
+    "url": "https://www.deutschlandfunk.de/resignation-ist-keine-option-soziologin-katharina-warda-zu-sachsen-anhalt-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/resignation_ist_keine_option_soziologin_katharina_warda_zu_dlf_20261209_1512_f7833ded.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:604e0af6-9e3d-5319-bb65-d414685e1cf1",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -104,58 +260,6 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:d95be683-e0db-5f51-85b4-03631f0cf758",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Blitzlicht auf ein Momentum Demokratie-Geschichte - Jana Hensel im Gespräch",
-    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:13:00.000Z",
-    "url": "https://www.deutschlandfunk.de/blitzlicht-auf-ein-momentum-demokratie-geschichte-jana-hensel-im-gespraech-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/blitzlicht_auf_ein_momentum_demokratie_geschichte_jana_dlf_20261208_1513_d95df561.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:6a776392-3b0b-5f33-93d6-5aa461197b0e",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kultur aktuell 08.12.2026, komplette Sendung",
-    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:10:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kultur-aktuell-08-12-2026-komplette-sendung-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/kultur_aktuell_08122026_komplette_sendung_dlf_20261208_1510_a34fa939.mp3?refId=kultur-heute-104",
-    "duration": "47 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
     "id": "dlf-das-feature:91450a9b-85ad-57c9-afb7-fdbc30f37866",
     "source": "dlf-das-feature",
     "sourceTitle": "Das Feature – Deutschlandfunk",
@@ -178,110 +282,6 @@
       "Gesellschaft",
       "Kultur",
       "Feature"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:a9518445-a3ca-5b4a-a178-8f5992df28ed",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Start in die Oscar-Saison mit den Golden-Globe-Nominierungen",
-    "summary": "Schäfer-Noske, Doris www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-07T14:52:00.000Z",
-    "url": "https://www.deutschlandfunk.de/start-in-die-oscar-saison-mit-den-golden-globe-nominierungen-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/start_in_die_oscar_saison_mit_den_golden_globe_nominierungen_dlf_20261207_1552_8e199546.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:2bdf247f-8590-52df-896f-fc265685f0eb",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "India Biennale - Zeitgenössische Kunst in historischen Stätten",
-    "summary": "Bodewein, Lena www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-07T14:47:00.000Z",
-    "url": "https://www.deutschlandfunk.de/india-biennale-zeitgenoessische-kunst-in-historischen-staetten-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/india_biennale_zeitgenoessische_kunst_in_historischen_dlf_20261207_1547_4217d8c3.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:e0a9089b-62ab-543b-b5a7-f5b24a08c49a",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Die Virtuosin - Zum Tod der Schriftstellerin Margriet de Moor",
-    "summary": "Zetzsche, Cornelia www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-07T14:41:00.000Z",
-    "url": "https://www.deutschlandfunk.de/die-virtuosin-zum-tod-der-schriftstellerin-margriet-de-moor-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/die_virtuosin_zum_tod_der_schriftstellerin_margriet_de_moor_dlf_20261207_1541_2a15b3d5.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:4177134c-f15a-592c-8e2c-2704feb70765",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Gary Shteyngart: \"Vera oder die Wahrheit über Amerika\"",
-    "summary": "Falcke, Eberhard www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-07T14:34:00.000Z",
-    "url": "https://www.deutschlandfunk.de/gary-shteyngart-vera-oder-die-wahrheit-ueber-amerika-104.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/gary_shteyngart_vera_oder_die_wahrheit_ueber_amerika_dlf_20261207_1534_bc142de5.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
     ],
     "language": "de"
   },

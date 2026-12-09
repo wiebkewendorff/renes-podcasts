@@ -1,41 +1,15 @@
 [
   {
-    "id": "dlf-kultur-heute:604e0af6-9e3d-5319-bb65-d414685e1cf1",
+    "id": "dlf-kultur-heute:82a64303-2161-56f4-80aa-9b57724afe7f",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Buchhändler Thalia will auch KI-Titel verkaufen",
-    "summary": "Herbstreuth, Mike www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:51:00.000Z",
-    "url": "https://www.deutschlandfunk.de/buchhaendler-thalia-will-auch-ki-titel-verkaufen-100.html",
+    "title": "Batman Sin City - Zum Tod des US-Comiczeichners Frank Miller",
+    "summary": "Dichmann, Markus www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:54:00.000Z",
+    "url": "https://www.deutschlandfunk.de/batman-sin-city-zum-tod-des-us-comiczeichners-frank-miller-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/buchhaendler_thalia_will_auch_ki_titel_verkaufen_dlf_20261208_1551_3b5c21da.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:3c3862a1-7efe-5644-ba04-6472017c457b",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Stefan Thurner: \"Die Bubble-Gesellschaft. Wie Gemeinschaften funktionieren ...\"",
-    "summary": "Kaindltorfer, Günter www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:44:00.000Z",
-    "url": "https://www.deutschlandfunk.de/stefan-thurner-die-bubble-gesellschaft-wie-gemeinschaften-funktionieren-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/stefan_thurner_die_bubble_gesellschaft_wie_gemeinschaften_dlf_20261208_1544_ef67af98.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/batman_sin_city_zum_tod_des_us_comiczeichners_frank_miller_dlf_20261209_1554_89809a59.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
     "tags": [
       "kultur",
@@ -52,16 +26,68 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:a17cd482-5869-5d72-b40c-f440d6f40e99",
+    "id": "dlf-kultur-heute:61187c3f-f3f0-50bb-bda5-b4ec1e615439",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Warum die New York Times 330 Millionen Dollar für Filmlaienkritik zahlt",
-    "summary": "Roxborough, Scott www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:33:00.000Z",
-    "url": "https://www.deutschlandfunk.de/warum-die-new-york-times-330-millionen-dollar-fuer-filmlaienkritik-zahlt-100.html",
+    "title": "Dianas \"Revenge Dress\": Sotheby's versteigert ein Stück Selbstermächtigung",
+    "summary": "Kröger, Jasmin www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:47:00.000Z",
+    "url": "https://www.deutschlandfunk.de/dianas-revenge-dress-sotheby-s-versteigert-ein-stueck-selbstermaechtigung-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/warum_die_new_york_times_330_millionen_dollar_fuer_dlf_20261208_1533_e1660afa.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/dianas_revenge_dress_sothebys_versteigert_ein_stueck_dlf_20261209_1547_088a7da6.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d7957edd-4fd3-504d-b1c4-570cd5cea32b",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Jon Fosse: Vaim. Das Hotel",
+    "summary": "Schröder, Christoph www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:41:00.000Z",
+    "url": "https://www.deutschlandfunk.de/jon-fosse-vaim-das-hotel-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/jon_fosse_vaim_das_hotel_dlf_20261209_1541_0d893c43.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:7aad67c9-fa5d-547d-b163-fca8f8cf682a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Leipziger Buchpreis zur Europäischen Verständigung geht an Tomasz Rózycki",
+    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:34:00.000Z",
+    "url": "https://www.deutschlandfunk.de/leipziger-buchpreis-zur-europaeischen-verstaendigung-geht-an-tomasz-r-zycki-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/leipziger_buchpreis_zur_europaeischen_verstaendigung_geht_an_dlf_20261209_1534_95881801.mp3?refId=kultur-heute-104",
     "duration": "7 Min",
     "tags": [
       "kultur",
@@ -78,43 +104,17 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:9108d395-571b-5c91-a9a0-846282c1e5d2",
+    "id": "dlf-kultur-heute:1ee2eb4d-3f99-578b-8ec0-b6a5936ba604",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Nicht nur zum Weltklimatag - Verhältnis Mensch und Natur im Wandel",
-    "summary": "Reinhardt, Anja; Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:21:00.000Z",
-    "url": "https://www.deutschlandfunk.de/nicht-nur-zum-weltklimatag-verhaeltnis-mensch-und-natur-im-wandel-100.html",
+    "title": "\"Nerdige Spiele\" - Die Sieger des Deutschen Entwicklerpreises",
+    "summary": "Reymann-Schneider, Kristina; Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:19:00.000Z",
+    "url": "https://www.deutschlandfunk.de/nerdige-spiele-die-sieger-des-deutschen-entwicklerpreises-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/nicht_nur_zum_weltklimatag_verhaeltnis_mensch_und_natur_im_dlf_20261208_1521_bc60c1b1.mp3?refId=kultur-heute-104",
-    "duration": "13 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:d95be683-e0db-5f51-85b4-03631f0cf758",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Blitzlicht auf ein Momentum Demokratie-Geschichte - Jana Hensel im Gespräch",
-    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:13:00.000Z",
-    "url": "https://www.deutschlandfunk.de/blitzlicht-auf-ein-momentum-demokratie-geschichte-jana-hensel-im-gespraech-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/blitzlicht_auf_ein_momentum_demokratie_geschichte_jana_dlf_20261208_1513_d95df561.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/nerdige_spiele_die_sieger_des_deutschen_entwicklerpreises_dlf_20261209_1519_a5865d49.mp3?refId=kultur-heute-104",
+    "duration": "14 Min",
     "tags": [
       "kultur",
       "theater",

@@ -1,5 +1,209 @@
 [
   {
+    "id": "dlf-kultur-heute:82a64303-2161-56f4-80aa-9b57724afe7f",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Batman Sin City - Zum Tod des US-Comiczeichners Frank Miller",
+    "summary": "Dichmann, Markus www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:54:00.000Z",
+    "url": "https://www.deutschlandfunk.de/batman-sin-city-zum-tod-des-us-comiczeichners-frank-miller-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/batman_sin_city_zum_tod_des_us_comiczeichners_frank_miller_dlf_20261209_1554_89809a59.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:61187c3f-f3f0-50bb-bda5-b4ec1e615439",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Dianas \"Revenge Dress\": Sotheby's versteigert ein Stück Selbstermächtigung",
+    "summary": "Kröger, Jasmin www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:47:00.000Z",
+    "url": "https://www.deutschlandfunk.de/dianas-revenge-dress-sotheby-s-versteigert-ein-stueck-selbstermaechtigung-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/dianas_revenge_dress_sothebys_versteigert_ein_stueck_dlf_20261209_1547_088a7da6.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d7957edd-4fd3-504d-b1c4-570cd5cea32b",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Jon Fosse: Vaim. Das Hotel",
+    "summary": "Schröder, Christoph www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:41:00.000Z",
+    "url": "https://www.deutschlandfunk.de/jon-fosse-vaim-das-hotel-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/jon_fosse_vaim_das_hotel_dlf_20261209_1541_0d893c43.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:7aad67c9-fa5d-547d-b163-fca8f8cf682a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Leipziger Buchpreis zur Europäischen Verständigung geht an Tomasz Rózycki",
+    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:34:00.000Z",
+    "url": "https://www.deutschlandfunk.de/leipziger-buchpreis-zur-europaeischen-verstaendigung-geht-an-tomasz-r-zycki-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/leipziger_buchpreis_zur_europaeischen_verstaendigung_geht_an_dlf_20261209_1534_95881801.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:1ee2eb4d-3f99-578b-8ec0-b6a5936ba604",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Nerdige Spiele\" - Die Sieger des Deutschen Entwicklerpreises",
+    "summary": "Reymann-Schneider, Kristina; Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:19:00.000Z",
+    "url": "https://www.deutschlandfunk.de/nerdige-spiele-die-sieger-des-deutschen-entwicklerpreises-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/nerdige_spiele_die_sieger_des_deutschen_entwicklerpreises_dlf_20261209_1519_a5865d49.mp3?refId=kultur-heute-104",
+    "duration": "14 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:9ffd53b5-0f37-51b4-9ba2-636fb16f31e8",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Resignation ist keine Option: Soziologin Katharina Warda zu Sachsen-Anhalt",
+    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:12:00.000Z",
+    "url": "https://www.deutschlandfunk.de/resignation-ist-keine-option-soziologin-katharina-warda-zu-sachsen-anhalt-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/resignation_ist_keine_option_soziologin_katharina_warda_zu_dlf_20261209_1512_f7833ded.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeitzeichen:00faed8f5c39e4b89988d1b2bb66a258",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Die Guadalupe: Mexikos verehrte Jungfrau Maria",
+    "summary": "<p>Ein armer Indigener soll am 9. Dezember 1531 der Jungfrau von Guadalupe begegnet sein. Historische Belege fehlen. Wie konnte ihre Geschichte ein ganzes Land bewegen?</p><br><br><p><strong>In diesem Zeitzeichen erzählt Wolfgang Meyer:</strong><br><ul><li>warum die Existenz Juan Diegos bei Historikerinnen und Historikern umstritten ist,</li><li>wie die Azteken unter den spanischen Eroberern leiden,</li><li>wie aus Tenochtitlán das heutige Mexiko-Stadt wird,</li><li>wie Juan Diego am 31. Juli 2002 als erster Amerikaner mit indigener Herkunft in den Stand der Heiligen aufsteigt.</li></ul><br>In der Morgendämmerung des 9. Dezembers 1531 soll ein Mann auf den Berg Tepeyac gegangen sein, nahe dem heutigen Mexiko-Stadt. Er ist vermutlich ein armer Bauer, den die Franziskaner um 1524 auf den Namen Juan Diego getauft haben.<br><br>Oben auf dem Tepeyac steht eine Frau, die zu Juan Diego spricht. Sie sei die Jungfrau Maria und wolle, dass ihr an dieser Stelle eine Kapelle errichtet wird. Juan solle zum Bischof gehen und ihm sagen, dass sie ihn schicke.<br><br>Also geht Juan Diego zum Bischof Juan de Zumárraga. Der hört ihn an, zweifelt und will ein Zeichen. Er wird es bekommen. Juans Onkel wird krank, drei Tage nach der ersten Erscheinung. Juan will einen Priester holen.<br><br>Am Berg begegnet ihm wieder die geheimnisvolle Frau. Der Onkel sei wieder gesund, sagt sie. Juan solle Blumen für den Bischof pflücken. Trotz Schnees findet Juan blühende Rosen und nimmt sie in seinen Mantel. Als er sie vor dem Bischof ausschüttet, zeichnet sich in seinem Mantel das Bild der Jungfrau Maria ab. Der Bischof erkennt darin das Bild der \"Jungfrau von Guadalupe\", worauf er die Erlaubnis zum Bau der Kapelle gibt.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Prof. Dr. Silke Hensel, Professorin für Iberische und Lateinamerikanische Geschichte, Universität zu Köln</li><li>Silke Hensel: \"Von der Eroberin zur Nationalheiligen. Die Virgen de Guadalupe in Mexiko\". In: Dieter R. Bauer, Klaus Herbers, Gabriela Signori (Hg.): Patriotische Heilige. Stuttgart 2007</li><li>Richard Nebel: Santa María Tonantzin, Virgen de Guadalupe. Religiöse Kontinuität und Transformation in Mexiko. Immensee 1992</li><li>Stafford Poole: Our Lady of Guadalupe. The Origins and Sources of a Mexican National Symbol, 1531–1797. Tucson 1995</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/religion/maria_gottes_mutter_und_superheilige/pwiemarienverehrung100.html\" rel=\"noopener\" target=\"_blank\">Marienverehrung</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/metropolen/mexiko_stadt_mega_city_vor_mega_herausforderung/pwiediegeschichtemexikostadts100.html\" rel=\"noopener\" target=\"_blank\">Die Geschichte Mexiko-Stadts</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/voelker/azteken/azteken-intro-100.html\" rel=\"noopener\" target=\"_blank\">Die Azteken</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt</strong></a><strong>.<br></strong><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Wolfgang Meyer<br>Redaktion: Sefa Inci Suvak",
+    "date": "2026-12-09T05:00:54.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-die-guadalupe-mexikos-verehrte-jungfrau-maria-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/juan-diego-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/04/09a363b0-60fa-42e4-a156-3a0ac736c4bd/09a363b0-60fa-42e4-a156-3a0ac736c4bd_MP3-128.mp3",
+    "duration": "15 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-9685412234056662",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Schauspieler und Social Media-Stars: Elena Uhlig und Fritz Karl",
+    "summary": "Ihre chaotisch-charmanten Geschichten aus dem Alltag teilen Elena Uhlig und Fritz Karl emsig auf Social Media. Nach vielen, vielen Jahren des wilden Zusammenlebens entschlossen sie sich 2023 zum standesamtlich besiegelten Bund und präsentieren dessen Folgen aktuell auf der Bühne: \"Die Ehe - eine feindliche Übernahme\" heißt ihr Programm, das selbstverständlich inspiriert von allerlei eigenen Erfahrungen eine Mischung aus Lesung und darstellerischer Glanzleistung bietet.",
+    "date": "2026-12-08T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/schauspieler-und-social-media-stars-elena-uhlig-und-fritz-karl,audio-3644730.html",
+    "image": "https://images.ndr.de/image/e9b76e58-6e14-4542-9702-96e9c51f41ee/AAABolbRhOc/AAABnSStX0g/1x1-big/screenshot-274190.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1208/AU-20261208-2152-4700.mp3",
+    "duration": "38 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:604e0af6-9e3d-5319-bb65-d414685e1cf1",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -48,212 +252,6 @@
     "category": [
       "Kultur",
       "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:a17cd482-5869-5d72-b40c-f440d6f40e99",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Warum die New York Times 330 Millionen Dollar für Filmlaienkritik zahlt",
-    "summary": "Roxborough, Scott www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:33:00.000Z",
-    "url": "https://www.deutschlandfunk.de/warum-die-new-york-times-330-millionen-dollar-fuer-filmlaienkritik-zahlt-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/warum_die_new_york_times_330_millionen_dollar_fuer_dlf_20261208_1533_e1660afa.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:9108d395-571b-5c91-a9a0-846282c1e5d2",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Nicht nur zum Weltklimatag - Verhältnis Mensch und Natur im Wandel",
-    "summary": "Reinhardt, Anja; Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:21:00.000Z",
-    "url": "https://www.deutschlandfunk.de/nicht-nur-zum-weltklimatag-verhaeltnis-mensch-und-natur-im-wandel-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/nicht_nur_zum_weltklimatag_verhaeltnis_mensch_und_natur_im_dlf_20261208_1521_bc60c1b1.mp3?refId=kultur-heute-104",
-    "duration": "13 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:d95be683-e0db-5f51-85b4-03631f0cf758",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Blitzlicht auf ein Momentum Demokratie-Geschichte - Jana Hensel im Gespräch",
-    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:13:00.000Z",
-    "url": "https://www.deutschlandfunk.de/blitzlicht-auf-ein-momentum-demokratie-geschichte-jana-hensel-im-gespraech-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/blitzlicht_auf_ein_momentum_demokratie_geschichte_jana_dlf_20261208_1513_d95df561.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:6a776392-3b0b-5f33-93d6-5aa461197b0e",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kultur aktuell 08.12.2026, komplette Sendung",
-    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:10:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kultur-aktuell-08-12-2026-komplette-sendung-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/kultur_aktuell_08122026_komplette_sendung_dlf_20261208_1510_a34fa939.mp3?refId=kultur-heute-104",
-    "duration": "47 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-das-feature:91450a9b-85ad-57c9-afb7-fdbc30f37866",
-    "source": "dlf-das-feature",
-    "sourceTitle": "Das Feature – Deutschlandfunk",
-    "type": "rss",
-    "title": "Berlin-St.-Florent - Landschaften lesen mit Julien Gracq",
-    "summary": "Unter den großen Schriftstellern Frankreichs ist Julien Gracq derjenige, der wenig Aufsehen um seine Person machte. Umso beredter, ja schier unergründlich, sind die Landschaften, die er beschreibt. Die Autorin hat in ihnen eine Zuflucht gefunden.<br> <br><strong>Das erwartet Euch in dieser Doku: </strong><br>Aus dem urbanen Lärm reiste Andra Joeckle hin zu Gracqs Geburtsort in Westfrankreich, hinein in ein Boot auf einen Nebenarm der Loire, die Èvre, wie einst Gracq. Selbstmörderfelsen, Cembalowiesen, Amazonien der Loire: der Abgleich der Wahrnehmungen Gracqs mit der eigenen wird zum Selbstversuch. Kann man sich in eine Landschaft hineinlesen? Kann Literatur Realität verändern? Die Antwort gibt die Rückkehr: Die Èvre fließt weiter, mitten in Berlin.<br><br>Mit besonderem Dank an den Leiter der Maison Julien Gracq, Jérémy Fabre, Jacques Boislève und Martine Marchand. <br><br>+++++<br><br>Andra Joeckle, 1967 in Freiburg geboren, studierte Deutsche Philologie in München und Paris. Sie lebt als Schriftstellerin und Übersetzerin in Berlin. Ihr Feature „Krakau mit Händen und Füßen“ (Deutschlandradio Kultur 2009) gewann den deutsch-polnischen Journalistenpreis. Sie war Stadtschreiberin in Hermannstadt, Rumänien. 2017 erschien ihr jüngstes Prosawerk „Novembertango“, entstanden nach dem Hörspiel „Das Tangotier“ (Deutschlandradio Kultur 2014). Zuletzt fürs Radio: „Kostbarkeiten, Sammelleidenschaft und Krise. Das wilde Phänomen der Zu-verschenken-Kartons“ (MDR 2024).<br><br>+++++<br><br><strong>Mehr zum Thema in der Deutschlandfunk-App*</strong><br><ul><li><a href=\"https://www.hoerspielundfeature.de/irre-gaerten-100.html\" rel=\"noopener\" target=\"_blank\">Von der gleichen Autorin ein Feature über Jorge Luis Borges: Irre Gärten</a></li></ul><br>++++<br><br>Mit: Dominique Horwitz<br>Ton: Jean Scymczak<br>Redaktion: Ingo Kottkamp<br>Regie: die Autorin<br>Deutschlandfunk 2026<br><br>+++++<br><br><strong>Unser Podcast-Tipp:</strong><br><a href=\"https://www.deutschlandfunk.de/doku-serie-100.html#abonnieren\" rel=\"noopener\" target=\"_blank\">Dlf Doku Serien</a><br><br>+++++<br>Wenn Euch <a href=\"https://www.deutschlandfunk.de/dlf-doku-100.html\" rel=\"noopener\" target=\"_blank\">Dlf Doku</a> gefällt, abonniert uns und empfehlt uns weiter. Feedback gerne an hoererservice@deutschlandradio.de</a>.<br><br>Noch mehr spannende Podcasts gibt‘s in der <a href=\"https://www.deutschlandfunk.de/apps-100.html\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>. Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
-    "date": "2026-12-08T07:01:00.000Z",
-    "url": "https://www.hoerspielundfeature.de/berlin-st-florent-landschaften-lesen-mit-julien-gracq-100.html",
-    "image": "https://bilder.deutschlandfunk.de/e3/89/e8/58/e389e858-faa3-4b6b-a6ca-5b5631f2f721/berlin-st-florent-julien-gracq-feature-bild-evre-loire-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/12/berlin_st_florent_landschaften_lesen_mit_julien_gracq_drk_20261212_1805_2811932f.mp3?refId=das-feature-104",
-    "duration": "50 Min",
-    "tags": [
-      "feature",
-      "dokumentation",
-      "gesellschaft",
-      "kultur",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Gesellschaft",
-      "Kultur",
-      "Feature"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeitzeichen:ea6ac7da57e43310e58088d7dd598528",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Hotel California: wo der amerikanische Traum zur Falle wird",
-    "summary": "<p>Am 8.12.1976 veröffentlichen die \"Eagles\" ihr erfolgreichstes Studioalbum. Hinter dem sonnigen Westcoast-Sound lauern Einsamkeit, Exzess und die Schattenseiten des Erfolgs.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Philip Ritter:</strong><br><ul><li>wie in einem besonderen Moment in Malibu Musikgeschichte geschrieben wird,</li><li>wie der Club \"The Troubadour \" zum Ausgangspunkt der Eagles-Geschichte wird,</li><li>und warum Eagles -Sänger Glenn Frey eine \"unüberbrückbare Kluft\" zwischen der Band und der amerikanischen \"Ostküsten-Presse\" beklagt.</li></ul><br>1972 veröffentlichen die Eagles ihr Debüt-Album. Einer der Songs heißt \" Take it Easy \". Die Nummer landet auf Platz 12 der US - Charts - nicht schlecht für den Anfang.<br><br>1973 produziert die Band mit dem zweiten Album \"Desperado\" eher einen Flop. Der Durchbruch gelingt erst mit dem Nachfolger \" On the Border \". Ihr viertes Album \" One of These Nights \" stürmt sogar weltweit die Charts. <br><br>Die fünfte Platte soll nichts Geringeres als ein Meisterwerk werden. Ein Juwel, an dem selbst die Journalisten nicht rumnörgeln können. So lautet zumindest der Plan der kreativen Köpfe der Band, Don Henley und Glenn Frey.<br><br>Auf diesem Album kommt die Band dann düsterer daher, lässt den gefälligen Country-Rock erst einmal hinter sich. Ihre Texte haben mehr Tiefe. Und die Kritiker? Als \"Hotel California\" am 8. Dezember 1976 erscheint, sind sie trotzdem mal wieder weniger hingerissen, als Henley und Frey hoffen.<br><br>Beim Publikum ist die Platte ein Riesenerfolg - an den die Band später nicht mehr anknüpfen kann. 1980 trennen sich die Eagles. Aber sie kommen 1994 noch einmal zusammen und spielen - in veränderter Besetzung - bis heute Live-Konzerte.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Maik Brüggemeyer, Musikjournalist, \"Rolling Stone\"</li><li>Udo Dahmen, Popmusik-Experte, ehem. Geschäftsführer der Popakademie Baden-Württemberg</li><li>Mick Wall: Eagles - Dark Desert Highway - How America’s Dream Band Turned into a Nightmare . London 2023</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-charles-manson-100.html\" rel=\"noopener\" target=\"_blank\">29.03.1971: Todesurteil gegen den Sektenführer Charles Manson</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/nordamerika/die_geschichte_kaliforniens/pwwbdiegeschichtekaliforniens100.html\" rel=\"noopener\" target=\"_blank\">Kalifornien</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/metropolen/los_angeles_stadt_der_engel/pwwblosangelesstadtderengel100.html\" rel=\"noopener\" target=\"_blank\">Los Angeles</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Philip Ritter<br>Redaktion: Christoph Tiegel, Greta Hey",
-    "date": "2026-12-08T05:00:38.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-hotel-california-wo-der-amerikanische-traum-zur-falle-wird-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-album-hotel-california-100~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/03/bd349108-8ec8-462f-bb42-c48b75909582/bd349108-8ec8-462f-bb42-c48b75909582_MP3-128.mp3",
-    "duration": "15 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeit-auch-das-noch:f2831364-18af-4a7e-ab5b-d49877256cc7",
-    "source": "zeit-auch-das-noch",
-    "sourceTitle": "Auch das noch? – DIE ZEIT",
-    "type": "rss",
-    "title": "Die Superkraft, die Menschen der KI voraushaben? Dieser Mann kennt sie",
-    "summary": "<p>Warum die Dummheit in einer Demokratie mindestens so wichtig ist wie Klugheit, erklärt der Philosoph <a href=\"https://manuel-scheidegger.de/\" rel=\"noopener\" target=\"_blank\">Manuel Scheidegger</a>. Denn nur wer Fehler und Nichtwissen zugebe, könne danach wirklich kreativ sein. Das aber könnten nur Menschen, die künstliche Intelligenz (KI) habe kein Verhältnis zu eigenen Fehlern. Sie sei daher zwar als Werkzeug bei der Lösung der Menschheitsprobleme hilfreich. Lösen aber könnten nur wir sie.</p><p>In jeder Folge von »Auch das noch? – Der freundliche Krisenpodcast« sprechen ZEIT-Politikredakteurin <a href=\"https://www.zeit.de/autoren/P/Petra_Pinzler/index.xml\" rel=\"noopener\" target=\"_blank\"> Petra Pinzler </a> und Wissenschaftsredakteur <a href=\"https://www.zeit.de/autoren/S/Stefan_Schmitt/index.xml\" rel=\"noopener\" target=\"_blank\"> Stefan Schmitt </a> über eine Krise der Gegenwart: Es geht um die Klimakrise, das Artensterben, die Energiekrise und Kriege. Jedes Mal hilft eine Expertin oder ein Experte dabei, zu verstehen, wie alles zusammenhängt. Nicht um zu verzweifeln, sondern weil Verstehen der erste Schritt zur Lösung ist. Und um Lösungen geht es natürlich auch.</p><p><strong>Shownotes</strong></p><ul><li>Das Buch, um das es im Gespräch geht: <a href=\"https://www.reclam.de/produktdetail/die-zukunft-der-intelligenz-9783150115824\" rel=\"noopener\" target=\"_blank\"><i>Die Zukunft der Intelligenz</i></a> von Manuel Scheidegger</li><li>Scheideggers Beratungsunternehmen heißt <a href=\"https://www.argumentedreality.de/\" rel=\"noopener\" target=\"_blank\">Argumented Reality</a></li><li>Der britische Politiker <a href=\"https://en.wikipedia.org/wiki/Rory_Stewart\" rel=\"noopener\" target=\"_blank\">Rory Stewart</a> wird im Gespräch als Beispiel für einen Politiker genannt, der sich als Minister für Wasser nicht auskannte und Bürgerräte forderte. </li><li>Der erwähnte <a href=\"https://www.andreasbrandhorst.de/2015/11/12/das-schiff/\" rel=\"noopener\" target=\"_blank\">Science-Fiction-Roman</a> ist von Andreas Brandhorst und heißt <i>Das Schiff</i>.</li><li>Immanuel Kant, <a href=\"https://www.projekt-gutenberg.org/kant/absicht/absicht.html\" rel=\"noopener\" target=\"_blank\"><i>Idee zu einer allgemeinen Geschichte in weltbürgerlicher Absicht</i></a><i>:</i> Hierher stammt das Zitat »aus so krummem Holze, als woraus der Mensch gemacht ist«, das im Podcast fällt.</li><li>Und über <a href=\"https://www.zeit.de/wissenschaft/2026-09/ki-klimaschutz-dekarbonisierung-krisenpodcast\" rel=\"noopener\" target=\"_blank\">Versprechen und Gefahren von KI</a> sprachen wir im Krisenpodcast zuletzt mit Bernhard Lorentz im September.</li><li>Wie KI durch Training auch kritische feministische oder ökologische Perspektiven aufgreifen kann, hat Vanessa de Oliveira Andreotti beschrieben. Das erwähnte Forschungsprojekt findet sich <a href=\"https://metarelationality.institute/research/\" rel=\"noopener\" target=\"_blank\">hier</a>. </li><li>Interessant ist dazu auch die <a href=\"https://kisd.de/studium/menschen/prof-dr-laura-popplow/\" rel=\"noopener\" target=\"_blank\">Forschung von Laura Popplow </a>von der Köln International School of Design.</li></ul><p><i>Senden Sie Kritik und Anregungen gerne per E-Mail an </i><i>krisen@zeit.de</i></a><i>.</i></p>\n<p><p><a href=\"https://cmk.zeit.de/cms/articles/15599/anzeige/podcast-werbepartnerinnen/hier-gibt-s-weitere-infos-zu-den-angeboten-unserer-werbepartner-innen\" rel=\"noopener\" target=\"_blank\"><strong>[ANZEIGE] Mehr über die Angebote unserer Werbepartnerinnen und -partner finden Sie HIER</strong></a><strong>.</strong></p><p><strong>[ANZEIGE] </strong>Mehr hören? Dann testen Sie unser <strong>Podcast-Abo</strong> mit Zugriff auf alle Doku-Podcasts, Bonusfolgen und unser Podcast-Archiv. <a href=\"https://premium.zeit.de/bestellung/4000032#start\" rel=\"noopener\" target=\"_blank\">Jetzt 4 Wochen kostenlos testen.</a> Und falls Sie uns nicht nur hören, sondern auch lesen möchten, testen Sie jetzt <strong>4 Wochen kostenlos DIE ZEIT.</strong> <a href=\"https://abo.zeit.de/podcast/?icode=01w0151k1100angaudall2312&utm_medium=audio&utm_source=podcast&utm_campaign=podcast_shownotes&utm_content=01w0151k1100angaudall2312&wt_zmc=audall.Int.zabo.podcast.podcast_shownotes.x\" rel=\"noopener\" target=\"_blank\">Hier geht’s zum Angebot</a><strong>.</strong></p>",
-    "date": "2026-12-08T04:55:00.000Z",
-    "url": "https://www.zeit.de/auch-das-noch-krisenpodcast",
-    "image": "https://image.simplecastcdn.com/images/a285da86-7be8-4859-bbb0-60bbf28425fb/f1e25ec7-2e55-45b6-a911-ce88f7d0b73e/3000x3000/auch-das-noch.jpg?aid=rss_feed",
-    "audio": "https://zeitonline.simplecastaudio.com/6debd049-34b3-4994-96b0-039fabb2761b/episodes/c40f56c3-ad44-49b9-8e7e-a43efbfd6962/audio/128/default.mp3?aid=rss_feed&awCollectionId=6debd049-34b3-4994-96b0-039fabb2761b&awEpisodeId=c40f56c3-ad44-49b9-8e7e-a43efbfd6962&feed=Sdxt6Bhy",
-    "duration": "59 Min",
-    "tags": [
-      "klima",
-      "krisen",
-      "umwelt",
-      "gesellschaft",
-      "politik",
-      "zeit"
-    ],
-    "category": [
-      "Öko-Wissenschaft",
-      "Gesellschaft",
-      "Politik"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "10-minuten-wissen-kunst:6b1769f975ec06d437f1a814",
-    "source": "10-minuten-wissen-kunst",
-    "sourceTitle": "10 Minuten Wissen – Kunst",
-    "type": "rss",
-    "title": "Katsushika Hokusai – Die große Welle vor Kanagawa: Zwischen dem Donnern der See und der Stille des Berges",
-    "summary": "<p>Wir haben gerade ein paar spannende Dinge für den Podcast in Arbeit und freuen uns schon darauf, euch bald mehr zu erzählen.</p><p>Bis dahin gibt’s diesenWoche nochmals eine unserer meistgehörten Folgen für euch. Viel Spaß beim Hören!</p><p>Die Vertonung dieser Folge erfolgte unter Einsatz künstlicher Intelligenz. Dieser Podcast wird produziert, recherchiert und geschrieben vom kunstliebenden Team von Storywise Studios.</p><br><p>Sie ist die wohl berühmteste Woge der Weltgeschichte: Eine blaue Wand aus Wasser, deren schäumende Gischt wie hunderte kleiner Krallen nach den Menschen greift. In dieser Folge von <strong>\"10 Minuten Wissen: Kunst\"</strong> tauchen wir ein in das tosende Meer von Katsushika Hokusai und sein Meisterwerk <strong>„Die große Welle vor Kanagawa“</strong>. Wir erkunden die Geschichte des „alten Mannes, der verrückt nach Malerei war“ und entdecken, wie ein preiswertes Massenprodukt aus dem 19. Jahrhundert zur globalen Ikone der Moderne wurde.</p><p>Wir reisen in das Japan der Edo-Zeit, eine Epoche zwischen strenger Isolation und verborgener Neugier auf den Westen. Dabei lüften wir das Geheimnis des revolutionären Preußisch Blaus und erklären, warum der heilige Berg Fuji im Zentrum des Chaos die eigentliche Hauptrolle spielt. Wir verfolgen den Weg des Holzschnitts von den Fischerbooten der Bucht von Tokio bis in die Ateliers von Van Gogh und Monet, wo Hokusais Wellenschlag die europäische Kunst für immer veränderte.</p><br><p><strong>Weiterführende Links:</strong></p><p>• <strong>Das Werk in hoher Auflösung:</strong> <a href=\"https://www.britishmuseum.org/our-work/international/international-touring-exhibitions/beyond-great-wave-works-hokusai-british-museum\" rel=\"noopener\" target=\"_blank\">The British Museum – Entdeckt die Details der „Großen Welle“</a></p><p>• <strong>Hokusai bei Google Arts & Culture:</strong> <a href=\"https://artsandculture.google.com/entity/hokusai/m0bwf4?hl=en\" rel=\"noopener\" target=\"_blank\">Virtuelle Ausstellungen und Hintergrundwissen</a></p><p>• <strong>Hintergrund zum Künstler (Deutsch):</strong> <a href=\"https://de.wikipedia.org/wiki/Katsushika_Hokusai\" rel=\"noopener\" target=\"_blank\">Wikipedia – Katsushika Hokusai</a></p><p>• <strong>Die legendäre Serie (Deutsch):</strong> <a href=\"https://de.wikipedia.org/wiki/36_Ansichten_des_Berges_Fuji\" rel=\"noopener\" target=\"_blank\">Wikipedia – 36 Ansichten des Berges Fuji</a></p><br><p>Kontakt & Unterstützung:</p><p>Hat euch die Folge gefallen? Dann hinterlasst uns bitte eine 5-Sterne-Bewertung und abonniert \"10 Minuten Wissen: Kunst\", um keine weitere Geschichte zu verpassen. Für Fragen, Feedback oder Themenwünsche erreicht ihr uns unter: kunst@10minutenwissen.de</p><p><br></p><ul><li>Business: podcasts@storywise.studio</li></ul> <p> Hosted on Acast. See <a href=\"https://acast.com/privacy\" rel=\"noopener\" target=\"_blank\">acast.com/privacy</a> for more information.",
-    "date": "2026-12-08T04:00:00.000Z",
-    "url": "https://shows.acast.com/10-minuten-wissen-kunst/episodes/katsushika-hokusai-die-groe-welle-vor-kanagawa-zwischen-dem",
-    "image": "https://assets.pippa.io/shows/cover/1759800233199-17f9f158-baea-414d-be22-ac88c96306e8.jpeg",
-    "audio": "https://sphinx.acast.com/p/open/s/68e4767f25822f0dae6eabf0/e/6b1769f975ec06d437f1a814/media.mp3",
-    "duration": "10 Min",
-    "tags": [
-      "kunst",
-      "kunstgeschichte",
-      "bildung",
-      "wissen",
-      "kultur"
-    ],
-    "category": [
-      "Kunst",
-      "Geschichte",
-      "Bildung"
     ],
     "language": "de"
   }

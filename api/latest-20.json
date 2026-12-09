@@ -1,5 +1,209 @@
 [
   {
+    "id": "dlf-kultur-heute:82a64303-2161-56f4-80aa-9b57724afe7f",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Batman Sin City - Zum Tod des US-Comiczeichners Frank Miller",
+    "summary": "Dichmann, Markus www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:54:00.000Z",
+    "url": "https://www.deutschlandfunk.de/batman-sin-city-zum-tod-des-us-comiczeichners-frank-miller-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/batman_sin_city_zum_tod_des_us_comiczeichners_frank_miller_dlf_20261209_1554_89809a59.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:61187c3f-f3f0-50bb-bda5-b4ec1e615439",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Dianas \"Revenge Dress\": Sotheby's versteigert ein Stück Selbstermächtigung",
+    "summary": "Kröger, Jasmin www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:47:00.000Z",
+    "url": "https://www.deutschlandfunk.de/dianas-revenge-dress-sotheby-s-versteigert-ein-stueck-selbstermaechtigung-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/dianas_revenge_dress_sothebys_versteigert_ein_stueck_dlf_20261209_1547_088a7da6.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d7957edd-4fd3-504d-b1c4-570cd5cea32b",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Jon Fosse: Vaim. Das Hotel",
+    "summary": "Schröder, Christoph www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:41:00.000Z",
+    "url": "https://www.deutschlandfunk.de/jon-fosse-vaim-das-hotel-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/jon_fosse_vaim_das_hotel_dlf_20261209_1541_0d893c43.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:7aad67c9-fa5d-547d-b163-fca8f8cf682a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Leipziger Buchpreis zur Europäischen Verständigung geht an Tomasz Rózycki",
+    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:34:00.000Z",
+    "url": "https://www.deutschlandfunk.de/leipziger-buchpreis-zur-europaeischen-verstaendigung-geht-an-tomasz-r-zycki-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/leipziger_buchpreis_zur_europaeischen_verstaendigung_geht_an_dlf_20261209_1534_95881801.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:1ee2eb4d-3f99-578b-8ec0-b6a5936ba604",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Nerdige Spiele\" - Die Sieger des Deutschen Entwicklerpreises",
+    "summary": "Reymann-Schneider, Kristina; Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:19:00.000Z",
+    "url": "https://www.deutschlandfunk.de/nerdige-spiele-die-sieger-des-deutschen-entwicklerpreises-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/nerdige_spiele_die_sieger_des_deutschen_entwicklerpreises_dlf_20261209_1519_a5865d49.mp3?refId=kultur-heute-104",
+    "duration": "14 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:9ffd53b5-0f37-51b4-9ba2-636fb16f31e8",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Resignation ist keine Option: Soziologin Katharina Warda zu Sachsen-Anhalt",
+    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-09T14:12:00.000Z",
+    "url": "https://www.deutschlandfunk.de/resignation-ist-keine-option-soziologin-katharina-warda-zu-sachsen-anhalt-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/resignation_ist_keine_option_soziologin_katharina_warda_zu_dlf_20261209_1512_f7833ded.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeitzeichen:00faed8f5c39e4b89988d1b2bb66a258",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Die Guadalupe: Mexikos verehrte Jungfrau Maria",
+    "summary": "<p>Ein armer Indigener soll am 9. Dezember 1531 der Jungfrau von Guadalupe begegnet sein. Historische Belege fehlen. Wie konnte ihre Geschichte ein ganzes Land bewegen?</p><br><br><p><strong>In diesem Zeitzeichen erzählt Wolfgang Meyer:</strong><br><ul><li>warum die Existenz Juan Diegos bei Historikerinnen und Historikern umstritten ist,</li><li>wie die Azteken unter den spanischen Eroberern leiden,</li><li>wie aus Tenochtitlán das heutige Mexiko-Stadt wird,</li><li>wie Juan Diego am 31. Juli 2002 als erster Amerikaner mit indigener Herkunft in den Stand der Heiligen aufsteigt.</li></ul><br>In der Morgendämmerung des 9. Dezembers 1531 soll ein Mann auf den Berg Tepeyac gegangen sein, nahe dem heutigen Mexiko-Stadt. Er ist vermutlich ein armer Bauer, den die Franziskaner um 1524 auf den Namen Juan Diego getauft haben.<br><br>Oben auf dem Tepeyac steht eine Frau, die zu Juan Diego spricht. Sie sei die Jungfrau Maria und wolle, dass ihr an dieser Stelle eine Kapelle errichtet wird. Juan solle zum Bischof gehen und ihm sagen, dass sie ihn schicke.<br><br>Also geht Juan Diego zum Bischof Juan de Zumárraga. Der hört ihn an, zweifelt und will ein Zeichen. Er wird es bekommen. Juans Onkel wird krank, drei Tage nach der ersten Erscheinung. Juan will einen Priester holen.<br><br>Am Berg begegnet ihm wieder die geheimnisvolle Frau. Der Onkel sei wieder gesund, sagt sie. Juan solle Blumen für den Bischof pflücken. Trotz Schnees findet Juan blühende Rosen und nimmt sie in seinen Mantel. Als er sie vor dem Bischof ausschüttet, zeichnet sich in seinem Mantel das Bild der Jungfrau Maria ab. Der Bischof erkennt darin das Bild der \"Jungfrau von Guadalupe\", worauf er die Erlaubnis zum Bau der Kapelle gibt.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Prof. Dr. Silke Hensel, Professorin für Iberische und Lateinamerikanische Geschichte, Universität zu Köln</li><li>Silke Hensel: \"Von der Eroberin zur Nationalheiligen. Die Virgen de Guadalupe in Mexiko\". In: Dieter R. Bauer, Klaus Herbers, Gabriela Signori (Hg.): Patriotische Heilige. Stuttgart 2007</li><li>Richard Nebel: Santa María Tonantzin, Virgen de Guadalupe. Religiöse Kontinuität und Transformation in Mexiko. Immensee 1992</li><li>Stafford Poole: Our Lady of Guadalupe. The Origins and Sources of a Mexican National Symbol, 1531–1797. Tucson 1995</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/religion/maria_gottes_mutter_und_superheilige/pwiemarienverehrung100.html\" rel=\"noopener\" target=\"_blank\">Marienverehrung</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/metropolen/mexiko_stadt_mega_city_vor_mega_herausforderung/pwiediegeschichtemexikostadts100.html\" rel=\"noopener\" target=\"_blank\">Die Geschichte Mexiko-Stadts</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/voelker/azteken/azteken-intro-100.html\" rel=\"noopener\" target=\"_blank\">Die Azteken</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt</strong></a><strong>.<br></strong><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Wolfgang Meyer<br>Redaktion: Sefa Inci Suvak",
+    "date": "2026-12-09T05:00:54.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-die-guadalupe-mexikos-verehrte-jungfrau-maria-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/juan-diego-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/04/09a363b0-60fa-42e4-a156-3a0ac736c4bd/09a363b0-60fa-42e4-a156-3a0ac736c4bd_MP3-128.mp3",
+    "duration": "15 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-9685412234056662",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Schauspieler und Social Media-Stars: Elena Uhlig und Fritz Karl",
+    "summary": "Ihre chaotisch-charmanten Geschichten aus dem Alltag teilen Elena Uhlig und Fritz Karl emsig auf Social Media. Nach vielen, vielen Jahren des wilden Zusammenlebens entschlossen sie sich 2023 zum standesamtlich besiegelten Bund und präsentieren dessen Folgen aktuell auf der Bühne: \"Die Ehe - eine feindliche Übernahme\" heißt ihr Programm, das selbstverständlich inspiriert von allerlei eigenen Erfahrungen eine Mischung aus Lesung und darstellerischer Glanzleistung bietet.",
+    "date": "2026-12-08T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/schauspieler-und-social-media-stars-elena-uhlig-und-fritz-karl,audio-3644730.html",
+    "image": "https://images.ndr.de/image/e9b76e58-6e14-4542-9702-96e9c51f41ee/AAABolbRhOc/AAABnSStX0g/1x1-big/screenshot-274190.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1208/AU-20261208-2152-4700.mp3",
+    "duration": "38 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:604e0af6-9e3d-5319-bb65-d414685e1cf1",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -104,58 +308,6 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:d95be683-e0db-5f51-85b4-03631f0cf758",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Blitzlicht auf ein Momentum Demokratie-Geschichte - Jana Hensel im Gespräch",
-    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:13:00.000Z",
-    "url": "https://www.deutschlandfunk.de/blitzlicht-auf-ein-momentum-demokratie-geschichte-jana-hensel-im-gespraech-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/blitzlicht_auf_ein_momentum_demokratie_geschichte_jana_dlf_20261208_1513_d95df561.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:6a776392-3b0b-5f33-93d6-5aa461197b0e",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kultur aktuell 08.12.2026, komplette Sendung",
-    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:10:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kultur-aktuell-08-12-2026-komplette-sendung-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/kultur_aktuell_08122026_komplette_sendung_dlf_20261208_1510_a34fa939.mp3?refId=kultur-heute-104",
-    "duration": "47 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
     "id": "dlf-das-feature:91450a9b-85ad-57c9-afb7-fdbc30f37866",
     "source": "dlf-das-feature",
     "sourceTitle": "Das Feature – Deutschlandfunk",
@@ -232,6 +384,54 @@
     "language": "de"
   },
   {
+    "id": "detektor-fm-spektrum:https-detektor-fm-p-4121423",
+    "source": "detektor-fm-spektrum",
+    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
+    "type": "rss",
+    "title": "Radeln fürs Klima: Ingenieurin bereist 38 Länder",
+    "summary": "Eine Radreise für Energiewende und Klimaschutz\n<p>Seit bald vier Jahren ist die Ingenieurin Jonna Beland mit dem Fahrrad unterwegs und sie hat ein klares Ziel für diese Reise: Sie möchte zeigen, was bei den Erneuerbaren Energien bereits funktioniert. Mehr als 52.000 Kilometer hat sie zurückgelegt, ist in insgesamt 38 Ländern gewesen und hat dort Kommunen, Forschungsinstitute und Energieprojekte besucht, um mit Menschen über Klimawandel, Energieeffizienz und Erneuerbare Energien zu sprechen. Ursprünglich war die Reise auf einen Zeitraum von zwei Jahren angelegt.</p>\n<p>Durch den Austausch mit Gründern, Entscheiderinnen, Wissenschaftlern und Multiplikatorinnen hat Jonna Beland die Erkenntnis gewonnen, dass viele Menschen den Erneuerbaren keineswegs grundsätzlich ablehnend gegenüber stehen, sagt sie. Sie möchten demnach vielmehr selbst beteiligt und ernst genommen werden.</p>\nSchmelzende Gletscher und fehlendes Wasser\n<p>Neben spannenden Energieprojekten hat Beland auf ihrer Reise auch die Folgen des Klimawandels mit eigenen Augen gesehen. Im Kaukasus und an anderen Orten dokumentierte sie schmelzende Gletscher. Auch Wasserknappheit wurde zum prägenden Thema: In Nordspanien erfuhr sie, dass eine Region bereits seit drei Jahren kein Grundwasser mehr zur Verfügung hat.</p>\n<p>\n<p>Für Beland steht deshalb fest, dass wir nicht länger über das Ob diskutieren sollten, sondern dass wir ins Handeln kommen müssen. Dabei setzt sie auf regionale Lösungen, die verschiedene Energiequellen wie Wind, Solar und Geothermie kombinieren. Auch im Alltag könne jeder Mensch etwas beitragen — etwa durch einen bewussteren Stromverbrauch, Balkonkraftwerke oder das Reduzieren Autofahrten.</p>\n<p>Was nach dreieinhalb Jahren Radreise ihre wichtigste Erkenntnis in Sachen Veränderungen ist, das erzählt<strong> Jonna Beland </strong>in dieser Folge von „Mission Energiewende“ im Gespräch mit <em>detektor.fm</em>-Moderatorin Ina Lebedjew.</p>",
+    "date": "2026-12-08T04:30:34.000Z",
+    "url": "https://feedpress.me/link/19604/17566072/mission-energiewende-radeln-fuers-klima",
+    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261208missionenergiewenderadreise.63.mp3",
+    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261208missionenergiewenderadreise.63.mp3",
+    "duration": "28 Min",
+    "tags": [
+      "wissenschaft",
+      "forschung",
+      "bildung",
+      "gesellschaft"
+    ],
+    "category": [
+      "Wissenschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "detektor-fm-spektrum:https-detektor-fm-p-4118289",
+    "source": "detektor-fm-spektrum",
+    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
+    "type": "rss",
+    "title": "Jahresrückblick 2026: Wie geht es dem Kunstmarkt?",
+    "summary": "Wie geht es dem Kunstmarkt?\n<p>Am Tiefpunkt angekommen, er rappelt sich wieder auf, im Höhenflug, so oder so ähnlich wurde der Kunstmarkt schon beschrieben. Wie erging es dem in diesem Jahr? „Der Auktionsmarkt hat sich erholt“, erzählt Elke Buhr, Chefredakteurin des <em>Monopol</em>-Magazins im Podcast, „wenn man aber mit Galerien spricht, besonders im mittleren Preissegment, da kann man jetzt nicht sagen, dass sie die ganze Zeit jubiliert haben. Also ich glaube, dass es irgendwie fragil ist mit stabilen Ausschlägen an der Spitze.“ Ähnliches zeigte sich auch schon in den vergangenen Jahren – die Märkte sind insgesamt angespannt, Grund dafür sind die Wirtschaftskrise ebenso wie geopolitische Konflikte und Kriege, wie etwa in der Ukraine oder dem Iran. Aber nicht nur das. Auch struktuell verändert sich gerade etwas im Kunstmarkt und das hängt auch mit Geldtransfer und einer damit einhergehenden Verlagerung von Vermögen.</p>\n<p>„Momentan erben einige Leute sehr viel Geld“, sagt Kunstmarktexpertin Jeni Fulton, „daher auch die  hohen Auktionspreise. Es ist Geld da, das investiert werden soll.“ Besonders Werke aus der Zeit des Impressionismus und Postimpressionismus seien da gerade gefragt. Zuletzt erzielt etwa ein Gemälde von Vincent van Gogh einen Rekordpreis von 190,4 Millionen US-Dollar bei Sotheby’s in New York. Weniger geakuft werden hingegen jüngere Werke aus der Zeit zwischen 1960 und 1990.</p>\n… und den Galerien?\n<p>Auch hier ist das Stimmungsbild gemischt. Der ehemalige Art Basel-Chef Mark Spiegler schrieb im Juni einen Titel für die New York Times den er mit „Art Galleries Are Not OK“ überschrieb. Die New Yorker Pace Gallery etwa strich mehr als 50 Künstlerinnen und Künstler aus seinem Programm und entließ rund 20 Prozent der Belegschaft. Auch Gagosian verkleinerte sich, ähnliches hört man auch von anderen führenden Galerien.</p>\n<p>Dabei haben Galerien eine wichtige Funktion im Kunstmarkt, denn sie bauen Karrieren auf. Sie sorgen dafür dass der Preis für ihre Wrke stabil bleibt und dass vor allem jüngere Künstlerinnen und Künstler langsam im Markt wachsen können. Sie haben Konakte zu Museen, Institutionen und Messen. Gleichzeitig wächst aber auch der Online-Handel mit Kunst, oft direkt über Social-Media. Zunächst vor allem mit Vorteilen für Käufer und Verkäufer. Denn Interessierte können direkt von den Künstlerinnen und Künstlern kaufen, ohne zwischengeschaltete Provision. „Auf der anderen Seite fällt natürlich dieses stabilisierende Faktor weg“, sagt Jeni Fulton, „also dass die Galerie beispielsweise bei niedrigen Auktionsangeboten einspringen können und das Werk selber ankaufen, um den Preis zu stützen.“ Genauso wie Marketing, Versicherung, Versand, ohne Galerien fällt das dann alles weg.</p>\n<p>In dieser Folge von „Kunst und Leben“, dem Podcast in Kooperation mit dem <em>Monopol-</em>Magazin, schaut <strong>Sara-Marie Plekat</strong> gemeinsam mit <strong>Elke Buhr </strong>– Chefredakteurin des <em>Monopol</em>-Magazins – und Kunstmarktexpertin<strong> Jeni Fulton </strong>noch mal auf das Bewegte Jahr für den Kunstmarkt zurück.</p>",
+    "date": "2026-12-08T04:00:08.000Z",
+    "url": "https://feedpress.me/link/19604/17566073/monopol-podcast-jahresrueckblick-2026",
+    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/081226monopol-podcastkunstmarktrueckblick.63.mp3",
+    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/081226monopol-podcastkunstmarktrueckblick.63.mp3",
+    "duration": "27 Min",
+    "tags": [
+      "wissenschaft",
+      "forschung",
+      "bildung",
+      "gesellschaft"
+    ],
+    "category": [
+      "Wissenschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "10-minuten-wissen-kunst:6b1769f975ec06d437f1a814",
     "source": "10-minuten-wissen-kunst",
     "sourceTitle": "10 Minuten Wissen – Kunst",
@@ -258,106 +458,27 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:a9518445-a3ca-5b4a-a178-8f5992df28ed",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "id": "ndr-being-the-beatles:rnd0-6613662159896867",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
     "type": "rss",
-    "title": "Start in die Oscar-Saison mit den Golden-Globe-Nominierungen",
-    "summary": "Schäfer-Noske, Doris www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-07T14:52:00.000Z",
-    "url": "https://www.deutschlandfunk.de/start-in-die-oscar-saison-mit-den-golden-globe-nominierungen-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/start_in_die_oscar_saison_mit_den_golden_globe_nominierungen_dlf_20261207_1552_8e199546.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
+    "title": "Entertainer Mike Krüger wird 75 und der NDR zeigt eine bewegende Doku",
+    "summary": "In den nunmehr fünf Jahrzehnten seiner Karriere tat Mike Krüger sich als besonders fleißiger Humorarbeiter hervor. Die Leute draußen erlebten ihn als nahbaren Künstler ohne Allüren. Einige Menschen begleitet er seit langer Zeit als guter Weggefährte. Und ein halbes Jahrhundert skandalfrei verheiratet sein muss man auch erstmal schaffen. In diesen Tagen wird der Fünfundsiebzigste gefeiert, weshalb ihm der NDR ein großartiges TV-Porträt zu Füßen legt und Mike Krüger genau deshalb auch aufs Rote Sofa kommt.",
+    "date": "2026-12-07T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/entertainer-mike-krueger-wird-75-und-der-ndr-zeigt-eine-bewegende-doku,audio-3642358.html",
+    "image": "https://images.ndr.de/image/9c56be99-6200-4bed-89b2-b61a2af955eb/AAABolG-9IE/AAABnSStX0g/1x1-big/screenshot-273596.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-2307-4800.mp3",
+    "duration": "40 Min",
     "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
       "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
+      "60er"
     ],
     "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:2bdf247f-8590-52df-896f-fc265685f0eb",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "India Biennale - Zeitgenössische Kunst in historischen Stätten",
-    "summary": "Bodewein, Lena www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-07T14:47:00.000Z",
-    "url": "https://www.deutschlandfunk.de/india-biennale-zeitgenoessische-kunst-in-historischen-staetten-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/india_biennale_zeitgenoessische_kunst_in_historischen_dlf_20261207_1547_4217d8c3.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:e0a9089b-62ab-543b-b5a7-f5b24a08c49a",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Die Virtuosin - Zum Tod der Schriftstellerin Margriet de Moor",
-    "summary": "Zetzsche, Cornelia www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-07T14:41:00.000Z",
-    "url": "https://www.deutschlandfunk.de/die-virtuosin-zum-tod-der-schriftstellerin-margriet-de-moor-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/die_virtuosin_zum_tod_der_schriftstellerin_margriet_de_moor_dlf_20261207_1541_2a15b3d5.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:4177134c-f15a-592c-8e2c-2704feb70765",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Gary Shteyngart: \"Vera oder die Wahrheit über Amerika\"",
-    "summary": "Falcke, Eberhard www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-07T14:34:00.000Z",
-    "url": "https://www.deutschlandfunk.de/gary-shteyngart-vera-oder-die-wahrheit-ueber-amerika-104.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/07/gary_shteyngart_vera_oder_die_wahrheit_ueber_amerika_dlf_20261207_1534_bc142de5.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
+      "Musik",
+      "Geschichte"
     ],
     "language": "de"
   },
@@ -383,129 +504,6 @@
     "category": [
       "Musik",
       "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeitzeichen:d2a43574bde225892b2512d21e30f6d8",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Pearl Harbor: Der Tag, der die USA in den Weltkrieg zog",
-    "summary": "<p>Der 7.12.1941 ist ein Sonntag - der Überraschungsangriff der japanischen Streitkräfte auf den Stützpunkt Pearl Harbor trifft die USA unvorbereitet. Der Tag markiert den Wendepunkt im 2. Weltkrieg.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Christoph Tiemann:</strong><br><ul><li>wie der Krieg in Europa Japan Eroberungschancen in Asien verschafft,</li><li>von Parallelen zwischen der NS -Diktatur und dem japanischen Kaiserreich,</li><li>wie ein US-amerikanisches Ölembargo die Japaner trifft,</li><li>wie Donald Trump Japaner mit einem schlechten Scherz verärgert.</li></ul><br>Admiral Yamamoto Isoroku ist im Zweiten Weltkrieg Oberbefehlshaber der japanischen Flotte. Er kennt die USA gut, hat zwei Jahre in Harvard studiert und war Militärattaché in Washington. Für den Fall, dass es zum Krieg zwischen Japan und den USA kommt, sieht er die einzige Hoffnung für die Japaner darin, die US -Pazifikflotte aus der Luft zu zerstören.<br><br>Der 7. Dezember 1941 ist ein Sonntag. Ein japanischer Spion in Honolulu beobachtet die Truppenbewegungen in Pearl Harbor und empfiehlt diesen Tag für den Angriff. Denn die US-Flotte liegt fast vollständig im Hafen und die Wachsamkeit der Besatzungen ist gering.<br><br>Nach zwei Angriffswellen kehren die japanischen Flugzeuge zu ihrer Flotte zurück. In Pearl Harbor sind über 2.400 Amerikaner gestorben und 1.000 weitere verletzt, fast 20 Schiffe sind versenkt und mehr als 300 Flugzeuge zerstört oder beschädigt.<br><br>Am folgenden Tag erklären die USA Japan den Krieg - und drei Tage später das mit Japan verbündete Deutsche Reich den USA. <br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Dr. Takuma Melber, Historiker</li><li>Takuma Melber: Pearl Harbor. München 2016</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/gesellschaft/politik/us-wahlen/franklin-d-roosevelt-100.html\" rel=\"noopener\" target=\"_blank\">US-Präsidenten - Franklin D. Roosevelt</a></li><li>Planet Wissen: <a href=\"https://www1.wdr.de/www.planet-wissen.de/geschichte/nationalsozialismus/der_zweite_weltkrieg/index.html\" rel=\"noopener\" target=\"_blank\">Der Zweite Weltkrieg</a></li><li>Planet Wissen: <a href=\"https://www1.wdr.de/www.planet-wissen.de/kultur/asien/japan/japan-geschichte-100.html\" rel=\"noopener\" target=\"_blank\">Die Geschichte Japans</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Christoph Tiemann<br>Redaktion: Greta Hey und Frank Zirpins<br>Technik: Moritz Raestrup",
-    "date": "2026-12-07T05:00:38.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-pearl-harbor-der-tag-der-die-usa-in-den-weltkrieg-zog-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-angriff-pearl-harbor-100~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/03/043d52ef-73f1-4957-a6cd-9406fac4fc95/043d52ef-73f1-4957-a6cd-9406fac4fc95_MP3-128.mp3",
-    "duration": "15 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-3082660564662646",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Große Liedersause mit mit Joja Wendt, Stefan Gwildis und Rolf Claussen",
-    "summary": "Auch in diesem Jahr heißt es wieder: \"DAS! ist mein Song\". Und es treten selbstverständlich auf: der Pianist und Entertainer Joja Wendt, unterstützt von Stefan Gwildis und Rolf Claussen, mit denen er die Formation Söhne Hamburgs bildet. Am Roten Sofa bringen sie Lieblingssongs unserer Zuschauerinnen und Zuschauer zur Aufführung - von Ballade bis Rock ‘n’ Roll.",
-    "date": "2026-12-06T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/grosse-liedersause-mit-mit-joja-wendt-stefan-gwildis-und-rolf-claussen,audio-3640926.html",
-    "image": "https://images.ndr.de/image/78365aed-0f8e-42ae-8161-46fc72fac9e7/AAABokzHoWA/AAABnSStX0g/1x1-big/screenshot-273214.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-1020-2600.mp3",
-    "duration": "44 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeitzeichen:74f3cdbe745f2f5409932d7b09ad65e4",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Geldfälscher im KZ: Die unglaubliche Geschichte des Adolf Burger",
-    "summary": "<p>Im Zweiten Weltkrieg zwangen die Nazis KZ-Häftlinge, Falschgeld zu drucken. Die Inhaftierten sollten nach der Aktion getötet werden. Doch Adolf Burger überlebt - und erzählt seine Geschichte bis zu seinem Tod am 6.12.2016, mit 99 Jahren...</p><br><br><p><strong>In diesem Zeitzeichen erzählt Daniela Wakonigg:</strong><br><ul><li>wie die Nazis mit Falschgeld die britische Wirtschaft erschüttern wollen,</li><li>weshalb ausgerechnet jüdische Drucker und Grafiker für das Geheimprojekt ausgewählt werden,</li><li>welche Privilegien die Häftlinge in der Fälscherwerkstatt erhalten,</li><li>warum die Beweise für diese Werkstatt in einem Bergsee in Österreich landen,</li><li>wie Adolf Burgers Buch \"Des Teufels Werkstatt\" zur Grundlage des oscarprämierten Films \"Die Fälscher\" wird.</li></ul><br>Im Konzentrationslager Sachsenhausen zwingt die SS rund 140 jüdische Häftlinge, für das geheime \"Unternehmen Bernhard\" britische Pfundnoten zu fälschen. Mit dem Falschgeld soll die Wirtschaft der Kriegsgegner geschwächt werden. Einer der Gefangenen ist der gelernte Drucker Adolf Burger, der zuvor bereits gefälschte Dokumente für verfolgte Juden hergestellt hat.<br><br>Die Männer arbeiten abgeschirmt vom übrigen Lager in einer streng geheimen Werkstatt. Sie wissen: Sobald das Projekt endet, sind sie als Mitwisser bedroht. Nach Kriegsende berichtet Burger öffentlich über die Vorgänge. Mit Büchern, Vorträgen und Gesprächen in Schulen kämpft er jahrzehntelang gegen das Vergessen der NS-Verbrechen.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Agnes Ohm (Leiterin der Sammlungsabteilungen der Gedenkstätte Sachsenhausen)</li><li>Adolf Burger: Des Teufels Werkstatt. Die größte Fälscheraktion der Geschichte. München 2007</li><li>Adolf Burger: Unternehmen Bernhard. Die Geldfälscherwerkstatt im KZ Sachsenhausen. Berlin 1992</li><li>Lawrence Malkin: Hitlers Geldfälscher. Wie die Nazis planten, das internationale Währungssystem auszuhebeln. Bergisch Gladbach 2007</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Stiftung Brandenburgische Gedenkstätten: <a href=\"https://www.sachsenhausen-sbg.de/sammlung-forschung/objekte-im-fokus/eine-echte-faelschung/\" rel=\"noopener\" target=\"_blank\">Eine echte Fälschung</a></li><li>Bank of England: <a href=\"https://www.bankofengland.co.uk/museum/online-collections/blog/operation-bernhard\" rel=\"noopener\" target=\"_blank\">Operation Bernhard</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherin und der Macher hinter diesem Zeitzeichen: </strong><br>Autorin: Daniela Wakonigg<br>Redaktion: David Rother",
-    "date": "2026-12-06T05:00:34.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-geldfaelscher-im-kz-die-unglaubliche-geschichte-des-adolf-burger-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-adolf-burger-kz-haeftling-faelscher-100~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/26/1585b9eb-4d26-4136-896c-2121505130d4/1585b9eb-4d26-4136-896c-2121505130d4_MP3-128.mp3",
-    "duration": "15 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-5926549488047852",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Schlägt ein ganz neues Kapitel auf: Hundetrainer und Autor Martin Rütter",
-    "summary": "Martin Rütter gilt seit über zwei Jahrzehnten als Deutschlands bester Experte auf seinem Gebiet. Doch jetzt schlägt der beliebte Bestsellerautor und Entertainer ein ganz neues Kapitel auf. Unter dem Titel \"SCHLUSS! AUS!\" ist der 56-Jährige gestartet, um sich nach gut 25 Jahren und über 1.500 Live-Shows von den großen Arenen zu verabschieden. Warum ihm Tierschutz heute wichtiger ist als tosender Applaus und welche verrückten Anekdoten aus drei Jahrzehnten Hundeerziehung er im Gepäck hat, erzählt er auf dem Roten Sofa. Und er verrät, worauf sich seine Fans in Zukunft freuen dürfen.",
-    "date": "2026-12-05T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/schlaegt-ein-ganz-neues-kapitel-auf-hundetrainer-und-autor-martin-ruetter,audio-3640918.html",
-    "image": "https://images.ndr.de/image/c4ea3f99-052d-45c1-91eb-903b2a56b619/AAABoke0A6g/AAABnSStX0g/1x1-big/screenshot-272886.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-1015-5300.mp3",
-    "duration": "41 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-zeitzeugen-im-gespraech:a19ee3dd-dddf-55d1-9e90-b41aec02c6b0",
-    "source": "dlf-zeitzeugen-im-gespraech",
-    "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
-    "type": "rss",
-    "title": "Bergsteigerin Billi Bierling: \"Der Gipfel ist das Tüpfelchen auf dem i\"",
-    "summary": "Billi Bierling hat bereits sechs Achttausender bestiegen. Die Berge sind für sie Passion, aber keine Leidenschaft: „Denn ich leide nicht.“ Die Optimistin staunt manchmal selbst über ihre überbordende Energie. Wie fühlt es sich auf dem Gipfel an? Baetz, Brigitte www.deutschlandfunk.de, Köpfe",
-    "date": "2026-12-05T10:05:00.000Z",
-    "url": "https://www.deutschlandfunk.de/hoehenbergsteigerin-billi-bierling-der-gipfel-ist-das-tuepfelchen-auf-dem-i-100.html",
-    "image": "https://bilder.deutschlandfunk.de/64/a4/e3/46/64a4e346-ade4-4093-9cca-e2a71ffb95b6/billie-bierling-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/05/hoehenbergsteigerin_billi_bierling_der_gipfel_ist_das_dlf_20261205_1105_a300b8b8.mp3?refId=zeitzeugen-im-gespraech-102",
-    "duration": "55 Min",
-    "tags": [
-      "zeitzeugen",
-      "geschichte",
-      "biografie",
-      "interview",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Geschichte",
-      "Gesellschaft",
-      "Bildung"
     ],
     "language": "de"
   }
