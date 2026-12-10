@@ -1,5 +1,283 @@
 [
   {
+    "id": "ndr-being-the-beatles:rnd0-2349829125906442",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Frontmann von \"Feine Sahne Fischfilet\" und Bestsellerautor: Jan \"Monchi\" Gorkow",
+    "summary": "Er ist die raue Stimme Vorpommerns, Frontmann der Kultpunkband \"Feine Sahne Fischfilet\" und Bestsellerautor: Jan \"Monchi\" Gorkow begeistert weit über die Musikszene hinaus. Mit seinem neuen Buch \"Jenseits der Brandmauer - Über mein Leben in der ostdeutschen Provinz\" erzählt er ehrlich und reflektiert vom eigenen Leben in seinem Heimatort Jarmen, wo 54 Prozent die AfD gewählt haben. Auf dem Roten Sofa spricht Monchi darüber, was es bedeutet, vor Ort Haltung zu zeigen, ohne Menschen einfach aufzugeben und warum er glaubt, dass echte Begegnung mehr bewirkt als jede Brandmauer.",
+    "date": "2026-12-10T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/frontmann-von-feine-sahne-fischfilet-und-bestsellerautor-jan-monchi-gorkow,audio-3649256.html",
+    "image": "https://images.ndr.de/image/5fe3f4de-7679-475c-b12d-3650aefae57c/AAABomEwv8Q/AAABnSStX0g/1x1-big/screenshot-275324.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1210/AU-20261210-2007-4000.mp3",
+    "duration": "34 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:82fcb9d9-3ee6-550d-90b2-48c7d7ab057d",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Sachsen-Anhalt und die Kultur unter der AfD-Regierung",
+    "summary": "Reinhardt, Anja www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-10T14:53:00.000Z",
+    "url": "https://www.deutschlandfunk.de/sachsen-anhalt-und-die-kultur-unter-der-afd-regierung-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/sachsen_anhalt_und_die_kultur_unter_der_afd_regierung_dlf_20261210_1553_7cad195e.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:29e39446-9d69-5596-b5b7-9aa2211a09a4",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Ein vergessenes Leben - Die Geschichte der jüdischen Puppenspielerin Fanny Meyer",
+    "summary": "Marcus, Dorothea www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-10T14:48:00.000Z",
+    "url": "https://www.deutschlandfunk.de/ein-vergessenes-leben-die-geschichte-der-juedischen-puppenspielerin-fanny-meyer-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/ein_vergessenes_leben_die_geschichte_der_juedischen_dlf_20261210_1548_3eb04c31.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:059c4c1f-4c88-521c-b462-e51e2dbadba4",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Anne Carson: \"Albertine. 59 Liebesübungen\"",
+    "summary": "Metz, Christian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-10T14:42:00.000Z",
+    "url": "https://www.deutschlandfunk.de/anne-carson-albertine-59-liebesuebungen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/anne_carson_albertine_59_liebesuebungen_dlf_20261210_1542_41b3f82a.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:ae80e32a-b837-564e-89e1-7e764ce93dde",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Provenienzforschung unter Druck - Das Zentrum Kulturgutverluste über die AfD",
+    "summary": "Hopp, Meike www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-10T14:12:00.000Z",
+    "url": "https://www.deutschlandfunk.de/provenienzforschung-unter-druck-das-zentrum-kulturgutverluste-ueber-die-afd-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/provenienzforschung_unter_druck_das_zentrum_dlf_20261210_1512_79dbf608.mp3?refId=kultur-heute-104",
+    "duration": "9 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:ba12d940-8685-5bec-9818-82097f7607b0",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Doku \"Szenario\" - Von der Pazifizierung zur Militarisierung der Gesellschaft",
+    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-10T14:10:09.000Z",
+    "url": "https://www.deutschlandfunk.de/doku-szenario-von-der-pazifizierung-zur-militarisierung-der-gesellschaft-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/doku_szenario_von_der_pazifizierung_zur_militarisierung_der_dlf_20261210_1510_2fd8f656.mp3?refId=kultur-heute-104",
+    "duration": "14 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "detektor-fm-spektrum:https-detektor-fm-p-4124563",
+    "source": "detektor-fm-spektrum",
+    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
+    "type": "rss",
+    "title": "44 Stimmen für Siegmund: Was passiert mit Sachsen-Anhalt?",
+    "summary": "Ministerpräsident Ulrich Siegmund: AfD + fünf\n<p>Ulrich Siegmund (AfD) ist neuer Ministerpräsident von Sachsen-Anhalt. Erstmals in der Geschichte der BRD kommt ein Ministerpräsident von einer gesichert rechtsextremen Partei. Im zweiten Wahlgang erhielt Siegmund 44 von 83 Stimmen — fünf mehr als die AfD Sitze hat.<br>\nDie Landtagssitzung war von zahlreichen Protestaktionen und Störungen begleitet: Aus schwarzen Aktenkoffern wurde ein Ausschnitt der Holocaustüberlebenden Margot Friedländer abgespielt, auf der Tribüne rief Ron Dekel (Präsident der jüdischen Studierendenunion) „Wir lassen unsere Demokratie nicht kapern!“ in den Plenarsaal, der Prinzen-Sänger Sebastian Krumbiegel sang den Ärzte-Song „Schrei nach Liebe“ und während der Vereidigung von Ulrich Siegmund ertönte mehrmals der Feueralarm.</p>\nEmotionale Reaktionen und viele Fragen\n<p>Obwohl die meisten mit einem solchen Wahlausgang gerechnet hatten, reagierten viele Menschen sehr emotional auf die Wahl Siegmunds. Das gilt für den Landtag, wo etwa der ehemalige Ministerpräsident Sven Schulze (CDU) mit den Tränen kämpfte, während die AfD jubelte, vor allem aber auch außerhalb des Landtags. In Magdeburg und überall im Land fanden Demonstrationen statt. Politiker, Institutionen, Aktivistinnen und Medien meldeten sich zu Wort. Die demokratische Zivilgesellschaft signalisiert Entschlossenheit und bittet zugleich um Hilfe. Viele versprachen, solidarisch zusammenzustehen. Zeitgleich stehen viele Fragen im Raum. Woher kommen die fünf Stimmen für Siegmund? Was wird die AfD umsetzen? Und was bedeutet das jetzt und in den nächsten Wochen für Sachsen-Anhalt, aber auch für den Rest Deutschlands?</p>\nWas bedeutet das für Sachsen-Anhalt?\n<p>In dieser Podcastfolge rekapitulieren Katja und Marie die wichtigsten Ereignisse des Wahltages, präsentieren und analysieren Reaktionen auf die Wahl und werfen zusammen mit Politikwissenschaftler Benjamin Höhne einen Blick auf die Fragen: Was kann Siegmund in seiner Minderheitsregierung umsetzen? Welche Schritte werden als erstes erwartet? Was kann die Opposition tun? Wer sind die neuen Minister? Wie will die demokratische Zivilgesellschaft weitermachen? Kurz: Wie geht es jetzt weiter in Sachsen-Anhalt? Darüber sprechen wir in der neuen Folge „DAZWISCHEN“.</p>\n\nDer DAZWISCHEN-Podcast\n<p>Wir liefern mit „DAZWISCHEN“ im Jahr der Landtagswahl und darüber hinaus ein ausgewogenes, kritisches und differenziertes Bild von Sachsen-Anhalt. Habt ihr Fragen, Anregungen oder Themenwünsche? Engagiert ihr euch und möchtet uns davon erzählen? Schreibt uns eine Mail an dazwischen@detektor.fm oder schickt uns eine Sprachnachricht über WhatsApp an die Nummer 0175 6807345. In unserem WhatsApp-Kanal bekommt ihr zusätzliche Infos. Außerdem empfehlen wir euch den DAZWISCHEN-Newsletter. Hier bekommt ihr jede Woche Hintergrundinformationen, Fotos und Veranstaltungstipps direkt zum Thema.</p>\n<p>„DAZWISCHEN“ ist nominiert für den Grimme Online Award 2026 und wurde von Apple Podcasts zu einem der besten Podcasts 2026 gewählt.</p>\n<p><em>Der Podcast „DAZWISCHEN“ entsteht im Rahmen eines Kooperationsprojekts mit der Media Forward Fund gGmbH. Die redaktionelle Verantwortung liegt bei der BEBE Medien GmbH.</em></p>",
+    "date": "2026-12-10T12:30:42.000Z",
+    "url": "https://feedpress.me/link/19604/17567397/dazwischen-ulrich-siegmund-ministerpraesident-sachsen-anhalt",
+    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261209-02dazwischenmp-wahl.63.mp3",
+    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261209-02dazwischenmp-wahl.63.mp3",
+    "duration": "43 Min",
+    "tags": [
+      "wissenschaft",
+      "forschung",
+      "bildung",
+      "gesellschaft"
+    ],
+    "category": [
+      "Wissenschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-der-rest-ist-geschichte:4796f6dd-4b9a-5d47-b5c8-02807c7b5522",
+    "source": "dlf-der-rest-ist-geschichte",
+    "sourceTitle": "Der Rest ist Geschichte – Deutschlandfunk",
+    "type": "rss",
+    "title": "Saudi-Arabien - Warum der Boom in Gefahr ist",
+    "summary": "Erdöl hat Saudi-Arabien einst reich gemacht. Ein Königreich, das seinen Untertanen keine Freiheit gewährt, dafür aber Luxus bietet. Doch wie lange geht diese Rechnung noch auf? Der Irankrieg zeigt, wie verletzlich die Golfmonarchie ist.<br><br><strong>Das erwartet Euch in dieser Folge: </strong><br><br>(02:18) Saudi-Arabien: Ein Land voller Widersprüche <br>(07:33) Geschichte Saudi-Arabiens: Die Anfänge des Wüstenstaats <br>(13:50) Begründung des Wahhabismus im 18. Jahrhundert<br>(20:50) 1902: Die Eroberung von Riad durch Ibn Saud<br>(27:25) 1932: Saudi-Arabien wird Königreich<br>(29:20) Öl-Boom und Beziehungen zu den USA ab 1945<br>(36:30) Islamisten besetzen die Große Moschee in Mekka (1979)<br>(39:05) 2017 wird Mohammed bin Salman Kronprinz  <br>(44:20) Der Mord am Journalisten Jamal Khashoggi<br><br><strong>Unsere Gäste in dieser Folge: </strong><br><br><ul><li><strong>Sebastian Sons</strong> ist Politik- und Islamwissenschaftler, er arbeitet beim Bonner Forschungsinstitut CARPO, zahlreiche Veröffentlichungen zu Saudi-Arabien, unter anderem: „Die neuen Herrscher am Golf und ihr Streben nach globalem Einfluss“, (Dietz 2023) </li></ul><br><ul><li>Die Historikerin und Islamwissenschaftlerin <strong>Ulrike Freitag</strong> ist Direktorin des Zentrums Moderner Orient in Berlin, neues Buch: „Geschichte Saudi-Arabiens. Vom Wüstenemirat zur Großmacht am Golf“ (C.H. Beck Wissen 2026)</li></ul> <br><strong>Die Macherinnen und Macher dieser Folge: </strong><br><br>Host: Marlis Schaum<br>Recherche, Skript und Produktion: Sonja Ernst und Carina Schroeder<br>Faktencheck: Alice Englert und Simon Tamyalew<br>Redaktion: Monika Dittrich <br><br><strong>Mehr zum Thema in der Deutschlandfunk App: </strong><br><br><a href=\"https://www.deutschlandfunk.de/islam-terror-geschichte-dschihad-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte</a> über Dschihadismus<br><a href=\"https://www.deutschlandfunk.de/huthi-jemen-geschichte-miliz-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte</a> über die Huthi<br><a href=\"https://www.deutschlandfunk.de/geschichte-syrien-sturz-stellvertreter-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte</a> über Syrien<br><br><strong>Unser Podcast-Tipp in dieser Woche: </strong><br><br><a href=\"https://1.ard.de/Legion_KingdomCome\" rel=\"noopener\" target=\"_blank\">Legion </a>- \"Kingdom Come\" über Saudi-Arabien<br><br>+++++<br> <br>Wenn Euch \"Der Rest ist Geschichte\" gefällt, abonniert uns und empfehlt uns weiter. Für Kritik, Fragen und Anregungen schickt uns eine E-Mail an derrestistgeschichte@deutschlandfunk.de</a>.<br><br>+++++<br><br>Noch mehr spannende Podcasts gibt’s in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.  <br>Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
+    "date": "2026-12-10T12:00:00.000Z",
+    "url": "https://www.deutschlandfunk.de/saudi-arabien-krise-geschichte-100.html",
+    "image": "https://bilder.deutschlandfunk.de/9b/67/d3/58/9b67d358-1c2f-4bea-81df-5c1daf72b99c/saudi-arabien-riad-boom-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/saudi_arabien_warum_der_boom_in_gefahr_ist_dlf_20261210_1300_d6650f36.mp3?refId=deutschlandfunk-der-rest-ist-geschichte-100",
+    "duration": "56 Min",
+    "tags": [
+      "geschichte",
+      "zeitgeschichte",
+      "gesellschaft",
+      "politik",
+      "bildung",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Geschichte",
+      "Gesellschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "detektor-fm-spektrum:https-detektor-fm-p-4124801",
+    "source": "detektor-fm-spektrum",
+    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
+    "type": "rss",
+    "title": "Das „Cotton Empire“ hinter dem Eisernen Vorhang",
+    "summary": "Das Forschungsquartett — dieses Mal in Kooperation mit dem <strong>Leibniz-Institut für Geschichte und Kultur des östlichen Europa (GWZO)</strong>\n\n<b>Baumwolle auch im Ostblock</b>\nDas Bild des Kalten Kriegs in den Geschichtsbüchern wird meist mit dem Eisernen Vorhang zwischen Ost und West oder der Stationierung von sowjetischen Atomraketen auf Kuba bebildert. Meist gilt das sozialistische Lager zudem als isolierter Wirtschaftsraum: der Osten, der autark vom Westen agierte. Doch ein Blick auf die Stoffgeschichte zeichnet ein etwas anderes Bild.\n\nWie stark der Ostblock in globale Handelsketten und Wissensströme eingebunden war, zeigt die Forschung von <strong>Dr. Jan Zofka.</strong> Am Leibniz-Institut für Geschichte und Kultur des östlichen Europa (GWZO) untersuchte er Anbau und den Handel mit Baumwolle im östlichen Europa.\n<b>Globaler Handel statt isolationistischer Autarkie</b>\nBaumwolle wuchs im Ostblock nicht überall. Schwerpunkte lagen in zentralasiatischen Staaten wie Tadschikistan sowie in kleinerem Maßstab in Bulgarien. Um den enormen Bedarf der heimischen Textilindustrie zu decken, mussten sozialistische Staaten Rohstoffe importieren. Besonders begehrt war ägyptische Baumwolle. Das lag an ihren langen Fasern und daran, dass der US-amerikanische Sea Island Cotton aus politischen Gründen nicht importiert wurde. Der Ostblock stieg um 1960 zum Hauptabnehmer Ägyptens auf und übernahm damit die frühere Rolle Großbritanniens. „Wenn man auf die Ebene von Akteuren schaut, wie man so eine Wirtschaft am Laufen hält, was für Stoffe man dafür braucht und welches Wissen transferiert wird, dann ist das alles schon gar nicht mehr so blockhaft“, erklärt Dr. Jan Zofka im Podcast.\n<b>Vom Rohstoff bis zu den Betrieben</b>\nDie importierte Baumwolle wurde zum einen zu Kleidung verarbeitet, zum anderen aber auch für Rüstungsgüter benötigt und zum Teil auch für die Fertigung von Exportware. Neben der Baumwolle im sozialistischen Osteuropa untersucht Dr. Jan Zofka mit anderen Forschenden aus Polen, Tschechen und Deutschland auch die Kontinuität von Maschinenbau- und Industriebetrieben im Ostblock. Im „Forschungsquartett“ erzählt er von dieser Forschung und erklärt, dass die Vorstellung des völlig abgeschotteten Ostblocks differenziert betrachtet werden muss. \n\nDas GWZO veranstaltet 2026/2027 zusammen mit dem Research Center Global Dynamics und dem Ostasiatischen Institut der Universität Leipzig die Ringvorlesung „East to East — Connecting Eastern Europe and East Asia“.",
+    "date": "2026-12-10T09:10:38.000Z",
+    "url": "https://feedpress.me/link/19604/17567398/forschungsquartett-baumwolle-im-ostblock",
+    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261210forschungsquartetteast-to-east.63.mp3",
+    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261210forschungsquartetteast-to-east.63.mp3",
+    "duration": "21 Min",
+    "tags": [
+      "wissenschaft",
+      "forschung",
+      "bildung",
+      "gesellschaft"
+    ],
+    "category": [
+      "Wissenschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeitzeichen:721fb9602fc16995bac2c0c9c8910b61",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Alfred Nobel: Mit Dynamit zum Frieden?",
+    "summary": "<p>Als sein Bruder bei einer Explosion stirbt, will Nobel Sprengstoff sicherer machen. Er verdient damit ein Vermögen - das nach seinem Tod am 10.12.1896 Frieden stiften soll.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Merle Schaack:</strong><br><ul><li>wie ein missglücktes Experiment als \"Nobelscher Knall\" in die Geschichte der schwedischen Hauptstadt Stockholm eingeht,</li><li>womit Alfred Nobel ab 1870 im deutsch-französischen Krieg Geschäfte mit beiden Seiten macht,</li><li>wie es zum Kontakt Nobels mit Bertha von Suttner kommt,</li><li>warum Nobel nach Stationen in Deutschland, Frankreich und Italien in seine schwedische Heimat zurückkehrt. </li></ul><br>Nach einer Ausbildung durch Privatlehrer und zahlreichen Studienreisen wendet Alfred Nobel sich ab 1859 der Forschung zu Sprengstoffen und deren Produktion zu. Er will die Sprengkraft des hochempfindlichen Nitroglyzerins kontrollieren und nutzbar machen. <br><br>1867 gelingt ihm der Durchbruch, indem er das Nitroglyzerin in Kieselgur aufsaugt und damit eine Paste herstellt: Das Dynamit ist erfunden. Obwohl Nobel mit Sprengstoff und Rüstungsgütern viel Geld verdient, fühlt er sich gleichzeitig dem Frieden verpflichtet. <br><br>Nobel gründet eine Stiftung. In seinem Testament vom 27. November 1895 legt er Regeln für den nach ihm benannten Nobelpreis fest. Der jährliche Zinsertrag der Stiftung soll aufgeteilt und Menschen zugeteilt werden, die der Menschheit den größten Nutzen gebracht haben. Die Preise soll es für Friedensbemühungen, Literatur, Physik und Chemie geben. Schließlich bestimmt Nobel noch die Medizin als auszeichnungswürdig.<br><br>Gut ein Jahr später stirbt Alfred Nobel am 10. Dezember 1896 in San Remo an den Folgen eines Schlaganfalls.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Hans Johansson, ehemaliger Leiter des Nobelmuseums in Björkborn, Karlskoga</li><li>Ulrike Neidhöfer, Freundeskreis Industriemuseum Geesthacht </li><li>Ingrid Carlberg: Nobel. Den gåtfulle Alfred, hans värld och hans pris. Stockholm 2019</li><li>Vilgot Sjöman: Mitt hjärtebarn. De länge hemlighållna breven mellan Alfred Nobel och hans älskarinna Sofie Hess. Stockholm 1995</li><li>Åke Erlandsson: Alfred Nobel. Berättelser och filosofiska brev. Stockholm 2009</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/geschichte/persoenlichkeiten/alfred_nobel_erfinder_und_preisstifter/pwiedernobelpreis100.html\" rel=\"noopener\" target=\"_blank\">Der Nobelpreis</a></li><li>Stichtag: <a href=\"https://www1.wdr.de/stichtag/stichtag-alfred-nobel-testament-100.html\" rel=\"noopener\" target=\"_blank\">27. November 1895 - Alfred Nobel setzt Testament auf</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autorin: Merle Schaack<br>Redaktion: Carolin Rückl und Frank Zirpins",
+    "date": "2026-12-10T05:00:31.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-alfred-nobel-mit-dynamit-zum-frieden-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-alfred-nobel-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/01/811ac136-0657-45b6-8d46-adec664754d8/811ac136-0657-45b6-8d46-adec664754d8_MP3-128.mp3",
+    "duration": "15 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-6300678374085402",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Menschenforscherin und Fotografin Herlinde Koelbl",
+    "summary": "Mit Ende 30 wagte Herlinde Koelbl einen Neuanfang und wurde zur Menschenforscherin. Sie bringt sich das Fotografieren mit einer alten Kamera selbst bei, bald schon sind der \"Stern\", das \"ZEITmagazin\" und die \"New York Times\" ihre Auftraggeber. Herlinde Koelbls aktuelles Projekt rückt an Krebs erkrankte Frauen und Männer in die Mittelpunkt. Auf dem Roten Sofa berichtet sie davon.",
+    "date": "2026-12-09T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/menschenforscherin-und-fotografin-herlinde-koelbl,audio-3647592.html",
+    "image": "https://images.ndr.de/image/664dccc9-8dd5-46a3-92e2-bd8dd63d07b6/AAABolwxAU0/AAABnSStX0g/1x1-big/screenshot-274902.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1210/AU-20261210-0857-3100.mp3",
+    "duration": "34 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:82a64303-2161-56f4-80aa-9b57724afe7f",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -130,32 +408,6 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:9ffd53b5-0f37-51b4-9ba2-636fb16f31e8",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Resignation ist keine Option: Soziologin Katharina Warda zu Sachsen-Anhalt",
-    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-09T14:12:00.000Z",
-    "url": "https://www.deutschlandfunk.de/resignation-ist-keine-option-soziologin-katharina-warda-zu-sachsen-anhalt-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/resignation_ist_keine_option_soziologin_katharina_warda_zu_dlf_20261209_1512_f7833ded.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
     "id": "zeitzeichen:00faed8f5c39e4b89988d1b2bb66a258",
     "source": "zeitzeichen",
     "sourceTitle": "WDR Zeitzeichen",
@@ -200,110 +452,6 @@
     "category": [
       "Musik",
       "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:604e0af6-9e3d-5319-bb65-d414685e1cf1",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Buchhändler Thalia will auch KI-Titel verkaufen",
-    "summary": "Herbstreuth, Mike www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:51:00.000Z",
-    "url": "https://www.deutschlandfunk.de/buchhaendler-thalia-will-auch-ki-titel-verkaufen-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/buchhaendler_thalia_will_auch_ki_titel_verkaufen_dlf_20261208_1551_3b5c21da.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:3c3862a1-7efe-5644-ba04-6472017c457b",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Stefan Thurner: \"Die Bubble-Gesellschaft. Wie Gemeinschaften funktionieren ...\"",
-    "summary": "Kaindltorfer, Günter www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:44:00.000Z",
-    "url": "https://www.deutschlandfunk.de/stefan-thurner-die-bubble-gesellschaft-wie-gemeinschaften-funktionieren-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/stefan_thurner_die_bubble_gesellschaft_wie_gemeinschaften_dlf_20261208_1544_ef67af98.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:a17cd482-5869-5d72-b40c-f440d6f40e99",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Warum die New York Times 330 Millionen Dollar für Filmlaienkritik zahlt",
-    "summary": "Roxborough, Scott www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:33:00.000Z",
-    "url": "https://www.deutschlandfunk.de/warum-die-new-york-times-330-millionen-dollar-fuer-filmlaienkritik-zahlt-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/warum_die_new_york_times_330_millionen_dollar_fuer_dlf_20261208_1533_e1660afa.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:9108d395-571b-5c91-a9a0-846282c1e5d2",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Nicht nur zum Weltklimatag - Verhältnis Mensch und Natur im Wandel",
-    "summary": "Reinhardt, Anja; Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:21:00.000Z",
-    "url": "https://www.deutschlandfunk.de/nicht-nur-zum-weltklimatag-verhaeltnis-mensch-und-natur-im-wandel-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/nicht_nur_zum_weltklimatag_verhaeltnis_mensch_und_natur_im_dlf_20261208_1521_bc60c1b1.mp3?refId=kultur-heute-104",
-    "duration": "13 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
     ],
     "language": "de"
   },
@@ -353,157 +501,6 @@
     "category": [
       "Geschichte",
       "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeit-auch-das-noch:f2831364-18af-4a7e-ab5b-d49877256cc7",
-    "source": "zeit-auch-das-noch",
-    "sourceTitle": "Auch das noch? – DIE ZEIT",
-    "type": "rss",
-    "title": "Die Superkraft, die Menschen der KI voraushaben? Dieser Mann kennt sie",
-    "summary": "<p>Warum die Dummheit in einer Demokratie mindestens so wichtig ist wie Klugheit, erklärt der Philosoph <a href=\"https://manuel-scheidegger.de/\" rel=\"noopener\" target=\"_blank\">Manuel Scheidegger</a>. Denn nur wer Fehler und Nichtwissen zugebe, könne danach wirklich kreativ sein. Das aber könnten nur Menschen, die künstliche Intelligenz (KI) habe kein Verhältnis zu eigenen Fehlern. Sie sei daher zwar als Werkzeug bei der Lösung der Menschheitsprobleme hilfreich. Lösen aber könnten nur wir sie.</p><p>In jeder Folge von »Auch das noch? – Der freundliche Krisenpodcast« sprechen ZEIT-Politikredakteurin <a href=\"https://www.zeit.de/autoren/P/Petra_Pinzler/index.xml\" rel=\"noopener\" target=\"_blank\"> Petra Pinzler </a> und Wissenschaftsredakteur <a href=\"https://www.zeit.de/autoren/S/Stefan_Schmitt/index.xml\" rel=\"noopener\" target=\"_blank\"> Stefan Schmitt </a> über eine Krise der Gegenwart: Es geht um die Klimakrise, das Artensterben, die Energiekrise und Kriege. Jedes Mal hilft eine Expertin oder ein Experte dabei, zu verstehen, wie alles zusammenhängt. Nicht um zu verzweifeln, sondern weil Verstehen der erste Schritt zur Lösung ist. Und um Lösungen geht es natürlich auch.</p><p><strong>Shownotes</strong></p><ul><li>Das Buch, um das es im Gespräch geht: <a href=\"https://www.reclam.de/produktdetail/die-zukunft-der-intelligenz-9783150115824\" rel=\"noopener\" target=\"_blank\"><i>Die Zukunft der Intelligenz</i></a> von Manuel Scheidegger</li><li>Scheideggers Beratungsunternehmen heißt <a href=\"https://www.argumentedreality.de/\" rel=\"noopener\" target=\"_blank\">Argumented Reality</a></li><li>Der britische Politiker <a href=\"https://en.wikipedia.org/wiki/Rory_Stewart\" rel=\"noopener\" target=\"_blank\">Rory Stewart</a> wird im Gespräch als Beispiel für einen Politiker genannt, der sich als Minister für Wasser nicht auskannte und Bürgerräte forderte. </li><li>Der erwähnte <a href=\"https://www.andreasbrandhorst.de/2015/11/12/das-schiff/\" rel=\"noopener\" target=\"_blank\">Science-Fiction-Roman</a> ist von Andreas Brandhorst und heißt <i>Das Schiff</i>.</li><li>Immanuel Kant, <a href=\"https://www.projekt-gutenberg.org/kant/absicht/absicht.html\" rel=\"noopener\" target=\"_blank\"><i>Idee zu einer allgemeinen Geschichte in weltbürgerlicher Absicht</i></a><i>:</i> Hierher stammt das Zitat »aus so krummem Holze, als woraus der Mensch gemacht ist«, das im Podcast fällt.</li><li>Und über <a href=\"https://www.zeit.de/wissenschaft/2026-09/ki-klimaschutz-dekarbonisierung-krisenpodcast\" rel=\"noopener\" target=\"_blank\">Versprechen und Gefahren von KI</a> sprachen wir im Krisenpodcast zuletzt mit Bernhard Lorentz im September.</li><li>Wie KI durch Training auch kritische feministische oder ökologische Perspektiven aufgreifen kann, hat Vanessa de Oliveira Andreotti beschrieben. Das erwähnte Forschungsprojekt findet sich <a href=\"https://metarelationality.institute/research/\" rel=\"noopener\" target=\"_blank\">hier</a>. </li><li>Interessant ist dazu auch die <a href=\"https://kisd.de/studium/menschen/prof-dr-laura-popplow/\" rel=\"noopener\" target=\"_blank\">Forschung von Laura Popplow </a>von der Köln International School of Design.</li></ul><p><i>Senden Sie Kritik und Anregungen gerne per E-Mail an </i><i>krisen@zeit.de</i></a><i>.</i></p>\n<p><p><a href=\"https://cmk.zeit.de/cms/articles/15599/anzeige/podcast-werbepartnerinnen/hier-gibt-s-weitere-infos-zu-den-angeboten-unserer-werbepartner-innen\" rel=\"noopener\" target=\"_blank\"><strong>[ANZEIGE] Mehr über die Angebote unserer Werbepartnerinnen und -partner finden Sie HIER</strong></a><strong>.</strong></p><p><strong>[ANZEIGE] </strong>Mehr hören? Dann testen Sie unser <strong>Podcast-Abo</strong> mit Zugriff auf alle Doku-Podcasts, Bonusfolgen und unser Podcast-Archiv. <a href=\"https://premium.zeit.de/bestellung/4000032#start\" rel=\"noopener\" target=\"_blank\">Jetzt 4 Wochen kostenlos testen.</a> Und falls Sie uns nicht nur hören, sondern auch lesen möchten, testen Sie jetzt <strong>4 Wochen kostenlos DIE ZEIT.</strong> <a href=\"https://abo.zeit.de/podcast/?icode=01w0151k1100angaudall2312&utm_medium=audio&utm_source=podcast&utm_campaign=podcast_shownotes&utm_content=01w0151k1100angaudall2312&wt_zmc=audall.Int.zabo.podcast.podcast_shownotes.x\" rel=\"noopener\" target=\"_blank\">Hier geht’s zum Angebot</a><strong>.</strong></p>",
-    "date": "2026-12-08T04:55:00.000Z",
-    "url": "https://www.zeit.de/auch-das-noch-krisenpodcast",
-    "image": "https://image.simplecastcdn.com/images/a285da86-7be8-4859-bbb0-60bbf28425fb/f1e25ec7-2e55-45b6-a911-ce88f7d0b73e/3000x3000/auch-das-noch.jpg?aid=rss_feed",
-    "audio": "https://zeitonline.simplecastaudio.com/6debd049-34b3-4994-96b0-039fabb2761b/episodes/c40f56c3-ad44-49b9-8e7e-a43efbfd6962/audio/128/default.mp3?aid=rss_feed&awCollectionId=6debd049-34b3-4994-96b0-039fabb2761b&awEpisodeId=c40f56c3-ad44-49b9-8e7e-a43efbfd6962&feed=Sdxt6Bhy",
-    "duration": "59 Min",
-    "tags": [
-      "klima",
-      "krisen",
-      "umwelt",
-      "gesellschaft",
-      "politik",
-      "zeit"
-    ],
-    "category": [
-      "Öko-Wissenschaft",
-      "Gesellschaft",
-      "Politik"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "detektor-fm-spektrum:https-detektor-fm-p-4121423",
-    "source": "detektor-fm-spektrum",
-    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
-    "type": "rss",
-    "title": "Radeln fürs Klima: Ingenieurin bereist 38 Länder",
-    "summary": "Eine Radreise für Energiewende und Klimaschutz\n<p>Seit bald vier Jahren ist die Ingenieurin Jonna Beland mit dem Fahrrad unterwegs und sie hat ein klares Ziel für diese Reise: Sie möchte zeigen, was bei den Erneuerbaren Energien bereits funktioniert. Mehr als 52.000 Kilometer hat sie zurückgelegt, ist in insgesamt 38 Ländern gewesen und hat dort Kommunen, Forschungsinstitute und Energieprojekte besucht, um mit Menschen über Klimawandel, Energieeffizienz und Erneuerbare Energien zu sprechen. Ursprünglich war die Reise auf einen Zeitraum von zwei Jahren angelegt.</p>\n<p>Durch den Austausch mit Gründern, Entscheiderinnen, Wissenschaftlern und Multiplikatorinnen hat Jonna Beland die Erkenntnis gewonnen, dass viele Menschen den Erneuerbaren keineswegs grundsätzlich ablehnend gegenüber stehen, sagt sie. Sie möchten demnach vielmehr selbst beteiligt und ernst genommen werden.</p>\nSchmelzende Gletscher und fehlendes Wasser\n<p>Neben spannenden Energieprojekten hat Beland auf ihrer Reise auch die Folgen des Klimawandels mit eigenen Augen gesehen. Im Kaukasus und an anderen Orten dokumentierte sie schmelzende Gletscher. Auch Wasserknappheit wurde zum prägenden Thema: In Nordspanien erfuhr sie, dass eine Region bereits seit drei Jahren kein Grundwasser mehr zur Verfügung hat.</p>\n<p>\n<p>Für Beland steht deshalb fest, dass wir nicht länger über das Ob diskutieren sollten, sondern dass wir ins Handeln kommen müssen. Dabei setzt sie auf regionale Lösungen, die verschiedene Energiequellen wie Wind, Solar und Geothermie kombinieren. Auch im Alltag könne jeder Mensch etwas beitragen — etwa durch einen bewussteren Stromverbrauch, Balkonkraftwerke oder das Reduzieren Autofahrten.</p>\n<p>Was nach dreieinhalb Jahren Radreise ihre wichtigste Erkenntnis in Sachen Veränderungen ist, das erzählt<strong> Jonna Beland </strong>in dieser Folge von „Mission Energiewende“ im Gespräch mit <em>detektor.fm</em>-Moderatorin Ina Lebedjew.</p>",
-    "date": "2026-12-08T04:30:34.000Z",
-    "url": "https://feedpress.me/link/19604/17566072/mission-energiewende-radeln-fuers-klima",
-    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261208missionenergiewenderadreise.63.mp3",
-    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261208missionenergiewenderadreise.63.mp3",
-    "duration": "28 Min",
-    "tags": [
-      "wissenschaft",
-      "forschung",
-      "bildung",
-      "gesellschaft"
-    ],
-    "category": [
-      "Wissenschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "detektor-fm-spektrum:https-detektor-fm-p-4118289",
-    "source": "detektor-fm-spektrum",
-    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
-    "type": "rss",
-    "title": "Jahresrückblick 2026: Wie geht es dem Kunstmarkt?",
-    "summary": "Wie geht es dem Kunstmarkt?\n<p>Am Tiefpunkt angekommen, er rappelt sich wieder auf, im Höhenflug, so oder so ähnlich wurde der Kunstmarkt schon beschrieben. Wie erging es dem in diesem Jahr? „Der Auktionsmarkt hat sich erholt“, erzählt Elke Buhr, Chefredakteurin des <em>Monopol</em>-Magazins im Podcast, „wenn man aber mit Galerien spricht, besonders im mittleren Preissegment, da kann man jetzt nicht sagen, dass sie die ganze Zeit jubiliert haben. Also ich glaube, dass es irgendwie fragil ist mit stabilen Ausschlägen an der Spitze.“ Ähnliches zeigte sich auch schon in den vergangenen Jahren – die Märkte sind insgesamt angespannt, Grund dafür sind die Wirtschaftskrise ebenso wie geopolitische Konflikte und Kriege, wie etwa in der Ukraine oder dem Iran. Aber nicht nur das. Auch struktuell verändert sich gerade etwas im Kunstmarkt und das hängt auch mit Geldtransfer und einer damit einhergehenden Verlagerung von Vermögen.</p>\n<p>„Momentan erben einige Leute sehr viel Geld“, sagt Kunstmarktexpertin Jeni Fulton, „daher auch die  hohen Auktionspreise. Es ist Geld da, das investiert werden soll.“ Besonders Werke aus der Zeit des Impressionismus und Postimpressionismus seien da gerade gefragt. Zuletzt erzielt etwa ein Gemälde von Vincent van Gogh einen Rekordpreis von 190,4 Millionen US-Dollar bei Sotheby’s in New York. Weniger geakuft werden hingegen jüngere Werke aus der Zeit zwischen 1960 und 1990.</p>\n… und den Galerien?\n<p>Auch hier ist das Stimmungsbild gemischt. Der ehemalige Art Basel-Chef Mark Spiegler schrieb im Juni einen Titel für die New York Times den er mit „Art Galleries Are Not OK“ überschrieb. Die New Yorker Pace Gallery etwa strich mehr als 50 Künstlerinnen und Künstler aus seinem Programm und entließ rund 20 Prozent der Belegschaft. Auch Gagosian verkleinerte sich, ähnliches hört man auch von anderen führenden Galerien.</p>\n<p>Dabei haben Galerien eine wichtige Funktion im Kunstmarkt, denn sie bauen Karrieren auf. Sie sorgen dafür dass der Preis für ihre Wrke stabil bleibt und dass vor allem jüngere Künstlerinnen und Künstler langsam im Markt wachsen können. Sie haben Konakte zu Museen, Institutionen und Messen. Gleichzeitig wächst aber auch der Online-Handel mit Kunst, oft direkt über Social-Media. Zunächst vor allem mit Vorteilen für Käufer und Verkäufer. Denn Interessierte können direkt von den Künstlerinnen und Künstlern kaufen, ohne zwischengeschaltete Provision. „Auf der anderen Seite fällt natürlich dieses stabilisierende Faktor weg“, sagt Jeni Fulton, „also dass die Galerie beispielsweise bei niedrigen Auktionsangeboten einspringen können und das Werk selber ankaufen, um den Preis zu stützen.“ Genauso wie Marketing, Versicherung, Versand, ohne Galerien fällt das dann alles weg.</p>\n<p>In dieser Folge von „Kunst und Leben“, dem Podcast in Kooperation mit dem <em>Monopol-</em>Magazin, schaut <strong>Sara-Marie Plekat</strong> gemeinsam mit <strong>Elke Buhr </strong>– Chefredakteurin des <em>Monopol</em>-Magazins – und Kunstmarktexpertin<strong> Jeni Fulton </strong>noch mal auf das Bewegte Jahr für den Kunstmarkt zurück.</p>",
-    "date": "2026-12-08T04:00:08.000Z",
-    "url": "https://feedpress.me/link/19604/17566073/monopol-podcast-jahresrueckblick-2026",
-    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/081226monopol-podcastkunstmarktrueckblick.63.mp3",
-    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/081226monopol-podcastkunstmarktrueckblick.63.mp3",
-    "duration": "27 Min",
-    "tags": [
-      "wissenschaft",
-      "forschung",
-      "bildung",
-      "gesellschaft"
-    ],
-    "category": [
-      "Wissenschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "10-minuten-wissen-kunst:6b1769f975ec06d437f1a814",
-    "source": "10-minuten-wissen-kunst",
-    "sourceTitle": "10 Minuten Wissen – Kunst",
-    "type": "rss",
-    "title": "Katsushika Hokusai – Die große Welle vor Kanagawa: Zwischen dem Donnern der See und der Stille des Berges",
-    "summary": "<p>Wir haben gerade ein paar spannende Dinge für den Podcast in Arbeit und freuen uns schon darauf, euch bald mehr zu erzählen.</p><p>Bis dahin gibt’s diesenWoche nochmals eine unserer meistgehörten Folgen für euch. Viel Spaß beim Hören!</p><p>Die Vertonung dieser Folge erfolgte unter Einsatz künstlicher Intelligenz. Dieser Podcast wird produziert, recherchiert und geschrieben vom kunstliebenden Team von Storywise Studios.</p><br><p>Sie ist die wohl berühmteste Woge der Weltgeschichte: Eine blaue Wand aus Wasser, deren schäumende Gischt wie hunderte kleiner Krallen nach den Menschen greift. In dieser Folge von <strong>\"10 Minuten Wissen: Kunst\"</strong> tauchen wir ein in das tosende Meer von Katsushika Hokusai und sein Meisterwerk <strong>„Die große Welle vor Kanagawa“</strong>. Wir erkunden die Geschichte des „alten Mannes, der verrückt nach Malerei war“ und entdecken, wie ein preiswertes Massenprodukt aus dem 19. Jahrhundert zur globalen Ikone der Moderne wurde.</p><p>Wir reisen in das Japan der Edo-Zeit, eine Epoche zwischen strenger Isolation und verborgener Neugier auf den Westen. Dabei lüften wir das Geheimnis des revolutionären Preußisch Blaus und erklären, warum der heilige Berg Fuji im Zentrum des Chaos die eigentliche Hauptrolle spielt. Wir verfolgen den Weg des Holzschnitts von den Fischerbooten der Bucht von Tokio bis in die Ateliers von Van Gogh und Monet, wo Hokusais Wellenschlag die europäische Kunst für immer veränderte.</p><br><p><strong>Weiterführende Links:</strong></p><p>• <strong>Das Werk in hoher Auflösung:</strong> <a href=\"https://www.britishmuseum.org/our-work/international/international-touring-exhibitions/beyond-great-wave-works-hokusai-british-museum\" rel=\"noopener\" target=\"_blank\">The British Museum – Entdeckt die Details der „Großen Welle“</a></p><p>• <strong>Hokusai bei Google Arts & Culture:</strong> <a href=\"https://artsandculture.google.com/entity/hokusai/m0bwf4?hl=en\" rel=\"noopener\" target=\"_blank\">Virtuelle Ausstellungen und Hintergrundwissen</a></p><p>• <strong>Hintergrund zum Künstler (Deutsch):</strong> <a href=\"https://de.wikipedia.org/wiki/Katsushika_Hokusai\" rel=\"noopener\" target=\"_blank\">Wikipedia – Katsushika Hokusai</a></p><p>• <strong>Die legendäre Serie (Deutsch):</strong> <a href=\"https://de.wikipedia.org/wiki/36_Ansichten_des_Berges_Fuji\" rel=\"noopener\" target=\"_blank\">Wikipedia – 36 Ansichten des Berges Fuji</a></p><br><p>Kontakt & Unterstützung:</p><p>Hat euch die Folge gefallen? Dann hinterlasst uns bitte eine 5-Sterne-Bewertung und abonniert \"10 Minuten Wissen: Kunst\", um keine weitere Geschichte zu verpassen. Für Fragen, Feedback oder Themenwünsche erreicht ihr uns unter: kunst@10minutenwissen.de</p><p><br></p><ul><li>Business: podcasts@storywise.studio</li></ul> <p> Hosted on Acast. See <a href=\"https://acast.com/privacy\" rel=\"noopener\" target=\"_blank\">acast.com/privacy</a> for more information.",
-    "date": "2026-12-08T04:00:00.000Z",
-    "url": "https://shows.acast.com/10-minuten-wissen-kunst/episodes/katsushika-hokusai-die-groe-welle-vor-kanagawa-zwischen-dem",
-    "image": "https://assets.pippa.io/shows/cover/1759800233199-17f9f158-baea-414d-be22-ac88c96306e8.jpeg",
-    "audio": "https://sphinx.acast.com/p/open/s/68e4767f25822f0dae6eabf0/e/6b1769f975ec06d437f1a814/media.mp3",
-    "duration": "10 Min",
-    "tags": [
-      "kunst",
-      "kunstgeschichte",
-      "bildung",
-      "wissen",
-      "kultur"
-    ],
-    "category": [
-      "Kunst",
-      "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-6613662159896867",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Entertainer Mike Krüger wird 75 und der NDR zeigt eine bewegende Doku",
-    "summary": "In den nunmehr fünf Jahrzehnten seiner Karriere tat Mike Krüger sich als besonders fleißiger Humorarbeiter hervor. Die Leute draußen erlebten ihn als nahbaren Künstler ohne Allüren. Einige Menschen begleitet er seit langer Zeit als guter Weggefährte. Und ein halbes Jahrhundert skandalfrei verheiratet sein muss man auch erstmal schaffen. In diesen Tagen wird der Fünfundsiebzigste gefeiert, weshalb ihm der NDR ein großartiges TV-Porträt zu Füßen legt und Mike Krüger genau deshalb auch aufs Rote Sofa kommt.",
-    "date": "2026-12-07T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/entertainer-mike-krueger-wird-75-und-der-ndr-zeigt-eine-bewegende-doku,audio-3642358.html",
-    "image": "https://images.ndr.de/image/9c56be99-6200-4bed-89b2-b61a2af955eb/AAABolG-9IE/AAABnSStX0g/1x1-big/screenshot-273596.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-2307-4800.mp3",
-    "duration": "40 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-363322350360179",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Aktuell in der \"Der größte Wunsch\" zu sehen: Schauspieler Kai Schumann",
-    "summary": "Es wird gehörig turbulent im neuesten Film von Kai Schumann. Der 50-jährige Kölner spielt in \"Der größte Wunsch\" den ein Jahr zuvor an Heiligabend verstorbenen Ehemann und Vater, der rechtzeitig zum Fest als humanoider Roboter zur Familie zurückkehrt. Als täuschend echtes und auch verbessertes Replikat löst er im vielschichtig, warmherzig, besinnlich und humorvoll erzählten ARD Weihnachtsstreifen allerhand Komplikationen aus.",
-    "date": "2026-12-07T09:15:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/aktuell-in-der-der-groesste-wunsch-zu-sehen-schauspieler-kai-schumann,audio-3640914.html",
-    "image": "https://images.ndr.de/image/6068caf0-62da-432c-a102-f6e80da5229a/AAABokJ6mfQ/AAABnSStX0g/1x1-big/screenshot-272532.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-1015-1300.mp3",
-    "duration": "39 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
     ],
     "language": "de"
   }

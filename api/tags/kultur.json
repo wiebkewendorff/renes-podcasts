@@ -1,5 +1,185 @@
 [
   {
+    "id": "ndr-being-the-beatles:rnd0-2349829125906442",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Frontmann von \"Feine Sahne Fischfilet\" und Bestsellerautor: Jan \"Monchi\" Gorkow",
+    "summary": "Er ist die raue Stimme Vorpommerns, Frontmann der Kultpunkband \"Feine Sahne Fischfilet\" und Bestsellerautor: Jan \"Monchi\" Gorkow begeistert weit über die Musikszene hinaus. Mit seinem neuen Buch \"Jenseits der Brandmauer - Über mein Leben in der ostdeutschen Provinz\" erzählt er ehrlich und reflektiert vom eigenen Leben in seinem Heimatort Jarmen, wo 54 Prozent die AfD gewählt haben. Auf dem Roten Sofa spricht Monchi darüber, was es bedeutet, vor Ort Haltung zu zeigen, ohne Menschen einfach aufzugeben und warum er glaubt, dass echte Begegnung mehr bewirkt als jede Brandmauer.",
+    "date": "2026-12-10T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/frontmann-von-feine-sahne-fischfilet-und-bestsellerautor-jan-monchi-gorkow,audio-3649256.html",
+    "image": "https://images.ndr.de/image/5fe3f4de-7679-475c-b12d-3650aefae57c/AAABomEwv8Q/AAABnSStX0g/1x1-big/screenshot-275324.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1210/AU-20261210-2007-4000.mp3",
+    "duration": "34 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:82fcb9d9-3ee6-550d-90b2-48c7d7ab057d",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Sachsen-Anhalt und die Kultur unter der AfD-Regierung",
+    "summary": "Reinhardt, Anja www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-10T14:53:00.000Z",
+    "url": "https://www.deutschlandfunk.de/sachsen-anhalt-und-die-kultur-unter-der-afd-regierung-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/sachsen_anhalt_und_die_kultur_unter_der_afd_regierung_dlf_20261210_1553_7cad195e.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:29e39446-9d69-5596-b5b7-9aa2211a09a4",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Ein vergessenes Leben - Die Geschichte der jüdischen Puppenspielerin Fanny Meyer",
+    "summary": "Marcus, Dorothea www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-10T14:48:00.000Z",
+    "url": "https://www.deutschlandfunk.de/ein-vergessenes-leben-die-geschichte-der-juedischen-puppenspielerin-fanny-meyer-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/ein_vergessenes_leben_die_geschichte_der_juedischen_dlf_20261210_1548_3eb04c31.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:059c4c1f-4c88-521c-b462-e51e2dbadba4",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Anne Carson: \"Albertine. 59 Liebesübungen\"",
+    "summary": "Metz, Christian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-10T14:42:00.000Z",
+    "url": "https://www.deutschlandfunk.de/anne-carson-albertine-59-liebesuebungen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/anne_carson_albertine_59_liebesuebungen_dlf_20261210_1542_41b3f82a.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:ae80e32a-b837-564e-89e1-7e764ce93dde",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Provenienzforschung unter Druck - Das Zentrum Kulturgutverluste über die AfD",
+    "summary": "Hopp, Meike www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-10T14:12:00.000Z",
+    "url": "https://www.deutschlandfunk.de/provenienzforschung-unter-druck-das-zentrum-kulturgutverluste-ueber-die-afd-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/provenienzforschung_unter_druck_das_zentrum_dlf_20261210_1512_79dbf608.mp3?refId=kultur-heute-104",
+    "duration": "9 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:ba12d940-8685-5bec-9818-82097f7607b0",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Doku \"Szenario\" - Von der Pazifizierung zur Militarisierung der Gesellschaft",
+    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-10T14:10:09.000Z",
+    "url": "https://www.deutschlandfunk.de/doku-szenario-von-der-pazifizierung-zur-militarisierung-der-gesellschaft-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/doku_szenario_von_der_pazifizierung_zur_militarisierung_der_dlf_20261210_1510_2fd8f656.mp3?refId=kultur-heute-104",
+    "duration": "14 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-6300678374085402",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Menschenforscherin und Fotografin Herlinde Koelbl",
+    "summary": "Mit Ende 30 wagte Herlinde Koelbl einen Neuanfang und wurde zur Menschenforscherin. Sie bringt sich das Fotografieren mit einer alten Kamera selbst bei, bald schon sind der \"Stern\", das \"ZEITmagazin\" und die \"New York Times\" ihre Auftraggeber. Herlinde Koelbls aktuelles Projekt rückt an Krebs erkrankte Frauen und Männer in die Mittelpunkt. Auf dem Roten Sofa berichtet sie davon.",
+    "date": "2026-12-09T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/menschenforscherin-und-fotografin-herlinde-koelbl,audio-3647592.html",
+    "image": "https://images.ndr.de/image/664dccc9-8dd5-46a3-92e2-bd8dd63d07b6/AAABolwxAU0/AAABnSStX0g/1x1-big/screenshot-274902.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1210/AU-20261210-0857-3100.mp3",
+    "duration": "34 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:82a64303-2161-56f4-80aa-9b57724afe7f",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -130,32 +310,6 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:9ffd53b5-0f37-51b4-9ba2-636fb16f31e8",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Resignation ist keine Option: Soziologin Katharina Warda zu Sachsen-Anhalt",
-    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-09T14:12:00.000Z",
-    "url": "https://www.deutschlandfunk.de/resignation-ist-keine-option-soziologin-katharina-warda-zu-sachsen-anhalt-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/resignation_ist_keine_option_soziologin_katharina_warda_zu_dlf_20261209_1512_f7833ded.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
     "id": "ndr-being-the-beatles:rnd0-9685412234056662",
     "source": "ndr-being-the-beatles",
     "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
@@ -177,110 +331,6 @@
     "category": [
       "Musik",
       "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:604e0af6-9e3d-5319-bb65-d414685e1cf1",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Buchhändler Thalia will auch KI-Titel verkaufen",
-    "summary": "Herbstreuth, Mike www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:51:00.000Z",
-    "url": "https://www.deutschlandfunk.de/buchhaendler-thalia-will-auch-ki-titel-verkaufen-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/buchhaendler_thalia_will_auch_ki_titel_verkaufen_dlf_20261208_1551_3b5c21da.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:3c3862a1-7efe-5644-ba04-6472017c457b",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Stefan Thurner: \"Die Bubble-Gesellschaft. Wie Gemeinschaften funktionieren ...\"",
-    "summary": "Kaindltorfer, Günter www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:44:00.000Z",
-    "url": "https://www.deutschlandfunk.de/stefan-thurner-die-bubble-gesellschaft-wie-gemeinschaften-funktionieren-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/stefan_thurner_die_bubble_gesellschaft_wie_gemeinschaften_dlf_20261208_1544_ef67af98.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:a17cd482-5869-5d72-b40c-f440d6f40e99",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Warum die New York Times 330 Millionen Dollar für Filmlaienkritik zahlt",
-    "summary": "Roxborough, Scott www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:33:00.000Z",
-    "url": "https://www.deutschlandfunk.de/warum-die-new-york-times-330-millionen-dollar-fuer-filmlaienkritik-zahlt-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/warum_die_new_york_times_330_millionen_dollar_fuer_dlf_20261208_1533_e1660afa.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:9108d395-571b-5c91-a9a0-846282c1e5d2",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Nicht nur zum Weltklimatag - Verhältnis Mensch und Natur im Wandel",
-    "summary": "Reinhardt, Anja; Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:21:00.000Z",
-    "url": "https://www.deutschlandfunk.de/nicht-nur-zum-weltklimatag-verhaeltnis-mensch-und-natur-im-wandel-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/nicht_nur_zum_weltklimatag_verhaeltnis_mensch_und_natur_im_dlf_20261208_1521_bc60c1b1.mp3?refId=kultur-heute-104",
-    "duration": "13 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
     ],
     "language": "de"
   },
@@ -412,31 +462,6 @@
     "language": "de"
   },
   {
-    "id": "ndr-being-the-beatles:rnd0-5926549488047852",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Schlägt ein ganz neues Kapitel auf: Hundetrainer und Autor Martin Rütter",
-    "summary": "Martin Rütter gilt seit über zwei Jahrzehnten als Deutschlands bester Experte auf seinem Gebiet. Doch jetzt schlägt der beliebte Bestsellerautor und Entertainer ein ganz neues Kapitel auf. Unter dem Titel \"SCHLUSS! AUS!\" ist der 56-Jährige gestartet, um sich nach gut 25 Jahren und über 1.500 Live-Shows von den großen Arenen zu verabschieden. Warum ihm Tierschutz heute wichtiger ist als tosender Applaus und welche verrückten Anekdoten aus drei Jahrzehnten Hundeerziehung er im Gepäck hat, erzählt er auf dem Roten Sofa. Und er verrät, worauf sich seine Fans in Zukunft freuen dürfen.",
-    "date": "2026-12-05T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/schlaegt-ein-ganz-neues-kapitel-auf-hundetrainer-und-autor-martin-ruetter,audio-3640918.html",
-    "image": "https://images.ndr.de/image/c4ea3f99-052d-45c1-91eb-903b2a56b619/AAABoke0A6g/AAABnSStX0g/1x1-big/screenshot-272886.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-1015-5300.mp3",
-    "duration": "41 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
     "id": "zeit-alles-gesagt:e9dec730-f161-49b7-9a4a-65d4761f973a",
     "source": "zeit-alles-gesagt",
     "sourceTitle": "Alles gesagt? – DIE ZEIT",
@@ -460,31 +485,6 @@
       "Gesellschaft",
       "Kultur",
       "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-7524298500808663",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Blickt auf eine einzigartige Karriere zurück: Box-Weltmeisterin Regina Halmich",
-    "summary": "Zu den großen Erfolgen Regina Halmichs zählt auch, dass sie das Patriarchat im Boxen gehörig aufgemischt hat. Die Sportlerin blickt auf eine einzigartige Karriere zurück, die mit Judo, Karate sowie Kick- und Thaiboxen begann - bis sie schließlich zum Faustkampf kam. Zu ihrem 50. Geburtstag hat Regina Halmich nun ihre Herausforderungen, Triumphe und Rückschläge in der Autobiografie \"Herrin der Ringe\" zusammengefasst. Auf dem Roten Sofa wollen wir von ihr wissen, ob sich der Schmerz gelohnt hat.",
-    "date": "2026-12-03T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/blickt-auf-eine-einzigartige-karriere-zurueck-box-weltmeisterin-regina-halmich,audio-3635178.html",
-    "image": "https://images.ndr.de/image/1e1d98f0-cea2-4265-a7aa-f899433fd18a/AAABoj1e3yg/AAABnSStX0g/1x1-big/screenshot-271874.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1203/AU-20261203-2104-0900.mp3",
-    "duration": "38 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
     ],
     "language": "de"
   },

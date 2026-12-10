@@ -1,15 +1,40 @@
 [
   {
-    "id": "dlf-kultur-heute:82a64303-2161-56f4-80aa-9b57724afe7f",
+    "id": "ndr-being-the-beatles:rnd0-2349829125906442",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Frontmann von \"Feine Sahne Fischfilet\" und Bestsellerautor: Jan \"Monchi\" Gorkow",
+    "summary": "Er ist die raue Stimme Vorpommerns, Frontmann der Kultpunkband \"Feine Sahne Fischfilet\" und Bestsellerautor: Jan \"Monchi\" Gorkow begeistert weit über die Musikszene hinaus. Mit seinem neuen Buch \"Jenseits der Brandmauer - Über mein Leben in der ostdeutschen Provinz\" erzählt er ehrlich und reflektiert vom eigenen Leben in seinem Heimatort Jarmen, wo 54 Prozent die AfD gewählt haben. Auf dem Roten Sofa spricht Monchi darüber, was es bedeutet, vor Ort Haltung zu zeigen, ohne Menschen einfach aufzugeben und warum er glaubt, dass echte Begegnung mehr bewirkt als jede Brandmauer.",
+    "date": "2026-12-10T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/frontmann-von-feine-sahne-fischfilet-und-bestsellerautor-jan-monchi-gorkow,audio-3649256.html",
+    "image": "https://images.ndr.de/image/5fe3f4de-7679-475c-b12d-3650aefae57c/AAABomEwv8Q/AAABnSStX0g/1x1-big/screenshot-275324.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1210/AU-20261210-2007-4000.mp3",
+    "duration": "34 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:82fcb9d9-3ee6-550d-90b2-48c7d7ab057d",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Batman Sin City - Zum Tod des US-Comiczeichners Frank Miller",
-    "summary": "Dichmann, Markus www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-09T14:54:00.000Z",
-    "url": "https://www.deutschlandfunk.de/batman-sin-city-zum-tod-des-us-comiczeichners-frank-miller-100.html",
+    "title": "Sachsen-Anhalt und die Kultur unter der AfD-Regierung",
+    "summary": "Reinhardt, Anja www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-10T14:53:00.000Z",
+    "url": "https://www.deutschlandfunk.de/sachsen-anhalt-und-die-kultur-unter-der-afd-regierung-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/batman_sin_city_zum_tod_des_us_comiczeichners_frank_miller_dlf_20261209_1554_89809a59.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/sachsen_anhalt_und_die_kultur_unter_der_afd_regierung_dlf_20261210_1553_7cad195e.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
     "tags": [
       "kultur",
@@ -26,16 +51,16 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:61187c3f-f3f0-50bb-bda5-b4ec1e615439",
+    "id": "dlf-kultur-heute:29e39446-9d69-5596-b5b7-9aa2211a09a4",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Dianas \"Revenge Dress\": Sotheby's versteigert ein Stück Selbstermächtigung",
-    "summary": "Kröger, Jasmin www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-09T14:47:00.000Z",
-    "url": "https://www.deutschlandfunk.de/dianas-revenge-dress-sotheby-s-versteigert-ein-stueck-selbstermaechtigung-100.html",
+    "title": "Ein vergessenes Leben - Die Geschichte der jüdischen Puppenspielerin Fanny Meyer",
+    "summary": "Marcus, Dorothea www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-10T14:48:00.000Z",
+    "url": "https://www.deutschlandfunk.de/ein-vergessenes-leben-die-geschichte-der-juedischen-puppenspielerin-fanny-meyer-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/dianas_revenge_dress_sothebys_versteigert_ein_stueck_dlf_20261209_1547_088a7da6.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/ein_vergessenes_leben_die_geschichte_der_juedischen_dlf_20261210_1548_3eb04c31.mp3?refId=kultur-heute-104",
     "duration": "5 Min",
     "tags": [
       "kultur",
@@ -52,17 +77,17 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:d7957edd-4fd3-504d-b1c4-570cd5cea32b",
+    "id": "dlf-kultur-heute:059c4c1f-4c88-521c-b462-e51e2dbadba4",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Jon Fosse: Vaim. Das Hotel",
-    "summary": "Schröder, Christoph www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-09T14:41:00.000Z",
-    "url": "https://www.deutschlandfunk.de/jon-fosse-vaim-das-hotel-102.html",
+    "title": "Anne Carson: \"Albertine. 59 Liebesübungen\"",
+    "summary": "Metz, Christian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-10T14:42:00.000Z",
+    "url": "https://www.deutschlandfunk.de/anne-carson-albertine-59-liebesuebungen-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/jon_fosse_vaim_das_hotel_dlf_20261209_1541_0d893c43.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/anne_carson_albertine_59_liebesuebungen_dlf_20261210_1542_41b3f82a.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
     "tags": [
       "kultur",
       "theater",
@@ -78,42 +103,42 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:7aad67c9-fa5d-547d-b163-fca8f8cf682a",
+    "id": "dlf-kultur-heute:ae80e32a-b837-564e-89e1-7e764ce93dde",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Leipziger Buchpreis zur Europäischen Verständigung geht an Tomasz Rózycki",
+    "title": "Provenienzforschung unter Druck - Das Zentrum Kulturgutverluste über die AfD",
+    "summary": "Hopp, Meike www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-10T14:12:00.000Z",
+    "url": "https://www.deutschlandfunk.de/provenienzforschung-unter-druck-das-zentrum-kulturgutverluste-ueber-die-afd-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/provenienzforschung_unter_druck_das_zentrum_dlf_20261210_1512_79dbf608.mp3?refId=kultur-heute-104",
+    "duration": "9 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:ba12d940-8685-5bec-9818-82097f7607b0",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Doku \"Szenario\" - Von der Pazifizierung zur Militarisierung der Gesellschaft",
     "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-09T14:34:00.000Z",
-    "url": "https://www.deutschlandfunk.de/leipziger-buchpreis-zur-europaeischen-verstaendigung-geht-an-tomasz-r-zycki-100.html",
+    "date": "2026-12-10T14:10:09.000Z",
+    "url": "https://www.deutschlandfunk.de/doku-szenario-von-der-pazifizierung-zur-militarisierung-der-gesellschaft-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/leipziger_buchpreis_zur_europaeischen_verstaendigung_geht_an_dlf_20261209_1534_95881801.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:1ee2eb4d-3f99-578b-8ec0-b6a5936ba604",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Nerdige Spiele\" - Die Sieger des Deutschen Entwicklerpreises",
-    "summary": "Reymann-Schneider, Kristina; Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-09T14:19:00.000Z",
-    "url": "https://www.deutschlandfunk.de/nerdige-spiele-die-sieger-des-deutschen-entwicklerpreises-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/nerdige_spiele_die_sieger_des_deutschen_entwicklerpreises_dlf_20261209_1519_a5865d49.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/doku_szenario_von_der_pazifizierung_zur_militarisierung_der_dlf_20261210_1510_2fd8f656.mp3?refId=kultur-heute-104",
     "duration": "14 Min",
     "tags": [
       "kultur",
@@ -130,42 +155,91 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:9ffd53b5-0f37-51b4-9ba2-636fb16f31e8",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "id": "detektor-fm-spektrum:https-detektor-fm-p-4124563",
+    "source": "detektor-fm-spektrum",
+    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
     "type": "rss",
-    "title": "Resignation ist keine Option: Soziologin Katharina Warda zu Sachsen-Anhalt",
-    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-09T14:12:00.000Z",
-    "url": "https://www.deutschlandfunk.de/resignation-ist-keine-option-soziologin-katharina-warda-zu-sachsen-anhalt-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/resignation_ist_keine_option_soziologin_katharina_warda_zu_dlf_20261209_1512_f7833ded.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
+    "title": "44 Stimmen für Siegmund: Was passiert mit Sachsen-Anhalt?",
+    "summary": "Ministerpräsident Ulrich Siegmund: AfD + fünf\n<p>Ulrich Siegmund (AfD) ist neuer Ministerpräsident von Sachsen-Anhalt. Erstmals in der Geschichte der BRD kommt ein Ministerpräsident von einer gesichert rechtsextremen Partei. Im zweiten Wahlgang erhielt Siegmund 44 von 83 Stimmen — fünf mehr als die AfD Sitze hat.<br>\nDie Landtagssitzung war von zahlreichen Protestaktionen und Störungen begleitet: Aus schwarzen Aktenkoffern wurde ein Ausschnitt der Holocaustüberlebenden Margot Friedländer abgespielt, auf der Tribüne rief Ron Dekel (Präsident der jüdischen Studierendenunion) „Wir lassen unsere Demokratie nicht kapern!“ in den Plenarsaal, der Prinzen-Sänger Sebastian Krumbiegel sang den Ärzte-Song „Schrei nach Liebe“ und während der Vereidigung von Ulrich Siegmund ertönte mehrmals der Feueralarm.</p>\nEmotionale Reaktionen und viele Fragen\n<p>Obwohl die meisten mit einem solchen Wahlausgang gerechnet hatten, reagierten viele Menschen sehr emotional auf die Wahl Siegmunds. Das gilt für den Landtag, wo etwa der ehemalige Ministerpräsident Sven Schulze (CDU) mit den Tränen kämpfte, während die AfD jubelte, vor allem aber auch außerhalb des Landtags. In Magdeburg und überall im Land fanden Demonstrationen statt. Politiker, Institutionen, Aktivistinnen und Medien meldeten sich zu Wort. Die demokratische Zivilgesellschaft signalisiert Entschlossenheit und bittet zugleich um Hilfe. Viele versprachen, solidarisch zusammenzustehen. Zeitgleich stehen viele Fragen im Raum. Woher kommen die fünf Stimmen für Siegmund? Was wird die AfD umsetzen? Und was bedeutet das jetzt und in den nächsten Wochen für Sachsen-Anhalt, aber auch für den Rest Deutschlands?</p>\nWas bedeutet das für Sachsen-Anhalt?\n<p>In dieser Podcastfolge rekapitulieren Katja und Marie die wichtigsten Ereignisse des Wahltages, präsentieren und analysieren Reaktionen auf die Wahl und werfen zusammen mit Politikwissenschaftler Benjamin Höhne einen Blick auf die Fragen: Was kann Siegmund in seiner Minderheitsregierung umsetzen? Welche Schritte werden als erstes erwartet? Was kann die Opposition tun? Wer sind die neuen Minister? Wie will die demokratische Zivilgesellschaft weitermachen? Kurz: Wie geht es jetzt weiter in Sachsen-Anhalt? Darüber sprechen wir in der neuen Folge „DAZWISCHEN“.</p>\n\nDer DAZWISCHEN-Podcast\n<p>Wir liefern mit „DAZWISCHEN“ im Jahr der Landtagswahl und darüber hinaus ein ausgewogenes, kritisches und differenziertes Bild von Sachsen-Anhalt. Habt ihr Fragen, Anregungen oder Themenwünsche? Engagiert ihr euch und möchtet uns davon erzählen? Schreibt uns eine Mail an dazwischen@detektor.fm oder schickt uns eine Sprachnachricht über WhatsApp an die Nummer 0175 6807345. In unserem WhatsApp-Kanal bekommt ihr zusätzliche Infos. Außerdem empfehlen wir euch den DAZWISCHEN-Newsletter. Hier bekommt ihr jede Woche Hintergrundinformationen, Fotos und Veranstaltungstipps direkt zum Thema.</p>\n<p>„DAZWISCHEN“ ist nominiert für den Grimme Online Award 2026 und wurde von Apple Podcasts zu einem der besten Podcasts 2026 gewählt.</p>\n<p><em>Der Podcast „DAZWISCHEN“ entsteht im Rahmen eines Kooperationsprojekts mit der Media Forward Fund gGmbH. Die redaktionelle Verantwortung liegt bei der BEBE Medien GmbH.</em></p>",
+    "date": "2026-12-10T12:30:42.000Z",
+    "url": "https://feedpress.me/link/19604/17567397/dazwischen-ulrich-siegmund-ministerpraesident-sachsen-anhalt",
+    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261209-02dazwischenmp-wahl.63.mp3",
+    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261209-02dazwischenmp-wahl.63.mp3",
+    "duration": "43 Min",
     "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
+      "wissenschaft",
+      "forschung",
+      "bildung",
+      "gesellschaft"
     ],
     "category": [
-      "Kultur",
-      "Gesellschaft"
+      "Wissenschaft",
+      "Bildung"
     ],
     "language": "de"
   },
   {
-    "id": "zeitzeichen:00faed8f5c39e4b89988d1b2bb66a258",
+    "id": "dlf-der-rest-ist-geschichte:4796f6dd-4b9a-5d47-b5c8-02807c7b5522",
+    "source": "dlf-der-rest-ist-geschichte",
+    "sourceTitle": "Der Rest ist Geschichte – Deutschlandfunk",
+    "type": "rss",
+    "title": "Saudi-Arabien - Warum der Boom in Gefahr ist",
+    "summary": "Erdöl hat Saudi-Arabien einst reich gemacht. Ein Königreich, das seinen Untertanen keine Freiheit gewährt, dafür aber Luxus bietet. Doch wie lange geht diese Rechnung noch auf? Der Irankrieg zeigt, wie verletzlich die Golfmonarchie ist.<br><br><strong>Das erwartet Euch in dieser Folge: </strong><br><br>(02:18) Saudi-Arabien: Ein Land voller Widersprüche <br>(07:33) Geschichte Saudi-Arabiens: Die Anfänge des Wüstenstaats <br>(13:50) Begründung des Wahhabismus im 18. Jahrhundert<br>(20:50) 1902: Die Eroberung von Riad durch Ibn Saud<br>(27:25) 1932: Saudi-Arabien wird Königreich<br>(29:20) Öl-Boom und Beziehungen zu den USA ab 1945<br>(36:30) Islamisten besetzen die Große Moschee in Mekka (1979)<br>(39:05) 2017 wird Mohammed bin Salman Kronprinz  <br>(44:20) Der Mord am Journalisten Jamal Khashoggi<br><br><strong>Unsere Gäste in dieser Folge: </strong><br><br><ul><li><strong>Sebastian Sons</strong> ist Politik- und Islamwissenschaftler, er arbeitet beim Bonner Forschungsinstitut CARPO, zahlreiche Veröffentlichungen zu Saudi-Arabien, unter anderem: „Die neuen Herrscher am Golf und ihr Streben nach globalem Einfluss“, (Dietz 2023) </li></ul><br><ul><li>Die Historikerin und Islamwissenschaftlerin <strong>Ulrike Freitag</strong> ist Direktorin des Zentrums Moderner Orient in Berlin, neues Buch: „Geschichte Saudi-Arabiens. Vom Wüstenemirat zur Großmacht am Golf“ (C.H. Beck Wissen 2026)</li></ul> <br><strong>Die Macherinnen und Macher dieser Folge: </strong><br><br>Host: Marlis Schaum<br>Recherche, Skript und Produktion: Sonja Ernst und Carina Schroeder<br>Faktencheck: Alice Englert und Simon Tamyalew<br>Redaktion: Monika Dittrich <br><br><strong>Mehr zum Thema in der Deutschlandfunk App: </strong><br><br><a href=\"https://www.deutschlandfunk.de/islam-terror-geschichte-dschihad-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte</a> über Dschihadismus<br><a href=\"https://www.deutschlandfunk.de/huthi-jemen-geschichte-miliz-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte</a> über die Huthi<br><a href=\"https://www.deutschlandfunk.de/geschichte-syrien-sturz-stellvertreter-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte</a> über Syrien<br><br><strong>Unser Podcast-Tipp in dieser Woche: </strong><br><br><a href=\"https://1.ard.de/Legion_KingdomCome\" rel=\"noopener\" target=\"_blank\">Legion </a>- \"Kingdom Come\" über Saudi-Arabien<br><br>+++++<br> <br>Wenn Euch \"Der Rest ist Geschichte\" gefällt, abonniert uns und empfehlt uns weiter. Für Kritik, Fragen und Anregungen schickt uns eine E-Mail an derrestistgeschichte@deutschlandfunk.de</a>.<br><br>+++++<br><br>Noch mehr spannende Podcasts gibt’s in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.  <br>Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
+    "date": "2026-12-10T12:00:00.000Z",
+    "url": "https://www.deutschlandfunk.de/saudi-arabien-krise-geschichte-100.html",
+    "image": "https://bilder.deutschlandfunk.de/9b/67/d3/58/9b67d358-1c2f-4bea-81df-5c1daf72b99c/saudi-arabien-riad-boom-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/saudi_arabien_warum_der_boom_in_gefahr_ist_dlf_20261210_1300_d6650f36.mp3?refId=deutschlandfunk-der-rest-ist-geschichte-100",
+    "duration": "56 Min",
+    "tags": [
+      "geschichte",
+      "zeitgeschichte",
+      "gesellschaft",
+      "politik",
+      "bildung",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Geschichte",
+      "Gesellschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "detektor-fm-spektrum:https-detektor-fm-p-4124801",
+    "source": "detektor-fm-spektrum",
+    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
+    "type": "rss",
+    "title": "Das „Cotton Empire“ hinter dem Eisernen Vorhang",
+    "summary": "Das Forschungsquartett — dieses Mal in Kooperation mit dem <strong>Leibniz-Institut für Geschichte und Kultur des östlichen Europa (GWZO)</strong>\n\n<b>Baumwolle auch im Ostblock</b>\nDas Bild des Kalten Kriegs in den Geschichtsbüchern wird meist mit dem Eisernen Vorhang zwischen Ost und West oder der Stationierung von sowjetischen Atomraketen auf Kuba bebildert. Meist gilt das sozialistische Lager zudem als isolierter Wirtschaftsraum: der Osten, der autark vom Westen agierte. Doch ein Blick auf die Stoffgeschichte zeichnet ein etwas anderes Bild.\n\nWie stark der Ostblock in globale Handelsketten und Wissensströme eingebunden war, zeigt die Forschung von <strong>Dr. Jan Zofka.</strong> Am Leibniz-Institut für Geschichte und Kultur des östlichen Europa (GWZO) untersuchte er Anbau und den Handel mit Baumwolle im östlichen Europa.\n<b>Globaler Handel statt isolationistischer Autarkie</b>\nBaumwolle wuchs im Ostblock nicht überall. Schwerpunkte lagen in zentralasiatischen Staaten wie Tadschikistan sowie in kleinerem Maßstab in Bulgarien. Um den enormen Bedarf der heimischen Textilindustrie zu decken, mussten sozialistische Staaten Rohstoffe importieren. Besonders begehrt war ägyptische Baumwolle. Das lag an ihren langen Fasern und daran, dass der US-amerikanische Sea Island Cotton aus politischen Gründen nicht importiert wurde. Der Ostblock stieg um 1960 zum Hauptabnehmer Ägyptens auf und übernahm damit die frühere Rolle Großbritanniens. „Wenn man auf die Ebene von Akteuren schaut, wie man so eine Wirtschaft am Laufen hält, was für Stoffe man dafür braucht und welches Wissen transferiert wird, dann ist das alles schon gar nicht mehr so blockhaft“, erklärt Dr. Jan Zofka im Podcast.\n<b>Vom Rohstoff bis zu den Betrieben</b>\nDie importierte Baumwolle wurde zum einen zu Kleidung verarbeitet, zum anderen aber auch für Rüstungsgüter benötigt und zum Teil auch für die Fertigung von Exportware. Neben der Baumwolle im sozialistischen Osteuropa untersucht Dr. Jan Zofka mit anderen Forschenden aus Polen, Tschechen und Deutschland auch die Kontinuität von Maschinenbau- und Industriebetrieben im Ostblock. Im „Forschungsquartett“ erzählt er von dieser Forschung und erklärt, dass die Vorstellung des völlig abgeschotteten Ostblocks differenziert betrachtet werden muss. \n\nDas GWZO veranstaltet 2026/2027 zusammen mit dem Research Center Global Dynamics und dem Ostasiatischen Institut der Universität Leipzig die Ringvorlesung „East to East — Connecting Eastern Europe and East Asia“.",
+    "date": "2026-12-10T09:10:38.000Z",
+    "url": "https://feedpress.me/link/19604/17567398/forschungsquartett-baumwolle-im-ostblock",
+    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261210forschungsquartetteast-to-east.63.mp3",
+    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261210forschungsquartetteast-to-east.63.mp3",
+    "duration": "21 Min",
+    "tags": [
+      "wissenschaft",
+      "forschung",
+      "bildung",
+      "gesellschaft"
+    ],
+    "category": [
+      "Wissenschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeitzeichen:721fb9602fc16995bac2c0c9c8910b61",
     "source": "zeitzeichen",
     "sourceTitle": "WDR Zeitzeichen",
     "type": "rss",
-    "title": "Die Guadalupe: Mexikos verehrte Jungfrau Maria",
-    "summary": "<p>Ein armer Indigener soll am 9. Dezember 1531 der Jungfrau von Guadalupe begegnet sein. Historische Belege fehlen. Wie konnte ihre Geschichte ein ganzes Land bewegen?</p><br><br><p><strong>In diesem Zeitzeichen erzählt Wolfgang Meyer:</strong><br><ul><li>warum die Existenz Juan Diegos bei Historikerinnen und Historikern umstritten ist,</li><li>wie die Azteken unter den spanischen Eroberern leiden,</li><li>wie aus Tenochtitlán das heutige Mexiko-Stadt wird,</li><li>wie Juan Diego am 31. Juli 2002 als erster Amerikaner mit indigener Herkunft in den Stand der Heiligen aufsteigt.</li></ul><br>In der Morgendämmerung des 9. Dezembers 1531 soll ein Mann auf den Berg Tepeyac gegangen sein, nahe dem heutigen Mexiko-Stadt. Er ist vermutlich ein armer Bauer, den die Franziskaner um 1524 auf den Namen Juan Diego getauft haben.<br><br>Oben auf dem Tepeyac steht eine Frau, die zu Juan Diego spricht. Sie sei die Jungfrau Maria und wolle, dass ihr an dieser Stelle eine Kapelle errichtet wird. Juan solle zum Bischof gehen und ihm sagen, dass sie ihn schicke.<br><br>Also geht Juan Diego zum Bischof Juan de Zumárraga. Der hört ihn an, zweifelt und will ein Zeichen. Er wird es bekommen. Juans Onkel wird krank, drei Tage nach der ersten Erscheinung. Juan will einen Priester holen.<br><br>Am Berg begegnet ihm wieder die geheimnisvolle Frau. Der Onkel sei wieder gesund, sagt sie. Juan solle Blumen für den Bischof pflücken. Trotz Schnees findet Juan blühende Rosen und nimmt sie in seinen Mantel. Als er sie vor dem Bischof ausschüttet, zeichnet sich in seinem Mantel das Bild der Jungfrau Maria ab. Der Bischof erkennt darin das Bild der \"Jungfrau von Guadalupe\", worauf er die Erlaubnis zum Bau der Kapelle gibt.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Prof. Dr. Silke Hensel, Professorin für Iberische und Lateinamerikanische Geschichte, Universität zu Köln</li><li>Silke Hensel: \"Von der Eroberin zur Nationalheiligen. Die Virgen de Guadalupe in Mexiko\". In: Dieter R. Bauer, Klaus Herbers, Gabriela Signori (Hg.): Patriotische Heilige. Stuttgart 2007</li><li>Richard Nebel: Santa María Tonantzin, Virgen de Guadalupe. Religiöse Kontinuität und Transformation in Mexiko. Immensee 1992</li><li>Stafford Poole: Our Lady of Guadalupe. The Origins and Sources of a Mexican National Symbol, 1531–1797. Tucson 1995</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/religion/maria_gottes_mutter_und_superheilige/pwiemarienverehrung100.html\" rel=\"noopener\" target=\"_blank\">Marienverehrung</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/metropolen/mexiko_stadt_mega_city_vor_mega_herausforderung/pwiediegeschichtemexikostadts100.html\" rel=\"noopener\" target=\"_blank\">Die Geschichte Mexiko-Stadts</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/voelker/azteken/azteken-intro-100.html\" rel=\"noopener\" target=\"_blank\">Die Azteken</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt</strong></a><strong>.<br></strong><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Wolfgang Meyer<br>Redaktion: Sefa Inci Suvak",
-    "date": "2026-12-09T05:00:54.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-die-guadalupe-mexikos-verehrte-jungfrau-maria-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/juan-diego-100~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/04/09a363b0-60fa-42e4-a156-3a0ac736c4bd/09a363b0-60fa-42e4-a156-3a0ac736c4bd_MP3-128.mp3",
+    "title": "Alfred Nobel: Mit Dynamit zum Frieden?",
+    "summary": "<p>Als sein Bruder bei einer Explosion stirbt, will Nobel Sprengstoff sicherer machen. Er verdient damit ein Vermögen - das nach seinem Tod am 10.12.1896 Frieden stiften soll.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Merle Schaack:</strong><br><ul><li>wie ein missglücktes Experiment als \"Nobelscher Knall\" in die Geschichte der schwedischen Hauptstadt Stockholm eingeht,</li><li>womit Alfred Nobel ab 1870 im deutsch-französischen Krieg Geschäfte mit beiden Seiten macht,</li><li>wie es zum Kontakt Nobels mit Bertha von Suttner kommt,</li><li>warum Nobel nach Stationen in Deutschland, Frankreich und Italien in seine schwedische Heimat zurückkehrt. </li></ul><br>Nach einer Ausbildung durch Privatlehrer und zahlreichen Studienreisen wendet Alfred Nobel sich ab 1859 der Forschung zu Sprengstoffen und deren Produktion zu. Er will die Sprengkraft des hochempfindlichen Nitroglyzerins kontrollieren und nutzbar machen. <br><br>1867 gelingt ihm der Durchbruch, indem er das Nitroglyzerin in Kieselgur aufsaugt und damit eine Paste herstellt: Das Dynamit ist erfunden. Obwohl Nobel mit Sprengstoff und Rüstungsgütern viel Geld verdient, fühlt er sich gleichzeitig dem Frieden verpflichtet. <br><br>Nobel gründet eine Stiftung. In seinem Testament vom 27. November 1895 legt er Regeln für den nach ihm benannten Nobelpreis fest. Der jährliche Zinsertrag der Stiftung soll aufgeteilt und Menschen zugeteilt werden, die der Menschheit den größten Nutzen gebracht haben. Die Preise soll es für Friedensbemühungen, Literatur, Physik und Chemie geben. Schließlich bestimmt Nobel noch die Medizin als auszeichnungswürdig.<br><br>Gut ein Jahr später stirbt Alfred Nobel am 10. Dezember 1896 in San Remo an den Folgen eines Schlaganfalls.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Hans Johansson, ehemaliger Leiter des Nobelmuseums in Björkborn, Karlskoga</li><li>Ulrike Neidhöfer, Freundeskreis Industriemuseum Geesthacht </li><li>Ingrid Carlberg: Nobel. Den gåtfulle Alfred, hans värld och hans pris. Stockholm 2019</li><li>Vilgot Sjöman: Mitt hjärtebarn. De länge hemlighållna breven mellan Alfred Nobel och hans älskarinna Sofie Hess. Stockholm 1995</li><li>Åke Erlandsson: Alfred Nobel. Berättelser och filosofiska brev. Stockholm 2009</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/geschichte/persoenlichkeiten/alfred_nobel_erfinder_und_preisstifter/pwiedernobelpreis100.html\" rel=\"noopener\" target=\"_blank\">Der Nobelpreis</a></li><li>Stichtag: <a href=\"https://www1.wdr.de/stichtag/stichtag-alfred-nobel-testament-100.html\" rel=\"noopener\" target=\"_blank\">27. November 1895 - Alfred Nobel setzt Testament auf</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autorin: Merle Schaack<br>Redaktion: Carolin Rückl und Frank Zirpins",
+    "date": "2026-12-10T05:00:31.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-alfred-nobel-mit-dynamit-zum-frieden-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-alfred-nobel-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/01/811ac136-0657-45b6-8d46-adec664754d8/811ac136-0657-45b6-8d46-adec664754d8_MP3-128.mp3",
     "duration": "15 Min",
     "tags": [
       "geschichte",
@@ -175,83 +249,6 @@
     "category": [
       "Geschichte",
       "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-9685412234056662",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Schauspieler und Social Media-Stars: Elena Uhlig und Fritz Karl",
-    "summary": "Ihre chaotisch-charmanten Geschichten aus dem Alltag teilen Elena Uhlig und Fritz Karl emsig auf Social Media. Nach vielen, vielen Jahren des wilden Zusammenlebens entschlossen sie sich 2023 zum standesamtlich besiegelten Bund und präsentieren dessen Folgen aktuell auf der Bühne: \"Die Ehe - eine feindliche Übernahme\" heißt ihr Programm, das selbstverständlich inspiriert von allerlei eigenen Erfahrungen eine Mischung aus Lesung und darstellerischer Glanzleistung bietet.",
-    "date": "2026-12-08T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/schauspieler-und-social-media-stars-elena-uhlig-und-fritz-karl,audio-3644730.html",
-    "image": "https://images.ndr.de/image/e9b76e58-6e14-4542-9702-96e9c51f41ee/AAABolbRhOc/AAABnSStX0g/1x1-big/screenshot-274190.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1208/AU-20261208-2152-4700.mp3",
-    "duration": "38 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:604e0af6-9e3d-5319-bb65-d414685e1cf1",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Buchhändler Thalia will auch KI-Titel verkaufen",
-    "summary": "Herbstreuth, Mike www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:51:00.000Z",
-    "url": "https://www.deutschlandfunk.de/buchhaendler-thalia-will-auch-ki-titel-verkaufen-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/buchhaendler_thalia_will_auch_ki_titel_verkaufen_dlf_20261208_1551_3b5c21da.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:3c3862a1-7efe-5644-ba04-6472017c457b",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Stefan Thurner: \"Die Bubble-Gesellschaft. Wie Gemeinschaften funktionieren ...\"",
-    "summary": "Kaindltorfer, Günter www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-08T14:44:00.000Z",
-    "url": "https://www.deutschlandfunk.de/stefan-thurner-die-bubble-gesellschaft-wie-gemeinschaften-funktionieren-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/08/stefan_thurner_die_bubble_gesellschaft_wie_gemeinschaften_dlf_20261208_1544_ef67af98.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
     ],
     "language": "de"
   }
