@@ -1,5 +1,238 @@
 [
   {
+    "id": "ndr-being-the-beatles:rnd0-7969937295129716",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Moderatorin Julia-Niharika Sen im Talk mit Bettina Tietjen",
+    "summary": "Auf dem Roten Sofa spricht sie über ihre journalistischen und biographischen Etappen und auch über ihr soziales Engagement.",
+    "date": "2026-12-11T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/moderatorin-julia-niharika-sen-im-talk-mit-bettina-tietjen,audio-3651694.html",
+    "image": "https://images.ndr.de/image/d2b34f16-2481-4bfc-8849-94c901c19e5d/AAABomZI3L0/AAABnSStX0g/1x1-big/screenshot-275904.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1211/AU-20261211-2038-3600.mp3",
+    "duration": "36 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:2d86e9fc-357f-53f4-9b64-a7929d8796d9",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Bud Spencer als Comic - Die vielen Leben des Carlo Pedersoli",
+    "summary": "Heinze, Andrea www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-11T14:54:00.000Z",
+    "url": "https://www.deutschlandfunk.de/bud-spencer-als-comic-die-vielen-leben-des-carlo-pedersoli-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/bud_spencer_als_comic_die_vielen_leben_des_carlo_pedersoli_dlf_20261211_1554_bac3dce0.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:5afb1033-935a-557f-923f-409fd0b79d88",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wort des Jahres: Anpassungskrise",
+    "summary": "Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-11T14:47:00.000Z",
+    "url": "https://www.deutschlandfunk.de/wort-des-jahres-anpassungskrise-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/wort_des_jahres_anpassungskrise_dlf_20261211_1547_2ad4b37c.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:f59cf653-d493-5069-888d-0a0ff31f484c",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Stierkampf statt Lorca - Kulturpolitik in Spanien unter Vox",
+    "summary": "Macher, Julia www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-11T14:41:00.000Z",
+    "url": "https://www.deutschlandfunk.de/stierkampf-statt-lorca-kulturpolitik-in-spanien-unter-vox-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/stierkampf_statt_lorca_kulturpolitik_in_spanien_unter_vox_dlf_20261211_1541_56d0e3ed.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:e71471a8-670c-5d3f-8b52-438a0d8ea5b6",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wenn Architektur und Kunst tanzen - Eröffnung des Guggenheim Abu Dhabi",
+    "summary": "Behrendt, Moritz www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-11T14:36:00.000Z",
+    "url": "https://www.deutschlandfunk.de/wenn-architektur-und-kunst-tanzen-eroeffnung-des-guggenheim-abu-dhabi-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/wenn_architektur_und_kunst_tanzen_eroeffnung_des_guggenheim_dlf_20261211_1536_f8cfa282.mp3?refId=kultur-heute-104",
+    "duration": "4 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:cb0133d0-1192-53b2-b46a-5c1ffa0f186a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wo steht das immersive Theater? \"Signa\" in Hamburg und \"CURSED\" in Berlin",
+    "summary": "Behrendt, Barbara; Laages, Michael www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-11T14:25:00.000Z",
+    "url": "https://www.deutschlandfunk.de/wo-steht-das-immersive-theater-signa-in-hamburg-und-cursed-in-berlin-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/wo_steht_das_immersive_theater_signa_in_hamburg_und_cursed_dlf_20261211_1525_ecc80db4.mp3?refId=kultur-heute-104",
+    "duration": "11 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:8a0366d1-294a-5502-867f-4a5e889d8eca",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"American pie\" - Don McLean mit 81 Jahren gestorben",
+    "summary": "Biesinger, Gabi www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-11T14:19:00.000Z",
+    "url": "https://www.deutschlandfunk.de/american-pie-don-mclean-mit-81-jahren-gestorben-104.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/american_pie_don_mclean_mit_81_jahren_gestorben_dlf_20261211_1519_12c60945.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:e56dfa98-377c-520f-b1b5-bd5e2fee8a59",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Warum ein Turner-Preis? Zum bedeutendsten Kunst-Event in Great Britain",
+    "summary": "Probst, Carsten www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-11T14:12:00.000Z",
+    "url": "https://www.deutschlandfunk.de/warum-ein-turner-preis-zum-bedeutendsten-kunst-event-in-great-britain-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/warum_ein_turner_preis_zum_bedeutendsten_kunst_event_in_dlf_20261211_1512_9ac51711.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:fc413924-fdaa-5f9d-9faf-d830e685e2ac",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kultur heute 11.12.2026, komplette Sendung",
+    "summary": "Biesler, Jörg www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-11T14:10:00.000Z",
+    "url": "https://www.deutschlandfunk.de/kultur-heute-11-12-2026-komplette-sendung-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/kultur_heute_11122026_komplette_sendung_dlf_20261211_1510_59b91c10.mp3?refId=kultur-heute-104",
+    "duration": "49 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "ndr-being-the-beatles:rnd0-2349829125906442",
     "source": "ndr-being-the-beatles",
     "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
@@ -51,95 +284,17 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:29e39446-9d69-5596-b5b7-9aa2211a09a4",
+    "id": "dlf-kultur-heute:ac94af7d-2cde-5af9-b41b-5f8d2cd8d4b6",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
     "title": "Ein vergessenes Leben - Die Geschichte der jüdischen Puppenspielerin Fanny Meyer",
     "summary": "Marcus, Dorothea www.deutschlandfunk.de, Kultur aktuell",
     "date": "2026-12-10T14:48:00.000Z",
-    "url": "https://www.deutschlandfunk.de/ein-vergessenes-leben-die-geschichte-der-juedischen-puppenspielerin-fanny-meyer-100.html",
+    "url": "https://www.deutschlandfunk.de/ein-vergessenes-leben-die-geschichte-der-juedischen-puppenspielerin-fanny-meyer-102.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/ein_vergessenes_leben_die_geschichte_der_juedischen_dlf_20261210_1548_3eb04c31.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:059c4c1f-4c88-521c-b462-e51e2dbadba4",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Anne Carson: \"Albertine. 59 Liebesübungen\"",
-    "summary": "Metz, Christian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-10T14:42:00.000Z",
-    "url": "https://www.deutschlandfunk.de/anne-carson-albertine-59-liebesuebungen-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/anne_carson_albertine_59_liebesuebungen_dlf_20261210_1542_41b3f82a.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:ae80e32a-b837-564e-89e1-7e764ce93dde",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Provenienzforschung unter Druck - Das Zentrum Kulturgutverluste über die AfD",
-    "summary": "Hopp, Meike www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-10T14:12:00.000Z",
-    "url": "https://www.deutschlandfunk.de/provenienzforschung-unter-druck-das-zentrum-kulturgutverluste-ueber-die-afd-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/provenienzforschung_unter_druck_das_zentrum_dlf_20261210_1512_79dbf608.mp3?refId=kultur-heute-104",
-    "duration": "9 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:ba12d940-8685-5bec-9818-82097f7607b0",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Doku \"Szenario\" - Von der Pazifizierung zur Militarisierung der Gesellschaft",
-    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-10T14:10:09.000Z",
-    "url": "https://www.deutschlandfunk.de/doku-szenario-von-der-pazifizierung-zur-militarisierung-der-gesellschaft-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/doku_szenario_von_der_pazifizierung_zur_militarisierung_der_dlf_20261210_1510_2fd8f656.mp3?refId=kultur-heute-104",
-    "duration": "14 Min",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/ein_vergessenes_leben_die_geschichte_der_juedischen_dlf_20261210_1548_5707c96d.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
     "tags": [
       "kultur",
       "theater",
@@ -176,136 +331,6 @@
     "category": [
       "Musik",
       "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:82a64303-2161-56f4-80aa-9b57724afe7f",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Batman Sin City - Zum Tod des US-Comiczeichners Frank Miller",
-    "summary": "Dichmann, Markus www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-09T14:54:00.000Z",
-    "url": "https://www.deutschlandfunk.de/batman-sin-city-zum-tod-des-us-comiczeichners-frank-miller-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/batman_sin_city_zum_tod_des_us_comiczeichners_frank_miller_dlf_20261209_1554_89809a59.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:61187c3f-f3f0-50bb-bda5-b4ec1e615439",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Dianas \"Revenge Dress\": Sotheby's versteigert ein Stück Selbstermächtigung",
-    "summary": "Kröger, Jasmin www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-09T14:47:00.000Z",
-    "url": "https://www.deutschlandfunk.de/dianas-revenge-dress-sotheby-s-versteigert-ein-stueck-selbstermaechtigung-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/dianas_revenge_dress_sothebys_versteigert_ein_stueck_dlf_20261209_1547_088a7da6.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:d7957edd-4fd3-504d-b1c4-570cd5cea32b",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Jon Fosse: Vaim. Das Hotel",
-    "summary": "Schröder, Christoph www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-09T14:41:00.000Z",
-    "url": "https://www.deutschlandfunk.de/jon-fosse-vaim-das-hotel-102.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/jon_fosse_vaim_das_hotel_dlf_20261209_1541_0d893c43.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:7aad67c9-fa5d-547d-b163-fca8f8cf682a",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Leipziger Buchpreis zur Europäischen Verständigung geht an Tomasz Rózycki",
-    "summary": "Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-09T14:34:00.000Z",
-    "url": "https://www.deutschlandfunk.de/leipziger-buchpreis-zur-europaeischen-verstaendigung-geht-an-tomasz-r-zycki-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/leipziger_buchpreis_zur_europaeischen_verstaendigung_geht_an_dlf_20261209_1534_95881801.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:1ee2eb4d-3f99-578b-8ec0-b6a5936ba604",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Nerdige Spiele\" - Die Sieger des Deutschen Entwicklerpreises",
-    "summary": "Reymann-Schneider, Kristina; Kohn, Anna www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-09T14:19:00.000Z",
-    "url": "https://www.deutschlandfunk.de/nerdige-spiele-die-sieger-des-deutschen-entwicklerpreises-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/09/nerdige_spiele_die_sieger_des_deutschen_entwicklerpreises_dlf_20261209_1519_a5865d49.mp3?refId=kultur-heute-104",
-    "duration": "14 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
     ],
     "language": "de"
   },
@@ -423,31 +448,6 @@
     "image": "https://images.ndr.de/image/6068caf0-62da-432c-a102-f6e80da5229a/AAABokJ6mfQ/AAABnSStX0g/1x1-big/screenshot-272532.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-1015-1300.mp3",
     "duration": "39 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-3082660564662646",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Große Liedersause mit mit Joja Wendt, Stefan Gwildis und Rolf Claussen",
-    "summary": "Auch in diesem Jahr heißt es wieder: \"DAS! ist mein Song\". Und es treten selbstverständlich auf: der Pianist und Entertainer Joja Wendt, unterstützt von Stefan Gwildis und Rolf Claussen, mit denen er die Formation Söhne Hamburgs bildet. Am Roten Sofa bringen sie Lieblingssongs unserer Zuschauerinnen und Zuschauer zur Aufführung - von Ballade bis Rock ‘n’ Roll.",
-    "date": "2026-12-06T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/grosse-liedersause-mit-mit-joja-wendt-stefan-gwildis-und-rolf-claussen,audio-3640926.html",
-    "image": "https://images.ndr.de/image/78365aed-0f8e-42ae-8161-46fc72fac9e7/AAABokzHoWA/AAABnSStX0g/1x1-big/screenshot-273214.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-1020-2600.mp3",
-    "duration": "44 Min",
     "tags": [
       "beatles",
       "popgeschichte",

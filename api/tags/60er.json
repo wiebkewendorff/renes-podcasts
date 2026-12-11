@@ -1,5 +1,30 @@
 [
   {
+    "id": "ndr-being-the-beatles:rnd0-7969937295129716",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Moderatorin Julia-Niharika Sen im Talk mit Bettina Tietjen",
+    "summary": "Auf dem Roten Sofa spricht sie über ihre journalistischen und biographischen Etappen und auch über ihr soziales Engagement.",
+    "date": "2026-12-11T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/moderatorin-julia-niharika-sen-im-talk-mit-bettina-tietjen,audio-3651694.html",
+    "image": "https://images.ndr.de/image/d2b34f16-2481-4bfc-8849-94c901c19e5d/AAABomZI3L0/AAABnSStX0g/1x1-big/screenshot-275904.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1211/AU-20261211-2038-3600.mp3",
+    "duration": "36 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
     "id": "ndr-being-the-beatles:rnd0-2349829125906442",
     "source": "ndr-being-the-beatles",
     "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
@@ -111,31 +136,6 @@
     "image": "https://images.ndr.de/image/6068caf0-62da-432c-a102-f6e80da5229a/AAABokJ6mfQ/AAABnSStX0g/1x1-big/screenshot-272532.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-1015-1300.mp3",
     "duration": "39 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-3082660564662646",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Große Liedersause mit mit Joja Wendt, Stefan Gwildis und Rolf Claussen",
-    "summary": "Auch in diesem Jahr heißt es wieder: \"DAS! ist mein Song\". Und es treten selbstverständlich auf: der Pianist und Entertainer Joja Wendt, unterstützt von Stefan Gwildis und Rolf Claussen, mit denen er die Formation Söhne Hamburgs bildet. Am Roten Sofa bringen sie Lieblingssongs unserer Zuschauerinnen und Zuschauer zur Aufführung - von Ballade bis Rock ‘n’ Roll.",
-    "date": "2026-12-06T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/grosse-liedersause-mit-mit-joja-wendt-stefan-gwildis-und-rolf-claussen,audio-3640926.html",
-    "image": "https://images.ndr.de/image/78365aed-0f8e-42ae-8161-46fc72fac9e7/AAABokzHoWA/AAABnSStX0g/1x1-big/screenshot-273214.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1207/AU-20261207-1020-2600.mp3",
-    "duration": "44 Min",
     "tags": [
       "beatles",
       "popgeschichte",
