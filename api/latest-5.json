@@ -1,5 +1,55 @@
 [
   {
+    "id": "dlf-zeitzeugen-im-gespraech:2b63b4c2-a22a-5212-9da0-36d883ded95d",
+    "source": "dlf-zeitzeugen-im-gespraech",
+    "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
+    "type": "rss",
+    "title": "Analog-Astronautin Anika Mehlis: \"Wir wollen aus Fehlern lernen\"",
+    "summary": "Dräger, Utz www.deutschlandfunk.de, Köpfe",
+    "date": "2026-12-12T10:05:00.000Z",
+    "url": "https://www.deutschlandfunk.de/analog-astronautin-anika-mehlis-wir-wollen-aus-fehlern-lernen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/a5/5b/41/71/a55b4171-1939-461b-959a-a39f6e415b04/koepfe-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/12/analog_astronautin_anika_mehlis_wir_wollen_aus_fehlern_dlf_20261212_1105_8bf03955.mp3?refId=zeitzeugen-im-gespraech-102",
+    "duration": "55 Min",
+    "tags": [
+      "zeitzeugen",
+      "geschichte",
+      "biografie",
+      "interview",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Geschichte",
+      "Gesellschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeitzeichen:a384bbd5e507313a7aa0a32d8a9fb235",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Der Erfinder des modernen Romans: Gustave Flaubert",
+    "summary": "<p>Seine wichtigste Romanfigur fand er selbst \"eine dumme Gans\". Trotzdem hat sich Gustave Flaubert viele Jahre seines Lebens (*12.12.1821) mit der fiktiven Arztgattin Emma Bovary beschäftigt.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Anja Reinhardt:</strong><br><ul><li>warum Flauberts Freunde sein erstes großes Manuskript ins Feuer werfen wollen,</li><li>wie danach aus einem Provinzskandal der Roman \"Madame Bovary\" entsteht,</li><li>warum die Sehnsucht nach dem Unerreichbaren zum Kern von Flauberts Literatur wird,</li><li>weshalb er jeden Satz laut hinausbrüllt, bevor er ihn gelten lässt,</li><li>wieso seine Romane bis heute als Beginn der literarischen Moderne gelten.</li></ul><br>Als Gustave Flaubert 1821 in Rouen geboren wird, scheint sein Weg vorgezeichnet: Sein Vater ist Chefarzt, die Familie lebt auf dem Gelände des Krankenhauses. Doch Flaubert interessiert sich früh nur für eines: das Schreiben. Schon als Kind verfasst er Geschichten, später feilt er an jedem einzelnen Satz.<br><br>Flaubert beschreibt Gefühle, Wünsche und Enttäuschungen mit einer Genauigkeit, die neu ist. Seine Figuren suchen nach Erfüllung, finden sie aber nie ganz. Gerade daraus entsteht jene moderne Literatur, die bis heute Leserinnen und Leser beschäftigt und viele Schriftsteller nach ihm prägt.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Wolfgang Matz (Literaturwissenschaftler und Flaubert-Kenner)</li><li>Wolfgang Matz: 1857 – Flaubert, Baudelaire, Stifter: Die Entdeckung der modernen Literatur. Göttingen 2024</li><li>Wolfgang Matz: Die Kunst des Ehebruchs. Göttingen 2015</li><li>Michel Winock: Flaubert. München 2021</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>ARD alpha: <a href=\"https://www.ardmediathek.de/video/klassiker-der-weltliteratur/gustave-flaubert/ard-alpha/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAxN1dPMDE5NDE0QTA\" rel=\"noopener\" target=\"_blank\">Gustav Flaubert</a></li><li>WDR 5: <a href=\"https://www1.wdr.de/mediathek/audio/wdr5/wdr5-madame-bovary/index.html\" rel=\"noopener\" target=\"_blank\">\"Madame Bovary\" als Hörbuch</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherin und der Macher hinter diesem Zeitzeichen: </strong><br>Autorin: Anja Reinhardt<br>Redaktion: Frank Zirpins",
+    "date": "2026-12-12T05:00:41.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-der-erfinder-des-modernen-romans-gustave-flaubert-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-gustave-flaubert-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/08/9221ad0a-40b5-41d0-8f6e-0b9335c6d7d7/9221ad0a-40b5-41d0-8f6e-0b9335c6d7d7_MP3-128.mp3",
+    "duration": "14 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "ndr-being-the-beatles:rnd0-7969937295129716",
     "source": "ndr-being-the-beatles",
     "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
@@ -62,58 +112,6 @@
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/wort_des_jahres_anpassungskrise_dlf_20261211_1547_2ad4b37c.mp3?refId=kultur-heute-104",
     "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:f59cf653-d493-5069-888d-0a0ff31f484c",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Stierkampf statt Lorca - Kulturpolitik in Spanien unter Vox",
-    "summary": "Macher, Julia www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:41:00.000Z",
-    "url": "https://www.deutschlandfunk.de/stierkampf-statt-lorca-kulturpolitik-in-spanien-unter-vox-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/stierkampf_statt_lorca_kulturpolitik_in_spanien_unter_vox_dlf_20261211_1541_56d0e3ed.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:e71471a8-670c-5d3f-8b52-438a0d8ea5b6",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wenn Architektur und Kunst tanzen - Eröffnung des Guggenheim Abu Dhabi",
-    "summary": "Behrendt, Moritz www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:36:00.000Z",
-    "url": "https://www.deutschlandfunk.de/wenn-architektur-und-kunst-tanzen-eroeffnung-des-guggenheim-abu-dhabi-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/wenn_architektur_und_kunst_tanzen_eroeffnung_des_guggenheim_dlf_20261211_1536_f8cfa282.mp3?refId=kultur-heute-104",
-    "duration": "4 Min",
     "tags": [
       "kultur",
       "theater",

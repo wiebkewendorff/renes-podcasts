@@ -1,5 +1,55 @@
 [
   {
+    "id": "dlf-zeitzeugen-im-gespraech:2b63b4c2-a22a-5212-9da0-36d883ded95d",
+    "source": "dlf-zeitzeugen-im-gespraech",
+    "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
+    "type": "rss",
+    "title": "Analog-Astronautin Anika Mehlis: \"Wir wollen aus Fehlern lernen\"",
+    "summary": "Dräger, Utz www.deutschlandfunk.de, Köpfe",
+    "date": "2026-12-12T10:05:00.000Z",
+    "url": "https://www.deutschlandfunk.de/analog-astronautin-anika-mehlis-wir-wollen-aus-fehlern-lernen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/a5/5b/41/71/a55b4171-1939-461b-959a-a39f6e415b04/koepfe-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/12/analog_astronautin_anika_mehlis_wir_wollen_aus_fehlern_dlf_20261212_1105_8bf03955.mp3?refId=zeitzeugen-im-gespraech-102",
+    "duration": "55 Min",
+    "tags": [
+      "zeitzeugen",
+      "geschichte",
+      "biografie",
+      "interview",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Geschichte",
+      "Gesellschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeitzeichen:a384bbd5e507313a7aa0a32d8a9fb235",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Der Erfinder des modernen Romans: Gustave Flaubert",
+    "summary": "<p>Seine wichtigste Romanfigur fand er selbst \"eine dumme Gans\". Trotzdem hat sich Gustave Flaubert viele Jahre seines Lebens (*12.12.1821) mit der fiktiven Arztgattin Emma Bovary beschäftigt.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Anja Reinhardt:</strong><br><ul><li>warum Flauberts Freunde sein erstes großes Manuskript ins Feuer werfen wollen,</li><li>wie danach aus einem Provinzskandal der Roman \"Madame Bovary\" entsteht,</li><li>warum die Sehnsucht nach dem Unerreichbaren zum Kern von Flauberts Literatur wird,</li><li>weshalb er jeden Satz laut hinausbrüllt, bevor er ihn gelten lässt,</li><li>wieso seine Romane bis heute als Beginn der literarischen Moderne gelten.</li></ul><br>Als Gustave Flaubert 1821 in Rouen geboren wird, scheint sein Weg vorgezeichnet: Sein Vater ist Chefarzt, die Familie lebt auf dem Gelände des Krankenhauses. Doch Flaubert interessiert sich früh nur für eines: das Schreiben. Schon als Kind verfasst er Geschichten, später feilt er an jedem einzelnen Satz.<br><br>Flaubert beschreibt Gefühle, Wünsche und Enttäuschungen mit einer Genauigkeit, die neu ist. Seine Figuren suchen nach Erfüllung, finden sie aber nie ganz. Gerade daraus entsteht jene moderne Literatur, die bis heute Leserinnen und Leser beschäftigt und viele Schriftsteller nach ihm prägt.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Wolfgang Matz (Literaturwissenschaftler und Flaubert-Kenner)</li><li>Wolfgang Matz: 1857 – Flaubert, Baudelaire, Stifter: Die Entdeckung der modernen Literatur. Göttingen 2024</li><li>Wolfgang Matz: Die Kunst des Ehebruchs. Göttingen 2015</li><li>Michel Winock: Flaubert. München 2021</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>ARD alpha: <a href=\"https://www.ardmediathek.de/video/klassiker-der-weltliteratur/gustave-flaubert/ard-alpha/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAxN1dPMDE5NDE0QTA\" rel=\"noopener\" target=\"_blank\">Gustav Flaubert</a></li><li>WDR 5: <a href=\"https://www1.wdr.de/mediathek/audio/wdr5/wdr5-madame-bovary/index.html\" rel=\"noopener\" target=\"_blank\">\"Madame Bovary\" als Hörbuch</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherin und der Macher hinter diesem Zeitzeichen: </strong><br>Autorin: Anja Reinhardt<br>Redaktion: Frank Zirpins",
+    "date": "2026-12-12T05:00:41.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-der-erfinder-des-modernen-romans-gustave-flaubert-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-gustave-flaubert-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/08/9221ad0a-40b5-41d0-8f6e-0b9335c6d7d7/9221ad0a-40b5-41d0-8f6e-0b9335c6d7d7_MP3-128.mp3",
+    "duration": "14 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "ndr-being-the-beatles:rnd0-7969937295129716",
     "source": "ndr-being-the-beatles",
     "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
@@ -203,55 +253,6 @@
     "category": [
       "Kultur",
       "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:fc413924-fdaa-5f9d-9faf-d830e685e2ac",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kultur heute 11.12.2026, komplette Sendung",
-    "summary": "Biesler, Jörg www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:10:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kultur-heute-11-12-2026-komplette-sendung-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/kultur_heute_11122026_komplette_sendung_dlf_20261211_1510_59b91c10.mp3?refId=kultur-heute-104",
-    "duration": "49 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeitzeichen:5ce3b3c20e5ae7c860982a1ac06a43e5",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Ein Sauerländer wird König von Korsika",
-    "summary": "<p>Als Sauerländer, politischer Agent und Abenteurer reiste Theodor von Neuhoff durch Europa.1736 wählten ihn die Korsen zum König. Am 11. Dezember 1756 starb er verarmt in London.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Christiane Kopka:</strong><br><ul><li>wie ein westfälischer Adliger zur Symbolfigur des korsischen Freiheitskampfes wird,</li><li>warum seine Krönung zu den ungewöhnlichsten Herrschergeschichten des 18. Jahrhunderts gehört,</li><li>weshalb Theodor von Neuhoff zunächst europaweit Bewunderung auf sich zieht,</li><li>welche überraschend modernen Ideen in der korsischen Verfassung von 1736 stehen,</li><li>weshalb Europa später über den \"Sommer-König\" lacht.</li></ul><br>Als Theodor von Neuhoff im Frühjahr 1736 auf Korsika landet, bringt er Waffen, Geld und große Versprechen mit. Die Insel befindet sich im Aufstand gegen die Herrschaft Genuas, viele Korsen setzen ihre Hoffnung auf den weit gereisten Baron mit seinen internationalen Kontakten. Wenig später wird er als Theodor I. zum König gewählt. Das sorgt in ganz Europa für Schlagzeilen.<br><br>Doch zwischen den Erwartungen der Korsen, den Machtkämpfen auf der Insel und den Interessen der europäischen Großmächte gerät sein ehrgeiziges Projekt zunehmend unter Druck. Aus dem gekrönten Hoffnungsträger wird schließlich ein Mann ohne Reich. Das Ende ist erbärmlich: In London muss er sogar einige Jahre im Schuldgefängnis verbringen. Der König von Korsika stirbt im Armenviertel Soho.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Alhard von dem Bussche-Kessell (Nachfahre von Theodor von Neuhoff)</li><li>Alhard Freiherr von dem Bussche-Kessell (Hrsg.): Ein König kehrt zurück. Theodor von Neuhoff, König von Korsika – Abenteurer oder Visionär? Lüdenscheid und Berlin 2011</li><li>A. Freiherr von Engelhardt: Der König von Korsika. Bremen 2011</li><li>Hans-Dietrich Mittorp: Theodor von Neuhoff – König von Korsika. Ein genialer Taktiker ohne Fortune. Altena 1990</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Alles Geschichte: <a href=\"https://www.ardsounds.de/episode/urn:ard:episode:731215fba86deeec/\" rel=\"noopener\" target=\"_blank\">Korsika und die Autonomie</a></li><li>HR: <a href=\"https://www.ardmediathek.de/video/reisen/korsika-wilde-insel-im-mittelmeer/hr/NDdjOGI1MTQtZDk1Zi00OGNmLTk5ZTYtOWRiMTY2NzI3YThm\" rel=\"noopener\" target=\"_blank\">Korsika - Wilde Insel im Mittelmeer</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?<br></strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br><br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autorin: Christiane Kopka<br>Redaktion: Hildegard Schulte und Sefa Inci Suvak<br>Technik: Theo Kramer",
-    "date": "2026-12-11T05:00:39.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-ein-sauerlaender-wird-koenig-von-korsika-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-theodor-von-neuhoff-100~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/30/d13a7519-7331-4163-88aa-f35e0354f65d/d13a7519-7331-4163-88aa-f35e0354f65d_MP3-128.mp3",
-    "duration": "15 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
-      "Bildung"
     ],
     "language": "de"
   }

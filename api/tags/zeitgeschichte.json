@@ -1,5 +1,28 @@
 [
   {
+    "id": "zeitzeichen:a384bbd5e507313a7aa0a32d8a9fb235",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Der Erfinder des modernen Romans: Gustave Flaubert",
+    "summary": "<p>Seine wichtigste Romanfigur fand er selbst \"eine dumme Gans\". Trotzdem hat sich Gustave Flaubert viele Jahre seines Lebens (*12.12.1821) mit der fiktiven Arztgattin Emma Bovary beschäftigt.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Anja Reinhardt:</strong><br><ul><li>warum Flauberts Freunde sein erstes großes Manuskript ins Feuer werfen wollen,</li><li>wie danach aus einem Provinzskandal der Roman \"Madame Bovary\" entsteht,</li><li>warum die Sehnsucht nach dem Unerreichbaren zum Kern von Flauberts Literatur wird,</li><li>weshalb er jeden Satz laut hinausbrüllt, bevor er ihn gelten lässt,</li><li>wieso seine Romane bis heute als Beginn der literarischen Moderne gelten.</li></ul><br>Als Gustave Flaubert 1821 in Rouen geboren wird, scheint sein Weg vorgezeichnet: Sein Vater ist Chefarzt, die Familie lebt auf dem Gelände des Krankenhauses. Doch Flaubert interessiert sich früh nur für eines: das Schreiben. Schon als Kind verfasst er Geschichten, später feilt er an jedem einzelnen Satz.<br><br>Flaubert beschreibt Gefühle, Wünsche und Enttäuschungen mit einer Genauigkeit, die neu ist. Seine Figuren suchen nach Erfüllung, finden sie aber nie ganz. Gerade daraus entsteht jene moderne Literatur, die bis heute Leserinnen und Leser beschäftigt und viele Schriftsteller nach ihm prägt.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Wolfgang Matz (Literaturwissenschaftler und Flaubert-Kenner)</li><li>Wolfgang Matz: 1857 – Flaubert, Baudelaire, Stifter: Die Entdeckung der modernen Literatur. Göttingen 2024</li><li>Wolfgang Matz: Die Kunst des Ehebruchs. Göttingen 2015</li><li>Michel Winock: Flaubert. München 2021</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>ARD alpha: <a href=\"https://www.ardmediathek.de/video/klassiker-der-weltliteratur/gustave-flaubert/ard-alpha/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAxN1dPMDE5NDE0QTA\" rel=\"noopener\" target=\"_blank\">Gustav Flaubert</a></li><li>WDR 5: <a href=\"https://www1.wdr.de/mediathek/audio/wdr5/wdr5-madame-bovary/index.html\" rel=\"noopener\" target=\"_blank\">\"Madame Bovary\" als Hörbuch</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherin und der Macher hinter diesem Zeitzeichen: </strong><br>Autorin: Anja Reinhardt<br>Redaktion: Frank Zirpins",
+    "date": "2026-12-12T05:00:41.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-der-erfinder-des-modernen-romans-gustave-flaubert-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-gustave-flaubert-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/08/9221ad0a-40b5-41d0-8f6e-0b9335c6d7d7/9221ad0a-40b5-41d0-8f6e-0b9335c6d7d7_MP3-128.mp3",
+    "duration": "14 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "zeitzeichen:5ce3b3c20e5ae7c860982a1ac06a43e5",
     "source": "zeitzeichen",
     "sourceTitle": "WDR Zeitzeichen",
@@ -249,29 +272,6 @@
     "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-herman-hollerith-102~_v-Podcast.jpg",
     "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/01/94eb4ff8-064f-4f2f-840c-4037ffdd1c5e/94eb4ff8-064f-4f2f-840c-4037ffdd1c5e_MP3-128.mp3",
     "duration": "16 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeitzeichen:93c3fade8cb0e0b5ec88e0787bdd7ed0",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Gianni Versace: Eine Mode-Revolution und ein mysteriöser Mord",
-    "summary": "<p>Vom schüchternen Jungen in der Nähstube zur Ikone der Luxusmode: Gianni Versace sprengt alle Regeln. 1997 wird er hinterrücks erschossen.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Andrea Klasen:</strong><br><ul><li>über die enge Beziehung Versaces zu seiner Mutter,</li><li>über die Supermodels, die Versace für schwindelerregend hohe Gagen auf den Laufsteg schickt,</li><li>was zum besonderen Erfolg des Unternehmens Versace beiträgt,</li><li>vom mysteriösen Mord an Gianni Versace .</li></ul><br>Ein schüchterner verträumter Junge wächst in der Nähstube seiner Mutter in der süditalienischen Provinz auf - als Erwachsener revolutioniert er die Modewelt: Gianni Versace bricht mit seinen Kreationen Regeln, irritiert und begeistert.<br><br>1973, mit 27 Jahren, geht er nach Mailand. Er bringt nicht nur Farbe auf den Laufsteg - er stellt so ziemlich alles auf den Kopf. Bis dahin ist Haute Couture meistens lautlos, gediegen, elegant. Versace macht aus seinen Kollektionspremieren jedes Mal ein Spektakel.<br><br>Privat lebt Gianni Versace mit Antonio d’Amico zusammen. In gleich mehreren Villen residiert er wie ein Fürst der Renaissance . Eine liegt direkt am Meer, am pulsierenden Ocean Drive in Miami. Als Versace am Morgen des 15. Juli 1997 vom Zeitungskauf zurückkommt, wird er vor den Toren seiner Villa hinterrücks erschossen.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Karl von der Ahé, Versace-Experte</li><li>Saskia Lubnow, Mode-Expertin</li><li>Karl von der Ahé und Saskia Lubnow: Gianni Versace: retrospective. 2022</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Planet Wissen: <a href=\"https://www1.wdr.de/www.planet-wissen.de/gesellschaft/mode/index.html\" rel=\"noopener\" target=\"_blank\">Übersichtsseite - Mode</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-karl-lagerfeld-104.html\" rel=\"noopener\" target=\"_blank\">19.02.2019: Der Modemacher Karl Lagerfeld stirbt in Paris</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-todestag-coco-chanel-100.html\" rel=\"noopener\" target=\"_blank\">10.01.1971: Modeschöpferin Coco Chanel stirbt in Paris</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/joop-100.html\" rel=\"noopener\" target=\"_blank\">18.11.1944 - Geburtstag von Wolfgang Joop</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autorin: Andrea Klasen<br>Redaktion: Ronald Feisel/David Rother<br>Technik: Sarah Fitzek",
-    "date": "2026-12-02T05:00:37.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-gianni-versace-eine-mode-revolution-und-ein-mysterioeser-mord-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-gianni-versace-104~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/12/98eb146f-8280-48ab-b141-b667255c9cee/98eb146f-8280-48ab-b141-b667255c9cee_MP3-128.mp3",
-    "duration": "15 Min",
     "tags": [
       "geschichte",
       "bildung",
