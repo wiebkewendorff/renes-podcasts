@@ -1,5 +1,210 @@
 [
   {
+    "id": "dlf-kultur-heute:5138acf1-3a7e-5c9e-969f-a1ec43aec004",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Waschbären, Wildschweine, Windhunde\" im Georg Kolbe Museum",
+    "summary": "Reber, Simone www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-13T13:50:52.000Z",
+    "url": "https://www.deutschlandfunk.de/waschbaeren-wildschweine-windhunde-im-georg-kolbe-museum-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/waschbaeren_wildschweine_windhunde_im_georg_kolbe_museum_dlf_20261213_1450_aaf93086.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:74d70ac3-0890-50eb-950d-d9c24e0db664",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Sophie Calle als Grenzgängerin der Künste: \"Erinnerungen an Ostberlin\"",
+    "summary": "Schoeß, Marie www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-13T13:44:18.000Z",
+    "url": "https://www.deutschlandfunk.de/sophie-calle-als-grenzgaengerin-der-kuenste-erinnerungen-an-ostberlin-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/sophie_calle_als_grenzgaengerin_der_kuenste_erinnerungen_an_dlf_20261213_1444_19f7d3cd.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:036b9d47-c529-5f45-a309-da5a1942b01f",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wenn die KI Regie führt - \"Gods Don't Give Gifts\" in US-Kinos",
+    "summary": "Kastrup, Dennis www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-13T13:35:53.000Z",
+    "url": "https://www.deutschlandfunk.de/wenn-die-ki-regie-fuehrt-gods-don-t-give-gifts-in-us-kinos-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/wenn_die_ki_regie_fuehrt_gods_dont_give_gifts_in_us_kinos_dlf_20261213_1435_68f62d95.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d87b44f1-bfd8-5bd3-a227-8fe968b5241f",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Deutscher Film und Filmförderung: Aufbruch oder Strohfeuer?",
+    "summary": "Berndt, Christian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-13T13:29:25.000Z",
+    "url": "https://www.deutschlandfunk.de/deutscher-film-und-filmfoerderung-aufbruch-oder-strohfeuer-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/deutscher_film_und_filmfoerderung_aufbruch_oder_strohfeuer_dlf_20261213_1429_b3f3e008.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:b975a323-5ea7-53f4-b220-37cfb629f818",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Shut shut shut\" - Yana Eva Thönnes spiegelt den Epstein-Fall mit Kubrick",
+    "summary": "Thönnes, Yana; Gampert, Christian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-13T13:15:38.000Z",
+    "url": "https://www.deutschlandfunk.de/shut-shut-shut-yana-eva-thoennes-spiegelt-den-epstein-fall-mit-kubrick-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/shut_shut_shut_yana_eva_thoennes_spiegelt_den_epstein_fall_dlf_20261213_1415_09f2ae98.mp3?refId=kultur-heute-104",
+    "duration": "14 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:f98d50f2-939e-553b-a18a-9ea4ffd66a96",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kultur in einer globalisierten Welt - der Culture Summit Abu Dhabi",
+    "summary": "Lettenbauer, Susanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-13T13:05:55.000Z",
+    "url": "https://www.deutschlandfunk.de/kultur-in-einer-globalisierten-welt-der-culture-summit-abu-dhabi-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/kultur_in_einer_globalisierten_welt_der_culture_summit_abu_dlf_20261213_1405_aaf0b830.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:fef4efd8-4893-551b-a7ad-0d49911bd4e5",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kultur aktuell 13.12.2026, komplette Sendung",
+    "summary": "Biesler, Jörg www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-13T13:05:00.000Z",
+    "url": "https://www.deutschlandfunk.de/kultur-aktuell-13-12-2026-komplette-sendung-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/kultur_aktuell_13122026_komplette_sendung_dlf_20261213_1405_14ea91aa.mp3?refId=kultur-heute-104",
+    "duration": "47 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeitzeichen:0e6c7b76179774ea37150200a7992a33",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Oper im Regenwald: Das Teatro Amazonas und der Kautschukboom",
+    "summary": "<p>Der Kautschuk macht Manaus sehr schnell sehr reich. Um mit europäischen Metropolen mitzuhalten, fehlt nur eines: eine Oper. Die entsteht im Dezember 1896, mitten im Regenwald.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Raoul Mörchen:</strong><br><ul><li>warum sich so viele Legenden um das pompöse Opernhaus im Regenwald ranken,</li><li>wie der US-Unternehmer Charles Goodyear indirekt zum Bau des Teatro Amazonas beiträgt,</li><li>wie Manaus vom Malaria-Nest zur Metropole wächst,</li><li>warum im Teatro Amazonas schon 1907 für lange Zeit wieder der Vorhang fällt.</li></ul><br>Der Kautschukboom beschert den Händlern in der alten Missionsstation Manaus Ende des 19. Jahrhunderts märchenhaften Reichtum. Mit dem Reichtum wachsen die Ansprüche. Irgendwann kommt jemand auf die Idee, eine pompöse Oper im brasilianischen Regenwald zu errichten.<br><br>Und so lassen sie bald schon alles herbeischaffen, was schön und teuer ist. Marmor aus Carrara, Leuchter aus Frankreich und für die krönende Kuppel sechsunddreißigtausend emaillierte Dachziegel aus dem Elsass in den Nationalfarben Gelb, Grün und Blau.<br> <br>Bei allem Reichtum gelingt es nicht, alles über den Amazonas herbeizuschaffen. Das beginnt bei fehlenden Sanitäranlagen und endet bei vermeintlichem Glas und Marmor, die in Wahrheit aus angemaltem Putz und Zement bestehen. <br><br>Als das Opernhaus nach 18 Jahren Bauzeit seine erste Premiere erlebt, sind die Rückseite des Gebäudes und sogar die später so prächtige Empfangshalle noch immer im Rohbau. <br><br><strong>Das sind unsere wichtigsten Interviewpartner:</strong><br><ul><li>Fredrik Schulze, Dozent für Lateinamerikanische Geschichte an der Uni Köln</li><li>Michael Stegemann, Musikhistoriker an der TU Dortmund</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/musik/opern/pwwbopern100.html\" rel=\"noopener\" target=\"_blank\">Opern</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-charles-goodyear-104.html\" rel=\"noopener\" target=\"_blank\">01.07.1860: Der Erfinder und Unternehmer Charles Goodyear stirbt</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-klaus-kinski-geburtstag-100.html\" rel=\"noopener\" target=\"_blank\">18.10.1926: Geburtstag des Schauspielers Klaus Kinski</a></li><li>Stichtag: <a href=\"https://www1.wdr.de/stichtag/stichtag-geburtstag-von-werner-herzog-100.html\" rel=\"noopener\" target=\"_blank\">5. September 1942 - Geburtstag von Werner Herzog</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/suedamerika/brasilien/pwwbbrasilien100.html\" rel=\"noopener\" target=\"_blank\">Brasilien</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/suedamerika/amazonien/pwwbamazonien100.html\" rel=\"noopener\" target=\"_blank\">Amazonien</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br><br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Raoul Mörchen<br>Redaktion: Carolin Rückl, Sefa Inci Suvak",
+    "date": "2026-12-13T05:00:00.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-oper-im-regenwald-das-teatro-amazonas-und-der-kautschukboom-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/teatro-amazonas-102~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/07/42a74573-77b3-48b1-80e6-97ba625a2628/42a74573-77b3-48b1-80e6-97ba625a2628_MP3-128.mp3",
+    "duration": "14 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-zeitzeugen-im-gespraech:2b63b4c2-a22a-5212-9da0-36d883ded95d",
     "source": "dlf-zeitzeugen-im-gespraech",
     "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
@@ -153,136 +358,6 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:e71471a8-670c-5d3f-8b52-438a0d8ea5b6",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wenn Architektur und Kunst tanzen - Eröffnung des Guggenheim Abu Dhabi",
-    "summary": "Behrendt, Moritz www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:36:00.000Z",
-    "url": "https://www.deutschlandfunk.de/wenn-architektur-und-kunst-tanzen-eroeffnung-des-guggenheim-abu-dhabi-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/wenn_architektur_und_kunst_tanzen_eroeffnung_des_guggenheim_dlf_20261211_1536_f8cfa282.mp3?refId=kultur-heute-104",
-    "duration": "4 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:cb0133d0-1192-53b2-b46a-5c1ffa0f186a",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wo steht das immersive Theater? \"Signa\" in Hamburg und \"CURSED\" in Berlin",
-    "summary": "Behrendt, Barbara; Laages, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:25:00.000Z",
-    "url": "https://www.deutschlandfunk.de/wo-steht-das-immersive-theater-signa-in-hamburg-und-cursed-in-berlin-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/wo_steht_das_immersive_theater_signa_in_hamburg_und_cursed_dlf_20261211_1525_ecc80db4.mp3?refId=kultur-heute-104",
-    "duration": "11 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:8a0366d1-294a-5502-867f-4a5e889d8eca",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"American pie\" - Don McLean mit 81 Jahren gestorben",
-    "summary": "Biesinger, Gabi www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:19:00.000Z",
-    "url": "https://www.deutschlandfunk.de/american-pie-don-mclean-mit-81-jahren-gestorben-104.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/american_pie_don_mclean_mit_81_jahren_gestorben_dlf_20261211_1519_12c60945.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:e56dfa98-377c-520f-b1b5-bd5e2fee8a59",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Warum ein Turner-Preis? Zum bedeutendsten Kunst-Event in Great Britain",
-    "summary": "Probst, Carsten www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:12:00.000Z",
-    "url": "https://www.deutschlandfunk.de/warum-ein-turner-preis-zum-bedeutendsten-kunst-event-in-great-britain-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/warum_ein_turner_preis_zum_bedeutendsten_kunst_event_in_dlf_20261211_1512_9ac51711.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:fc413924-fdaa-5f9d-9faf-d830e685e2ac",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kultur heute 11.12.2026, komplette Sendung",
-    "summary": "Biesler, Jörg www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:10:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kultur-heute-11-12-2026-komplette-sendung-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/kultur_heute_11122026_komplette_sendung_dlf_20261211_1510_59b91c10.mp3?refId=kultur-heute-104",
-    "duration": "49 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
     "id": "zeitzeichen:5ce3b3c20e5ae7c860982a1ac06a43e5",
     "source": "zeitzeichen",
     "sourceTitle": "WDR Zeitzeichen",
@@ -399,58 +474,6 @@
     "category": [
       "Musik",
       "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:82fcb9d9-3ee6-550d-90b2-48c7d7ab057d",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Sachsen-Anhalt und die Kultur unter der AfD-Regierung",
-    "summary": "Reinhardt, Anja www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-10T14:53:00.000Z",
-    "url": "https://www.deutschlandfunk.de/sachsen-anhalt-und-die-kultur-unter-der-afd-regierung-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/sachsen_anhalt_und_die_kultur_unter_der_afd_regierung_dlf_20261210_1553_7cad195e.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:ac94af7d-2cde-5af9-b41b-5f8d2cd8d4b6",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Ein vergessenes Leben - Die Geschichte der jüdischen Puppenspielerin Fanny Meyer",
-    "summary": "Marcus, Dorothea www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-10T14:48:00.000Z",
-    "url": "https://www.deutschlandfunk.de/ein-vergessenes-leben-die-geschichte-der-juedischen-puppenspielerin-fanny-meyer-102.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/ein_vergessenes_leben_die_geschichte_der_juedischen_dlf_20261210_1548_5707c96d.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
     ],
     "language": "de"
   },
@@ -1066,29 +1089,6 @@
     "category": [
       "Geschichte",
       "Gesellschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeitzeichen:ae2953f269829ee5d63887228695466b",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Als Menschen zu Daten wurden: Die Hollerith-Maschine",
-    "summary": "<p>Als Herman Hollerith seine Firma TMC gründet (3.12.1896), sind seine Lochkarten-Leser schon ein Erfolgsmodell. Wie die Technologie aber genutzt wird, darüber entscheiden Menschen.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Martin Herzog:</strong><br><ul><li>wie die von Herman Hollerith entwickelten Lochkartenmaschinen nach dem Zweiten Weltkrieg bei der Suche nach Vermissten eingesetzt werden, </li><li>wie sich die neue Technologie zu einem weltweiten Verkaufsschlager entwickelt, </li><li>dass die Nationalsozialisten sie für ihre rassistische Erfassungspolitik missbrauchen.</li></ul><br>Herman Hollerith wird 1860 im Bundesstaat New York geboren. Schon früh interessiert er sich für technische Fragestellungen und zeigt außergewöhnliches Erfindungstalent. Als er 1880 bei der US-Volkszählungsbehörde mit den enormen Herausforderungen der statistischen Datenverarbeitung konfrontiert wird, beginnt er nach einer effizienteren Lösung zu suchen. <br><br>Der Legende nach beobachtet Hollerith auf einer Zugreise einen Schaffner, der mit einer Lochzange auf Fahrkarten Informationen wie Geschlecht sowie Abfahrts- und Zielbahnhof markiert. Inspiriert von diesem Prinzip entwickelt er ein System, mit dem Daten auf Lochkarten gespeichert und später maschinell ausgewertet werden können. <br><br>Am 3. Dezember 1896 gründet Hollerith sein eigenes Unternehmen, die Tabulating Machine Company ( TMC ). Die Nachfrage nach seiner Technik wächst rasant. Doch der leidenschaftliche Tüftler interessiert sich weniger für das Unternehmertum als für neue Erfindungen. 1911 geht die TMC in der Computing-Tabulating-Recording Company auf. Aus diesem Unternehmen entsteht 1924 die International Business Machines Corporation , kurz IBM .<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Leonie Schminke, Historikerin, Arolsen Archives, Bad Arolsen</li><li>Michael Mikolajczak, Kurator im Heinz-Nixdorf-Museumsforum, Paderborn</li><li>Nixdorf-Museum: <a href=\"https://blog.hnf.de/dehomag-d11-koenigin-der-tabelliermaschinen/\" rel=\"noopener\" target=\"_blank\">Blogeintrag zur Dehomag D11-Tabelliermaschine</a></li><li><a href=\"https://blog.hnf.de/mit-der-volkszaehlung-fing-es-an/\" rel=\"noopener\" target=\"_blank\">Museumsseite zum US-Zensus 1890</a></li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-heinz-nixdorf-100.html\" rel=\"noopener\" target=\"_blank\">09.04.1925: Der Computer-Hersteller Heinz Nixdorf wird geboren</a></li><li>WDR.de: <a href=\"https://www1.wdr.de/nrw/ostwestfalen-lippe/kreis-paderborn/paderborn-30-jahre-heinz-nixdorf-museumsforum-100.html\" rel=\"noopener\" target=\"_blank\">30 Jahre Heinz Nixdorf Museumsforum in Paderborn</a></li><li>Planet Wissen: <a href=\"https://www1.wdr.de/www.planet-wissen.de/technik/computer_und_roboter/geschichte_des_computers/index.html\" rel=\"noopener\" target=\"_blank\">Computer und Roboter - Geschichte des Computers</a></li></ul><br><strong>Unser Hörtipp</strong><br><ul><li>Der Podcast <a href=\"https://1.ard.de/Machtmotive_AliceWeidel\" rel=\"noopener\" target=\"_blank\">„Machtmotive - Wer ist Alice Weidel?“</a> vom ARD Hauptstadtstudio und rbb24 Inforadio </li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Martin Herzog<br>Redaktion: Frank Zirpins",
-    "date": "2026-12-03T05:00:19.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-als-menschen-zu-daten-wurden-die-hollerith-maschine-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-herman-hollerith-102~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/01/94eb4ff8-064f-4f2f-840c-4037ffdd1c5e/94eb4ff8-064f-4f2f-840c-4037ffdd1c5e_MP3-128.mp3",
-    "duration": "16 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
       "Bildung"
     ],
     "language": "de"

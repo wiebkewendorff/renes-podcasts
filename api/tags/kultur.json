@@ -1,5 +1,187 @@
 [
   {
+    "id": "dlf-kultur-heute:5138acf1-3a7e-5c9e-969f-a1ec43aec004",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Waschbären, Wildschweine, Windhunde\" im Georg Kolbe Museum",
+    "summary": "Reber, Simone www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-13T13:50:52.000Z",
+    "url": "https://www.deutschlandfunk.de/waschbaeren-wildschweine-windhunde-im-georg-kolbe-museum-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/waschbaeren_wildschweine_windhunde_im_georg_kolbe_museum_dlf_20261213_1450_aaf93086.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:74d70ac3-0890-50eb-950d-d9c24e0db664",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Sophie Calle als Grenzgängerin der Künste: \"Erinnerungen an Ostberlin\"",
+    "summary": "Schoeß, Marie www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-13T13:44:18.000Z",
+    "url": "https://www.deutschlandfunk.de/sophie-calle-als-grenzgaengerin-der-kuenste-erinnerungen-an-ostberlin-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/sophie_calle_als_grenzgaengerin_der_kuenste_erinnerungen_an_dlf_20261213_1444_19f7d3cd.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:036b9d47-c529-5f45-a309-da5a1942b01f",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wenn die KI Regie führt - \"Gods Don't Give Gifts\" in US-Kinos",
+    "summary": "Kastrup, Dennis www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-13T13:35:53.000Z",
+    "url": "https://www.deutschlandfunk.de/wenn-die-ki-regie-fuehrt-gods-don-t-give-gifts-in-us-kinos-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/wenn_die_ki_regie_fuehrt_gods_dont_give_gifts_in_us_kinos_dlf_20261213_1435_68f62d95.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d87b44f1-bfd8-5bd3-a227-8fe968b5241f",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Deutscher Film und Filmförderung: Aufbruch oder Strohfeuer?",
+    "summary": "Berndt, Christian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-13T13:29:25.000Z",
+    "url": "https://www.deutschlandfunk.de/deutscher-film-und-filmfoerderung-aufbruch-oder-strohfeuer-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/deutscher_film_und_filmfoerderung_aufbruch_oder_strohfeuer_dlf_20261213_1429_b3f3e008.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:b975a323-5ea7-53f4-b220-37cfb629f818",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Shut shut shut\" - Yana Eva Thönnes spiegelt den Epstein-Fall mit Kubrick",
+    "summary": "Thönnes, Yana; Gampert, Christian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-13T13:15:38.000Z",
+    "url": "https://www.deutschlandfunk.de/shut-shut-shut-yana-eva-thoennes-spiegelt-den-epstein-fall-mit-kubrick-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/shut_shut_shut_yana_eva_thoennes_spiegelt_den_epstein_fall_dlf_20261213_1415_09f2ae98.mp3?refId=kultur-heute-104",
+    "duration": "14 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:f98d50f2-939e-553b-a18a-9ea4ffd66a96",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kultur in einer globalisierten Welt - der Culture Summit Abu Dhabi",
+    "summary": "Lettenbauer, Susanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-13T13:05:55.000Z",
+    "url": "https://www.deutschlandfunk.de/kultur-in-einer-globalisierten-welt-der-culture-summit-abu-dhabi-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/kultur_in_einer_globalisierten_welt_der_culture_summit_abu_dlf_20261213_1405_aaf0b830.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:fef4efd8-4893-551b-a7ad-0d49911bd4e5",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kultur aktuell 13.12.2026, komplette Sendung",
+    "summary": "Biesler, Jörg www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-13T13:05:00.000Z",
+    "url": "https://www.deutschlandfunk.de/kultur-aktuell-13-12-2026-komplette-sendung-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/kultur_aktuell_13122026_komplette_sendung_dlf_20261213_1405_14ea91aa.mp3?refId=kultur-heute-104",
+    "duration": "47 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "ndr-being-the-beatles:rnd0-7969937295129716",
     "source": "ndr-being-the-beatles",
     "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
@@ -103,136 +285,6 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:e71471a8-670c-5d3f-8b52-438a0d8ea5b6",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wenn Architektur und Kunst tanzen - Eröffnung des Guggenheim Abu Dhabi",
-    "summary": "Behrendt, Moritz www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:36:00.000Z",
-    "url": "https://www.deutschlandfunk.de/wenn-architektur-und-kunst-tanzen-eroeffnung-des-guggenheim-abu-dhabi-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/wenn_architektur_und_kunst_tanzen_eroeffnung_des_guggenheim_dlf_20261211_1536_f8cfa282.mp3?refId=kultur-heute-104",
-    "duration": "4 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:cb0133d0-1192-53b2-b46a-5c1ffa0f186a",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wo steht das immersive Theater? \"Signa\" in Hamburg und \"CURSED\" in Berlin",
-    "summary": "Behrendt, Barbara; Laages, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:25:00.000Z",
-    "url": "https://www.deutschlandfunk.de/wo-steht-das-immersive-theater-signa-in-hamburg-und-cursed-in-berlin-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/wo_steht_das_immersive_theater_signa_in_hamburg_und_cursed_dlf_20261211_1525_ecc80db4.mp3?refId=kultur-heute-104",
-    "duration": "11 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:8a0366d1-294a-5502-867f-4a5e889d8eca",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"American pie\" - Don McLean mit 81 Jahren gestorben",
-    "summary": "Biesinger, Gabi www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:19:00.000Z",
-    "url": "https://www.deutschlandfunk.de/american-pie-don-mclean-mit-81-jahren-gestorben-104.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/american_pie_don_mclean_mit_81_jahren_gestorben_dlf_20261211_1519_12c60945.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:e56dfa98-377c-520f-b1b5-bd5e2fee8a59",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Warum ein Turner-Preis? Zum bedeutendsten Kunst-Event in Great Britain",
-    "summary": "Probst, Carsten www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:12:00.000Z",
-    "url": "https://www.deutschlandfunk.de/warum-ein-turner-preis-zum-bedeutendsten-kunst-event-in-great-britain-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/warum_ein_turner_preis_zum_bedeutendsten_kunst_event_in_dlf_20261211_1512_9ac51711.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:fc413924-fdaa-5f9d-9faf-d830e685e2ac",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kultur heute 11.12.2026, komplette Sendung",
-    "summary": "Biesler, Jörg www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:10:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kultur-heute-11-12-2026-komplette-sendung-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/kultur_heute_11122026_komplette_sendung_dlf_20261211_1510_59b91c10.mp3?refId=kultur-heute-104",
-    "duration": "49 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
     "id": "ndr-being-the-beatles:rnd0-2349829125906442",
     "source": "ndr-being-the-beatles",
     "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
@@ -254,58 +306,6 @@
     "category": [
       "Musik",
       "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:82fcb9d9-3ee6-550d-90b2-48c7d7ab057d",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Sachsen-Anhalt und die Kultur unter der AfD-Regierung",
-    "summary": "Reinhardt, Anja www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-10T14:53:00.000Z",
-    "url": "https://www.deutschlandfunk.de/sachsen-anhalt-und-die-kultur-unter-der-afd-regierung-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/sachsen_anhalt_und_die_kultur_unter_der_afd_regierung_dlf_20261210_1553_7cad195e.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:ac94af7d-2cde-5af9-b41b-5f8d2cd8d4b6",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Ein vergessenes Leben - Die Geschichte der jüdischen Puppenspielerin Fanny Meyer",
-    "summary": "Marcus, Dorothea www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-10T14:48:00.000Z",
-    "url": "https://www.deutschlandfunk.de/ein-vergessenes-leben-die-geschichte-der-juedischen-puppenspielerin-fanny-meyer-102.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/10/ein_vergessenes_leben_die_geschichte_der_juedischen_dlf_20261210_1548_5707c96d.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
     ],
     "language": "de"
   },
