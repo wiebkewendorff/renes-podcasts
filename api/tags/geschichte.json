@@ -1,5 +1,28 @@
 [
   {
+    "id": "zeitzeichen:0aa586ae0bd4ddab0b0f72eb7e3c6de9",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Wie das klamme Fürstentum Monaco alles auf eine Karte setzte",
+    "summary": "<p>Am 14. Dezember 1856 eröffnet Monaco sein erstes Casino. Das Glücksspiel soll den stark verarmten Zwergstaat retten - nach einem Erfolgsrezept aus Hessen-Homburg.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Kay Bandermann:</strong><br><ul><li>was das hessische Homburg vor der Höhe mit der Côte d’Azur gemeinsam hat,</li><li>mit welchem Kunstgriff die französischen Zwillingsbrüder François und Louis Blanc die Attraktivität des Roulette-Spiels steigern,</li><li>wie holprig der Start des Spielcasinos in Monaco verläuft,</li><li>wie das Wortspiel \"Nicht rot, nicht schwarz - es sind immer die Blancs, die gewinnen\" entsteht.</li></ul><br>Trotz eines eher holprigen Starts und obwohl zunächst nur kleine Einsätze erlaubt sind, macht die Spielbank von Monaco in den ersten zwei Monaten nach ihrer Eröffnung im Dezember 1856 unter dem Strich schon über 40.000 Franc Gewinn. Aber: an einzelnen Tagen gibt es auch hohe Verluste. Die Gründer Léon Langlois and Albert Aubert bekommen daraufhin \"kalte Füße\" und geben wenige Monaten später auf.<br><br>Die Suche nach neuen Betreibern gestaltet sich schwierig, bis der Franzose François Blanc buchstäblich ins Spiel kommt. Er hat bereits im hessischen Homburg vor der Höhe erfolgreich ein Casino aufgebaut.<br><br> Blanc verspricht dem monegassischen Fürsten Charles, zwölf Millionen Gold-Franken neu zu investieren. Die Blancs wiederholen in Monaco die Homburg-Story 1:1. Die Besucherzahlen schnellen dermaßen in die Höhe und machen das kleine Fürstentum so reich, dass Charles III. im Februar 1869 per Dekret alle direkten Steuern für seine Untertanen abschaffen kann.<br><br><strong>Das sind unsere wichtigsten Interviewpartner:</strong><br><ul><li>Prof. Dr. Barbara Dölemeyer, emeritierte Geschichtsprofessorin</li><li>Thomas Fritz, Croupier und Chef des Casinos in Wiesbaden. Außerdem Bundessprecher aller deutschen Spielbanken </li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Zeitzeichen: <a href=\"https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-charlotte-von-monaco-erbprinzessin-geburtstag--100.html\" rel=\"noopener\" target=\"_blank\">Charlotte von Monaco, Erbprinzessin (Geburtstag 30.09.1898)</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/westeuropa/cote_d_azur/pwiegeschichtemonacos100.html\" rel=\"noopener\" target=\"_blank\">Die Geschichte Monacos</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Kay Bandermann <br>Redaktion: Christoph Tiegel, Sefa Inci Suvak",
+    "date": "2026-12-14T05:00:42.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-wie-das-klamme-fuerstentum-monaco-alles-auf-eine-karte-setzte-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/casino-de-monte-carlo-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/02/b36f7e09-cfac-4e64-8d2d-9e68e883d423/b36f7e09-cfac-4e64-8d2d-9e68e883d423_MP3-128.mp3",
+    "duration": "15 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "zeitzeichen:0e6c7b76179774ea37150200a7992a33",
     "source": "zeitzeichen",
     "sourceTitle": "WDR Zeitzeichen",
@@ -275,29 +298,6 @@
     "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-claude-monet-wie-der-impressionismus-das-sehen-veraenderte-100.html",
     "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-claude-monet-102~_v-Podcast.jpg",
     "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/30/120f850e-00b4-4639-809c-8c2711ff1283/120f850e-00b4-4639-809c-8c2711ff1283_MP3-128.mp3",
-    "duration": "15 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeitzeichen:f3f9e5d5d63704836e8f143e8f258371",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Marie Tussaud und die Kammer des Schreckens",
-    "summary": "<p>Sie gilt als die Mutter der Wachsmutanten: Marie Tussaud, geboren im Dezember 1761, schreibt mit schauerhaften Inszenierungen von Totenmasken und Wachsfiguren eine Erfolgsgeschichte, die bis heute andauert.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Heiner Wember:</strong><br><ul><li>wie Marie Tussaud ihre Ausstellung immer wieder an die Neugier des Publikums anpasst,</li><li>weshalb die Französische Revolution zum Fundament ihres späteren Erfolgs wird,</li><li>wie aus einer Wanderschau in einem Reisewagen eine feste Attraktion in London entsteht,</li><li>warum Mörder, Könige und abgeschlagene Köpfe oft die größten Besuchermagnete sind,</li><li>wie Tussaud lange vor Social Media die Kunst der Selbstvermarktung beherrscht.</li></ul><br>Marie Tussaud erlebt am Ende des 18. Jahrhunderts in Paris die gesellschaftlichen Umbrüche aus nächster Nähe. Gemeinsam mit ihrem Förderer Philippe Curtius lernt sie, wie man berühmte Persönlichkeiten in Wachs festhält und öffentlich inszeniert. Bald entwickelt sie daraus ihre eigene Strategie, um Aufmerksamkeit zu erzeugen und Publikum anzulocken.<br><br>Besonders erfolgreich wird die Verbindung von Prominenz, Geschichte und Grusel. Daraus entsteht eines der bekanntesten Unterhaltungskonzepte der Welt. \"Madame Tussaud's\" ist bis heute eine internationale Kette von Wachsfigurenkabinetten.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Uta Kornmeier (Kuratorin für Wissenschaft und Forschung bei der Stiftung Humboldt Forum im Berliner Schloss)</li><li>Uta Kornmeier: Taken from Life. Madame Tussaud und die Geschichte des Wachsfigurenkabinetts vom 17. bis frühen 20. Jahrhundert. Berlin 2006</li><li>Gabrielle Wittkop-Ménardeau: Madame Tussaud. Das seltsame Leben der Herrscherin im Reich der Wachsfiguren. Zürich und Stuttgart 1973</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Deutsche Welle: <a href=\"https://www.youtube.com/watch?v=zudrK-WswIg\" rel=\"noopener\" target=\"_blank\">Die Geschichte des Wachsfigurenkabinetts \"Madame Tussaud's\"</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/geschichte/neuzeit/die_franzoesische_revolution/index.html\" rel=\"noopener\" target=\"_blank\">Die Französische Revolution</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Heiner Wember<br>Redaktion: Emily Jeuckens und Frank Zirpins<br>Technik: Moritz Raestrup",
-    "date": "2026-12-04T05:00:33.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-marie-tussaud-und-die-kammer-des-schreckens-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-madame-tussaud-100~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/11/30/827b8f77-0afe-4846-8cc6-879b4ccab6bb/827b8f77-0afe-4846-8cc6-879b4ccab6bb_MP3-128.mp3",
     "duration": "15 Min",
     "tags": [
       "geschichte",

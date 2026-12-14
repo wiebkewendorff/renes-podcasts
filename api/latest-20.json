@@ -1,5 +1,235 @@
 [
   {
+    "id": "dlf-kultur-heute:ec0582f2-48a5-5a43-b3c4-6a748498116e",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Schließungen, Entlassungen, Kürzungen - Chiles Kulturwelt in Gefahr",
+    "summary": "Schumann, Peter B. www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:51:36.000Z",
+    "url": "https://www.deutschlandfunk.de/schliessungen-entlassungen-kuerzungen-chiles-kulturwelt-in-gefahr-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/schliessungen_entlassungen_kuerzungen_chiles_kulturwelt_in_dlf_20261214_1551_3f62ce11.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d13815e4-c949-522f-9f66-b4e2a4c52ff6",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Ukrainisches Schifffahrtsmuseum bei russischem Angriff zerstört",
+    "summary": "Strecker, Nicole www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:43:20.000Z",
+    "url": "https://www.deutschlandfunk.de/ukrainisches-schifffahrtsmuseum-bei-russischem-angriff-zerstoert-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/ukrainisches_schifffahrtsmuseum_bei_russischem_angriff_dlf_20261214_1543_6c6179d5.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:6c770b1e-e56b-553d-9f3b-5351a0a5060f",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Wanderer über dem Nebelmeer\" - Hat C. D. Friedrich ihn wirklich selbst gemalt?",
+    "summary": "Koldehoff, Stefan www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:36:21.000Z",
+    "url": "https://www.deutschlandfunk.de/wanderer-ueber-dem-nebelmeer-hat-c-d-friedrich-ihn-wirklich-selbst-gemalt-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/wanderer_ueber_dem_nebelmeer_hat_c_d_friedrich_ihn_wirklich_dlf_20261214_1536_fc3fea4c.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:ddfbd584-c456-5e66-a6b2-d9a7fb45c120",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Eine gebrochene Frau\" - Drei Novellen von Simone de Beauvoir",
+    "summary": "Brinkmann, Sigrid www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:29:50.000Z",
+    "url": "https://www.deutschlandfunk.de/eine-gebrochene-frau-drei-novellen-von-simone-de-beauvoir-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/eine_gebrochene_frau_drei_novellen_von_simone_de_beauvoir_dlf_20261214_1529_3e3e91bf.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:cf7fd9fd-158f-588f-8bae-9de5a0478ee1",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Vom Aufstieg gefälschter Luxusmode - Autorin und Kolumnistin Laura Ewert i.G,",
+    "summary": "Müller, Paulus; Kröger, Jasmin www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:17:55.000Z",
+    "url": "https://www.deutschlandfunk.de/vom-aufstieg-gefaelschter-luxusmode-autorin-und-kolumnistin-laura-ewert-i-g-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/vom_aufstieg_gefaelschter_luxusmode_autorin_und_kolumnistin_dlf_20261214_1517_1c3d4524.mp3?refId=kultur-heute-104",
+    "duration": "12 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:dc04ae12-51d8-5ddb-844d-85e37afce230",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Faschistische Symbole im Landtag? Kommunikationswissenschaftler Simon Strick",
+    "summary": "Müller, Paulus www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:11:55.000Z",
+    "url": "https://www.deutschlandfunk.de/faschistische-symbole-im-landtag-kommunikationswissenschaftler-simon-strick-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/faschistische_symbole_im_landtag_dlf_20261214_1511_e43ae3a3.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeitzeichen:0aa586ae0bd4ddab0b0f72eb7e3c6de9",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Wie das klamme Fürstentum Monaco alles auf eine Karte setzte",
+    "summary": "<p>Am 14. Dezember 1856 eröffnet Monaco sein erstes Casino. Das Glücksspiel soll den stark verarmten Zwergstaat retten - nach einem Erfolgsrezept aus Hessen-Homburg.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Kay Bandermann:</strong><br><ul><li>was das hessische Homburg vor der Höhe mit der Côte d’Azur gemeinsam hat,</li><li>mit welchem Kunstgriff die französischen Zwillingsbrüder François und Louis Blanc die Attraktivität des Roulette-Spiels steigern,</li><li>wie holprig der Start des Spielcasinos in Monaco verläuft,</li><li>wie das Wortspiel \"Nicht rot, nicht schwarz - es sind immer die Blancs, die gewinnen\" entsteht.</li></ul><br>Trotz eines eher holprigen Starts und obwohl zunächst nur kleine Einsätze erlaubt sind, macht die Spielbank von Monaco in den ersten zwei Monaten nach ihrer Eröffnung im Dezember 1856 unter dem Strich schon über 40.000 Franc Gewinn. Aber: an einzelnen Tagen gibt es auch hohe Verluste. Die Gründer Léon Langlois and Albert Aubert bekommen daraufhin \"kalte Füße\" und geben wenige Monaten später auf.<br><br>Die Suche nach neuen Betreibern gestaltet sich schwierig, bis der Franzose François Blanc buchstäblich ins Spiel kommt. Er hat bereits im hessischen Homburg vor der Höhe erfolgreich ein Casino aufgebaut.<br><br> Blanc verspricht dem monegassischen Fürsten Charles, zwölf Millionen Gold-Franken neu zu investieren. Die Blancs wiederholen in Monaco die Homburg-Story 1:1. Die Besucherzahlen schnellen dermaßen in die Höhe und machen das kleine Fürstentum so reich, dass Charles III. im Februar 1869 per Dekret alle direkten Steuern für seine Untertanen abschaffen kann.<br><br><strong>Das sind unsere wichtigsten Interviewpartner:</strong><br><ul><li>Prof. Dr. Barbara Dölemeyer, emeritierte Geschichtsprofessorin</li><li>Thomas Fritz, Croupier und Chef des Casinos in Wiesbaden. Außerdem Bundessprecher aller deutschen Spielbanken </li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Zeitzeichen: <a href=\"https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-charlotte-von-monaco-erbprinzessin-geburtstag--100.html\" rel=\"noopener\" target=\"_blank\">Charlotte von Monaco, Erbprinzessin (Geburtstag 30.09.1898)</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/westeuropa/cote_d_azur/pwiegeschichtemonacos100.html\" rel=\"noopener\" target=\"_blank\">Die Geschichte Monacos</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Kay Bandermann <br>Redaktion: Christoph Tiegel, Sefa Inci Suvak",
+    "date": "2026-12-14T05:00:42.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-wie-das-klamme-fuerstentum-monaco-alles-auf-eine-karte-setzte-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/casino-de-monte-carlo-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/02/b36f7e09-cfac-4e64-8d2d-9e68e883d423/b36f7e09-cfac-4e64-8d2d-9e68e883d423_MP3-128.mp3",
+    "duration": "15 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-tatort-kunst:0247ee24-63e7-500d-aaa2-be5e7bc93748",
+    "source": "dlf-tatort-kunst",
+    "sourceTitle": "Tatort Kunst – Deutschlandfunk",
+    "type": "rss",
+    "title": "Caspar David Friedrich – Wanderer im Nebel (1/2)",
+    "summary": "Der „Wanderer über dem Nebelmeer“ gilt als Meisterwerk Caspar David Friedrichs. Doch das Bild ist weder signiert noch datiert. Hat es wirklich Friedrich gemalt? \"Tatort Kunst\" recherchiert in Hamburg, Berlin und in der Sächsischen Schweiz. <br> <br><strong>Das erwartet euch in dieser Folge:</strong><br>(02:58) Bei den Provenienzforscherinnen<br>(05:54) Ein Jubiläum am Horizont<br>(09:50) Wie der Phönix aus der Asche<br>(24:31) Adelung im Werkverzeichnis<br>(31:08) Wie der Wanderer in die Kunsthalle kam<br>(38:50) Auf Spurensuche im Elbsandsteingebirge<br><br><strong>Das Team für diesen Fall:</strong><br>Host Rahel Klein gehört seit Jahren zu den Stimmen von Deutschlandfunk Nova. Sie liebt komplexe Geschichten und investigative Recherchen.<br> <br>Host Stefan Koldehoff ist Chefreporter Kultur des Deutschlandradios. Seit mehr als dreißig Jahren recherchiert er im Kunstbetrieb und weiß, wo man mal genauer hinschauen sollte.<br> <br>Reporterin Jana Magdanz macht sich gerne auf Spurensuche, vor allem, wenn sich der Pfad noch nicht klar vor ihr abzeichnet.<br> <br>Künstlerische Gesamtleitung & Storytelling: Anne Preger<br>Regie: Jana Magdanz<br>Sounddesign: Timo Ackermann und Christopher Gros<br> <br><strong>Außerdem kommen zu Wort:</strong><br><ul><li>Dr. Markus Bertsch, Kunsthistoriker, Leiter 19. Jahrhundert Hamburger Kunsthalle</li><li>Dr. Ute Haug, Kunsthistorikerin, Leiterin Provenienzforschung / Sammlungsgeschichte Hamburger Kunsthalle</li><li>Dr. Nadine Bauer, Kunsthistorikerin / Provenienzforscherin</li><li>Prof. Dr. Helmut Börsch-Supan, Kunsthistoriker, Werkverzeichnisführer Caspar David Friedrich</li><li>Frank Richter, Kenner der Wanderungen Caspar David Friedrichs</li><li>Florian Illies, Kunsthistoriker und Autor</li></ul><br> ++++<br><br><strong> Mehr zum Thema in der Deutschlandfunk-App:</strong><br><ul><li><a href=\"https://www.deutschlandfunk.de/bonus-interview-mit-florian-illies-zu-caspar-david-friedrich-100.html\" rel=\"noopener\" target=\"_blank\">Bonus-Interview mit Florian Illies zu Caspar David Friedrich</a></li></ul><br><strong>Weiterführende Links:</strong><br><ul><li><a href=\"https://online-sammlung.hamburger-kunsthalle.de/de/objekt/HK-5161\" rel=\"noopener\" target=\"_blank\">\"Wanderer über dem Nebelmeer\" auf der Website der Kunsthalle Hamburg</a></li><li><a href=\"https://wanderer.cdfriedrich.de\" rel=\"noopener\" target=\"_blank\">Digitale Story der Hamburger Kunsthalle zum Gemälde mit der Zeichnung Felsige Kuppe</a></li><li><a href=\"https://online-sammlung.hamburger-kunsthalle.de/de/objekt/HK-1285/caspar-david-friedrich-in-seinem-atelierfilter%5Bfacet_obj_artistName%5D%5B0%5D=Georg%20Friedrich%20Kersting&position=0\" rel=\"noopener\" target=\"_blank\">Caspar David Friedrich im Atelier von Georg Friedrich Kersting</a></li><li><a href=\"https://digi.ub.uni-heidelberg.de/diglit/boersch_supan1973/0493/image,info\" rel=\"noopener\" target=\"_blank\">Werkverzeichnis Caspar David Friedrich</a></li><li><a href=\"https://cdfriedrich.de/chronik/felsige-kuppe/\" rel=\"noopener\" target=\"_blank\">Zeichnung Felsige Kuppe</a></li><li><a href=\"https://www.sandstein-kultur.de/reader/98-826_Wanderfuehrer-CDF/14/\" rel=\"noopener\" target=\"_blank\">Leseprobe Wanderführer von Frank Richter</a></li></ul><br>++++<br>Ihr könnt \"Tatort Kunst\" live auf der Bühne hören und sehen – am 20. März 2027 auf dem <a href=\"https://www.swrticketservice.de/veranstaltungen/detail/tatort-kunst\" rel=\"noopener\" target=\"_blank\">ARD Sounds Festival</a> in Mannheim. Wir verschenken fünf Tickets, schreibt uns dafür bis zum 31. Dezember 2026 an tatortkunst@deutschlandfunk.de</a>.<br><br>++++ <br> <br>Wenn euch \"Tatort Kunst\" gefällt, abonniert uns, und empfehlt uns weiter. Feedback gerne an tatortkunst@deutschlandfunk.de</a>. <br> <br>Noch mehr spannende Podcasts gibt’s in der <a href=\"https://www.deutschlandfunk.de/apps-100.html\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>. Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
+    "date": "2026-12-14T05:00:00.000Z",
+    "url": "https://www.deutschlandfunk.de/caspar-david-friedrich-wanderer-im-nebel-1-2-100.html",
+    "image": "https://bilder.deutschlandfunk.de/7c/2c/96/0c/7c2c960c-c8d4-44b8-b196-67fcd93583e7/herkunft-im-nebel-caspar-david-friedrichs-wanderer-folge-1-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/caspar_david_friedrich_wanderer_im_nebel_12_dlf_20261214_0600_2f69e98d.mp3?refId=tatort-kunst-102",
+    "duration": "50 Min",
+    "tags": [
+      "kunst",
+      "kunstmarkt",
+      "true-crime",
+      "kultur",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kunst",
+      "Kultur",
+      "True Crime"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-8820477458249003",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Moderator und Autor Ralph Caspers über seinen neuen Podcast \"Battle of the Nerds\"",
+    "summary": "Sein Markenzeichen ist die ehrliche Offenheit, mit der er sich selbst stets als Lernender begreift – dies hat Ralph Caspers zu einem der bekanntesten und beliebtesten Wissensvermittler im deutschen Fernsehen werden lassen – unter anderem in den Formaten \"Wissen macht Ah!\" und \"Quarks\". Jetzt moderiert er gemeinsam mit Eva Schulz \"Battle of the Nerds\", ein Popkultur-Quiz- und Gameshow-Podcast, zu hören bei \"ARD Sounds\".",
+    "date": "2026-12-13T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/moderator-und-autor-ralph-caspers-ueber-seinen-neuen-podcast-battle-of-the-nerds,audio-3655064.html",
+    "image": "https://images.ndr.de/image/c15cd4f9-c5dd-4635-b80c-30a6d3db0948/AAABonCq35M/AAABnSStX0g/1x1-big/screenshot-276754.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1214/AU-20261214-1027-4900.mp3",
+    "duration": "41 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:5138acf1-3a7e-5c9e-969f-a1ec43aec004",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -104,84 +334,6 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:b975a323-5ea7-53f4-b220-37cfb629f818",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Shut shut shut\" - Yana Eva Thönnes spiegelt den Epstein-Fall mit Kubrick",
-    "summary": "Thönnes, Yana; Gampert, Christian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:15:38.000Z",
-    "url": "https://www.deutschlandfunk.de/shut-shut-shut-yana-eva-thoennes-spiegelt-den-epstein-fall-mit-kubrick-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/shut_shut_shut_yana_eva_thoennes_spiegelt_den_epstein_fall_dlf_20261213_1415_09f2ae98.mp3?refId=kultur-heute-104",
-    "duration": "14 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:f98d50f2-939e-553b-a18a-9ea4ffd66a96",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kultur in einer globalisierten Welt - der Culture Summit Abu Dhabi",
-    "summary": "Lettenbauer, Susanne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:05:55.000Z",
-    "url": "https://www.deutschlandfunk.de/kultur-in-einer-globalisierten-welt-der-culture-summit-abu-dhabi-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/kultur_in_einer_globalisierten_welt_der_culture_summit_abu_dlf_20261213_1405_aaf0b830.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:fef4efd8-4893-551b-a7ad-0d49911bd4e5",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kultur aktuell 13.12.2026, komplette Sendung",
-    "summary": "Biesler, Jörg www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:05:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kultur-aktuell-13-12-2026-komplette-sendung-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/kultur_aktuell_13122026_komplette_sendung_dlf_20261213_1405_14ea91aa.mp3?refId=kultur-heute-104",
-    "duration": "47 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
     "id": "zeitzeichen:0e6c7b76179774ea37150200a7992a33",
     "source": "zeitzeichen",
     "sourceTitle": "WDR Zeitzeichen",
@@ -201,6 +353,31 @@
     "category": [
       "Geschichte",
       "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-5510549663869071",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Christina von Ahlefeldt-Laurvig und Knut Splett-Henning über die \"Ruckizucki-Methode\"",
+    "summary": "Das dänisch-deutsche Ehepaar Christina von Ahlefeldt-Laurvig und Knut Splett-Henning hat es sich zur Mission gemacht, von den Zeitläuften ramponierte Gutshäuser in Mecklenburg-Vorpommern mit der ihnen eigenen Ruckizucki-Methode zumindest wieder bewohnbar zu machen. Was sich dahinter verbirgt, kann in der Dokumentationsreihe \"Mit Mut, Mörtel und ohne Millionen\" im NDR Fernsehen beobachtet werden.",
+    "date": "2026-12-12T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/christina-von-ahlefeldt-laurvig-und-knut-splett-henning-ueber-die-ruckizucki-methode,audio-3655062.html",
+    "image": "https://images.ndr.de/image/5f75a374-01ef-40bd-8829-8cc7810be1d6/AAABomunrI0/AAABnSStX0g/1x1-big/screenshot-276594.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1214/AU-20261214-1026-3900.mp3",
+    "duration": "42 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
     ],
     "language": "de"
   },
@@ -280,84 +457,6 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:2d86e9fc-357f-53f4-9b64-a7929d8796d9",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Bud Spencer als Comic - Die vielen Leben des Carlo Pedersoli",
-    "summary": "Heinze, Andrea www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:54:00.000Z",
-    "url": "https://www.deutschlandfunk.de/bud-spencer-als-comic-die-vielen-leben-des-carlo-pedersoli-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/bud_spencer_als_comic_die_vielen_leben_des_carlo_pedersoli_dlf_20261211_1554_bac3dce0.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:5afb1033-935a-557f-923f-409fd0b79d88",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wort des Jahres: Anpassungskrise",
-    "summary": "Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:47:00.000Z",
-    "url": "https://www.deutschlandfunk.de/wort-des-jahres-anpassungskrise-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/wort_des_jahres_anpassungskrise_dlf_20261211_1547_2ad4b37c.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:f59cf653-d493-5069-888d-0a0ff31f484c",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Stierkampf statt Lorca - Kulturpolitik in Spanien unter Vox",
-    "summary": "Macher, Julia www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-11T14:41:00.000Z",
-    "url": "https://www.deutschlandfunk.de/stierkampf-statt-lorca-kulturpolitik-in-spanien-unter-vox-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/11/stierkampf_statt_lorca_kulturpolitik_in_spanien_unter_vox_dlf_20261211_1541_56d0e3ed.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
     "id": "zeitzeichen:5ce3b3c20e5ae7c860982a1ac06a43e5",
     "source": "zeitzeichen",
     "sourceTitle": "WDR Zeitzeichen",
@@ -392,103 +491,6 @@
     "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/202612brandeinsbestofmarcuswolter.63.mp3",
     "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/202612brandeinsbestofmarcuswolter.63.mp3",
     "duration": "30 Min",
-    "tags": [
-      "wissenschaft",
-      "forschung",
-      "bildung",
-      "gesellschaft"
-    ],
-    "category": [
-      "Wissenschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "detektor-fm-spektrum:02ee53a8-3c0d-48a9-a6ed-6f04a2f58f37",
-    "source": "detektor-fm-spektrum",
-    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
-    "type": "rss",
-    "title": "Interview: Wie bringst du Eisenbahnromantik aufs Fahrrad, Clemens Schenke?",
-    "summary": "<p>In dieser Ausgabe von „Antritt“ geht es mit <strong>Clemens Schenke</strong> um das Projekt Eisenbahnromantik, das er im Veloclub Asphaltrauschen in Halle (Saale) auf die Räder gestellt hat.</p>\nFahrrad und Eisenbahn\n<p>Manche Menschen haben mehrere Leidenschaften. Wer diesen Podcast hört, hat ganz bestimmt einiges fürs Fahrrad und Fahrraderlebnisse übrig. Unter den Fahrradmenschen gibt es aber auch einige, die sich außerdem für die Eisenbahn begeistern. Einer von ihnen ist Clemens Schenke, der in Halle (Saale) im Veloclub Asphaltrauschen aktiv ist und als Geograf eine Affinität zu Themen wie Navigation und Kartografie hat. Außerdem ist Clemens in einem Bahnhof in Thüringen aufgewachsen und entstammt einer Eisenbahnerfamilie. Diese frühe Prägung hat offensichtlich Spuren hinterlassen, denn Clemens hat sich das Projekt Eisenbahnromantik ausgedacht.</p>\nBahnhöfe sammeln mit der Eisenbahnromantik\n<p>Dabei geht es darum, mit dem Fahrrad so viele Bahnhöfe wie möglich anzufahren — sowohl in einer Jahreswertung als auch in einer immerwährenden Rangliste. Denn an der Eisenbahnromantik nehmen aktuell ungefähr 50 Menschen teil. Sie legen ihre Routen an möglichst vielen Bahnhöfen vorbei oder bauen ganze Strecken mit dem Ziel, richtig viele Bahnhöfe und Haltepunkte einzusammeln. Dabei geht es nicht nur darum, neue Bahnhöfe anzufahren, an denen bisher noch keine anderen Teilnehmenden gewesen sind. Man kann außerdem einen Bahnhof besonders oft anfahren oder in einer gesonderten „Nachtzugwertung“ zwischen 22 und 6 Uhr mit dem Rad ankommen, auch das gibt Punkte in der Wertung. Abgerechnet wird dann am Ende eines Kalenderjahres und wer 2027 mit dabei sein will, kann sich hier für die Eisenbahnromantik anmelden.</p>\nLive-Podcast im Pulk Halle (Saale)\n<p>Woher die Idee zur Eisenbahnromantik stammt, wie der Veloclub Asphaltrauschen organisiert ist und warum manche seiner Mitglieder so viele Bahnhöfe wie möglich mit dem Rad einsammeln, darüber spricht Gerolf in dieser Ausgabe des „Antritts“ mit<strong> Clemens Schenke</strong> und einigen Menschen, die zur Aufzeichnung dieses Live-Podcasts in den Pulk in Halle (Saale) gekommen sind.</p>\nAntritt bei Steady und Apple Rückenwind geben\n<p>Der „Antritt“ ist für alle hörbar, weil uns ein wunderbares Antritt-Peloton auf Steady unterstützt. Wer uns dort Rückenwind gibt, kann unsere Folgen früher hören, sich an speziellen Peloton-Episoden beteiligen und die eigenen Themen im „Antritt“ platzieren. Diese und noch mehr Vorteile gibt es schon ab 3 Euro im Monat. Für Ende 2026 haben wir ein Ziel: Wir wollen 400 Menschen im Peloton werden! Schaut doch mal bei Steady vorbei, wenn ihr uns unterstützen wollt.</p>\n<p>Übrigens: Auch bei Apple Podcasts Abonnements könnt ihr unseren Fahrradpodcast regelmäßig unterstützen und Episoden früher hören.</p>\nPassend zu unseren Folgen könnt ihr hier unsere Spotify-Playlist hören:\n<p> </p>",
-    "date": "2026-12-11T04:15:41.000Z",
-    "url": "https://feedpress.me/link/19604/17567786/antritt-eisenbahnromantik-beim-veloclub-asphaltrauschen-mit-clemens-schenke",
-    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/1796/28/20261211-02antriteisenbahnromantik.63.mp3",
-    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/1796/28/20261211-02antriteisenbahnromantik.63.mp3",
-    "duration": "56 Min",
-    "tags": [
-      "wissenschaft",
-      "forschung",
-      "bildung",
-      "gesellschaft"
-    ],
-    "category": [
-      "Wissenschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "detektor-fm-spektrum:https-detektor-fm-p-4123245",
-    "source": "detektor-fm-spektrum",
-    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
-    "type": "rss",
-    "title": "Atomkernuhr: Neue Ära der Zeitmessung?",
-    "summary": "<p>Forschende haben in diesem Jahr einen ersten funktionsfähigen Prototypen einer Atomkernuhr entwickelt. Seit Jahrzehnten suchen Physikerinnen und Physiker nach Möglichkeiten, die Zeit noch präziser messen zu können als mit heutigen Atomuhren. Ein wichtiger Schritt ist jetzt mit dem Prototypen einer Forschungsgruppe um den Physiker Thorsten Schumm von der Technischen Universität Wien gelungen.</p>\n<p>Die international synchronisierte Zeit basiert bislang auf Cäsium-Atomuhren. Sie nutzen einen bestimmten Übergang zwischen zwei Energiezuständen des Cäsiumatoms. Die dabei entstehende Mikrowellenstrahlung dient als extrem regelmäßiger Taktgeber. Die besten Cäsiumuhren sind bereits so genau, dass sie über sehr lange Zeiträume nur minimal von einer idealen Uhr abweichen.</p>\n<p>Eine Atomkernuhr könnte noch genauer sein. Anders als herkömmliche Atomuhren nutzt der neue Prototyp nämlich nicht Übergänge in der Elektronenhülle, sondern Schwingungen im Atomkern zur Zeitmessung. Der Prototyp konnte bereits 24 Stunden lang ohne äußeren Eingriff laufen.</p>\nVon der Idee zur Atomkernuhr\n<p>Übergänge im Atomkern erzeugen Strahlung mit deutlich höheren Frequenzen als Übergänge in der Elektronenhülle. Je höher die Frequenz des Taktgebers, desto genauer lässt sich die Zeit bestimmen. Außerdem ist der Atomkern besser vor störenden Einflüssen seiner Umgebung abgeschirmt. Dadurch könnte eine Kernuhr nicht nur besonders stabil sein, sondern auch empfindlicher auf bestimmte physikalische Effekte reagieren.</p>\n<p>Die Idee für eine solche Uhr entwickelte Ekkehard Peik von der Physikalisch-Technischen Bundesanstalt bereits 2003. Er widmet sich auch der Frage, was Zeit eigentlich ist.</p>\n<p>Sollte die Technik ihre Erwartungen erfüllen, könnte sie künftig nicht nur die Zeitmessung verbessern, sondern auch präzisere Navigation, stabilere Kommunikationsnetze und neue physikalische Messungen ermöglichen.</p>\n<p><strong>Katharina Menne</strong> ist Redakteurin bei <em>Spektrum der Wissenschaft</em>. Im Gespräch mit <em>detektor.fm</em>-Moderator Marc Zimmer erklärt sie, wie die Atomkernuhr funktioniert und inwiefern das eine Revolution bedeuten könnte. Außerdem erklärt sie, warum Zeit zu messen auch immer damit zu tun hat, Zeit überhaupt zu verstehen.</p>",
-    "date": "2026-12-11T04:00:33.000Z",
-    "url": "https://feedpress.me/link/19604/17567787/spektrum-podcast-atomkernuhr",
-    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261211spektrum-podcastatomuhr.63.mp3",
-    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261211spektrum-podcastatomuhr.63.mp3",
-    "duration": "22 Min",
-    "tags": [
-      "wissenschaft",
-      "forschung",
-      "bildung",
-      "gesellschaft"
-    ],
-    "category": [
-      "Wissenschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-2349829125906442",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Frontmann von \"Feine Sahne Fischfilet\" und Bestsellerautor: Jan \"Monchi\" Gorkow",
-    "summary": "Er ist die raue Stimme Vorpommerns, Frontmann der Kultpunkband \"Feine Sahne Fischfilet\" und Bestsellerautor: Jan \"Monchi\" Gorkow begeistert weit über die Musikszene hinaus. Mit seinem neuen Buch \"Jenseits der Brandmauer - Über mein Leben in der ostdeutschen Provinz\" erzählt er ehrlich und reflektiert vom eigenen Leben in seinem Heimatort Jarmen, wo 54 Prozent die AfD gewählt haben. Auf dem Roten Sofa spricht Monchi darüber, was es bedeutet, vor Ort Haltung zu zeigen, ohne Menschen einfach aufzugeben und warum er glaubt, dass echte Begegnung mehr bewirkt als jede Brandmauer.",
-    "date": "2026-12-10T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/frontmann-von-feine-sahne-fischfilet-und-bestsellerautor-jan-monchi-gorkow,audio-3649256.html",
-    "image": "https://images.ndr.de/image/5fe3f4de-7679-475c-b12d-3650aefae57c/AAABomEwv8Q/AAABnSStX0g/1x1-big/screenshot-275324.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1210/AU-20261210-2007-4000.mp3",
-    "duration": "34 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "detektor-fm-spektrum:https-detektor-fm-p-4124563",
-    "source": "detektor-fm-spektrum",
-    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
-    "type": "rss",
-    "title": "44 Stimmen für Siegmund: Was passiert mit Sachsen-Anhalt?",
-    "summary": "Ministerpräsident Ulrich Siegmund: AfD + fünf\n<p>Ulrich Siegmund (AfD) ist neuer Ministerpräsident von Sachsen-Anhalt. Erstmals in der Geschichte der BRD kommt ein Ministerpräsident von einer gesichert rechtsextremen Partei. Im zweiten Wahlgang erhielt Siegmund 44 von 83 Stimmen — fünf mehr als die AfD Sitze hat.<br>\nDie Landtagssitzung war von zahlreichen Protestaktionen und Störungen begleitet: Aus schwarzen Aktenkoffern wurde ein Ausschnitt der Holocaustüberlebenden Margot Friedländer abgespielt, auf der Tribüne rief Ron Dekel (Präsident der jüdischen Studierendenunion) „Wir lassen unsere Demokratie nicht kapern!“ in den Plenarsaal, der Prinzen-Sänger Sebastian Krumbiegel sang den Ärzte-Song „Schrei nach Liebe“ und während der Vereidigung von Ulrich Siegmund ertönte mehrmals der Feueralarm.</p>\nEmotionale Reaktionen und viele Fragen\n<p>Obwohl die meisten mit einem solchen Wahlausgang gerechnet hatten, reagierten viele Menschen sehr emotional auf die Wahl Siegmunds. Das gilt für den Landtag, wo etwa der ehemalige Ministerpräsident Sven Schulze (CDU) mit den Tränen kämpfte, während die AfD jubelte, vor allem aber auch außerhalb des Landtags. In Magdeburg und überall im Land fanden Demonstrationen statt. Politiker, Institutionen, Aktivistinnen und Medien meldeten sich zu Wort. Die demokratische Zivilgesellschaft signalisiert Entschlossenheit und bittet zugleich um Hilfe. Viele versprachen, solidarisch zusammenzustehen. Zeitgleich stehen viele Fragen im Raum. Woher kommen die fünf Stimmen für Siegmund? Was wird die AfD umsetzen? Und was bedeutet das jetzt und in den nächsten Wochen für Sachsen-Anhalt, aber auch für den Rest Deutschlands?</p>\nWas bedeutet das für Sachsen-Anhalt?\n<p>In dieser Podcastfolge rekapitulieren Katja und Marie die wichtigsten Ereignisse des Wahltages, präsentieren und analysieren Reaktionen auf die Wahl und werfen zusammen mit Politikwissenschaftler Benjamin Höhne einen Blick auf die Fragen: Was kann Siegmund in seiner Minderheitsregierung umsetzen? Welche Schritte werden als erstes erwartet? Was kann die Opposition tun? Wer sind die neuen Minister? Wie will die demokratische Zivilgesellschaft weitermachen? Kurz: Wie geht es jetzt weiter in Sachsen-Anhalt? Darüber sprechen wir in der neuen Folge „DAZWISCHEN“.</p>\n\nDer DAZWISCHEN-Podcast\n<p>Wir liefern mit „DAZWISCHEN“ im Jahr der Landtagswahl und darüber hinaus ein ausgewogenes, kritisches und differenziertes Bild von Sachsen-Anhalt. Habt ihr Fragen, Anregungen oder Themenwünsche? Engagiert ihr euch und möchtet uns davon erzählen? Schreibt uns eine Mail an dazwischen@detektor.fm oder schickt uns eine Sprachnachricht über WhatsApp an die Nummer 0175 6807345. In unserem WhatsApp-Kanal bekommt ihr zusätzliche Infos. Außerdem empfehlen wir euch den DAZWISCHEN-Newsletter. Hier bekommt ihr jede Woche Hintergrundinformationen, Fotos und Veranstaltungstipps direkt zum Thema.</p>\n<p>„DAZWISCHEN“ ist nominiert für den Grimme Online Award 2026 und wurde von Apple Podcasts zu einem der besten Podcasts 2026 gewählt.</p>\n<p><em>Der Podcast „DAZWISCHEN“ entsteht im Rahmen eines Kooperationsprojekts mit der Media Forward Fund gGmbH. Die redaktionelle Verantwortung liegt bei der BEBE Medien GmbH.</em></p>",
-    "date": "2026-12-10T12:30:42.000Z",
-    "url": "https://feedpress.me/link/19604/17567397/dazwischen-ulrich-siegmund-ministerpraesident-sachsen-anhalt",
-    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261209-02dazwischenmp-wahl.63.mp3",
-    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261209-02dazwischenmp-wahl.63.mp3",
-    "duration": "43 Min",
     "tags": [
       "wissenschaft",
       "forschung",

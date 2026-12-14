@@ -1,15 +1,15 @@
 [
   {
-    "id": "dlf-kultur-heute:5138acf1-3a7e-5c9e-969f-a1ec43aec004",
+    "id": "dlf-kultur-heute:ec0582f2-48a5-5a43-b3c4-6a748498116e",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "\"Waschbären, Wildschweine, Windhunde\" im Georg Kolbe Museum",
-    "summary": "Reber, Simone www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:50:52.000Z",
-    "url": "https://www.deutschlandfunk.de/waschbaeren-wildschweine-windhunde-im-georg-kolbe-museum-100.html",
+    "title": "Schließungen, Entlassungen, Kürzungen - Chiles Kulturwelt in Gefahr",
+    "summary": "Schumann, Peter B. www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:51:36.000Z",
+    "url": "https://www.deutschlandfunk.de/schliessungen-entlassungen-kuerzungen-chiles-kulturwelt-in-gefahr-102.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/waschbaeren_wildschweine_windhunde_im_georg_kolbe_museum_dlf_20261213_1450_aaf93086.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/schliessungen_entlassungen_kuerzungen_chiles_kulturwelt_in_dlf_20261214_1551_3f62ce11.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
     "tags": [
       "kultur",
@@ -26,16 +26,68 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:74d70ac3-0890-50eb-950d-d9c24e0db664",
+    "id": "dlf-kultur-heute:d13815e4-c949-522f-9f66-b4e2a4c52ff6",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Sophie Calle als Grenzgängerin der Künste: \"Erinnerungen an Ostberlin\"",
-    "summary": "Schoeß, Marie www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:44:18.000Z",
-    "url": "https://www.deutschlandfunk.de/sophie-calle-als-grenzgaengerin-der-kuenste-erinnerungen-an-ostberlin-100.html",
+    "title": "Ukrainisches Schifffahrtsmuseum bei russischem Angriff zerstört",
+    "summary": "Strecker, Nicole www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:43:20.000Z",
+    "url": "https://www.deutschlandfunk.de/ukrainisches-schifffahrtsmuseum-bei-russischem-angriff-zerstoert-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/sophie_calle_als_grenzgaengerin_der_kuenste_erinnerungen_an_dlf_20261213_1444_19f7d3cd.mp3?refId=kultur-heute-104",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/ukrainisches_schifffahrtsmuseum_bei_russischem_angriff_dlf_20261214_1543_6c6179d5.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:6c770b1e-e56b-553d-9f3b-5351a0a5060f",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Wanderer über dem Nebelmeer\" - Hat C. D. Friedrich ihn wirklich selbst gemalt?",
+    "summary": "Koldehoff, Stefan www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:36:21.000Z",
+    "url": "https://www.deutschlandfunk.de/wanderer-ueber-dem-nebelmeer-hat-c-d-friedrich-ihn-wirklich-selbst-gemalt-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/wanderer_ueber_dem_nebelmeer_hat_c_d_friedrich_ihn_wirklich_dlf_20261214_1536_fc3fea4c.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:ddfbd584-c456-5e66-a6b2-d9a7fb45c120",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Eine gebrochene Frau\" - Drei Novellen von Simone de Beauvoir",
+    "summary": "Brinkmann, Sigrid www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:29:50.000Z",
+    "url": "https://www.deutschlandfunk.de/eine-gebrochene-frau-drei-novellen-von-simone-de-beauvoir-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/eine_gebrochene_frau_drei_novellen_von_simone_de_beauvoir_dlf_20261214_1529_3e3e91bf.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
     "tags": [
       "kultur",
@@ -52,69 +104,17 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:036b9d47-c529-5f45-a309-da5a1942b01f",
+    "id": "dlf-kultur-heute:cf7fd9fd-158f-588f-8bae-9de5a0478ee1",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Wenn die KI Regie führt - \"Gods Don't Give Gifts\" in US-Kinos",
-    "summary": "Kastrup, Dennis www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:35:53.000Z",
-    "url": "https://www.deutschlandfunk.de/wenn-die-ki-regie-fuehrt-gods-don-t-give-gifts-in-us-kinos-100.html",
+    "title": "Vom Aufstieg gefälschter Luxusmode - Autorin und Kolumnistin Laura Ewert i.G,",
+    "summary": "Müller, Paulus; Kröger, Jasmin www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:17:55.000Z",
+    "url": "https://www.deutschlandfunk.de/vom-aufstieg-gefaelschter-luxusmode-autorin-und-kolumnistin-laura-ewert-i-g-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/wenn_die_ki_regie_fuehrt_gods_dont_give_gifts_in_us_kinos_dlf_20261213_1435_68f62d95.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:d87b44f1-bfd8-5bd3-a227-8fe968b5241f",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Deutscher Film und Filmförderung: Aufbruch oder Strohfeuer?",
-    "summary": "Berndt, Christian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:29:25.000Z",
-    "url": "https://www.deutschlandfunk.de/deutscher-film-und-filmfoerderung-aufbruch-oder-strohfeuer-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/deutscher_film_und_filmfoerderung_aufbruch_oder_strohfeuer_dlf_20261213_1429_b3f3e008.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:b975a323-5ea7-53f4-b220-37cfb629f818",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Shut shut shut\" - Yana Eva Thönnes spiegelt den Epstein-Fall mit Kubrick",
-    "summary": "Thönnes, Yana; Gampert, Christian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:15:38.000Z",
-    "url": "https://www.deutschlandfunk.de/shut-shut-shut-yana-eva-thoennes-spiegelt-den-epstein-fall-mit-kubrick-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/shut_shut_shut_yana_eva_thoennes_spiegelt_den_epstein_fall_dlf_20261213_1415_09f2ae98.mp3?refId=kultur-heute-104",
-    "duration": "14 Min",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/vom_aufstieg_gefaelschter_luxusmode_autorin_und_kolumnistin_dlf_20261214_1517_1c3d4524.mp3?refId=kultur-heute-104",
+    "duration": "12 Min",
     "tags": [
       "kultur",
       "theater",

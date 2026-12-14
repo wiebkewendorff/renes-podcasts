@@ -1,5 +1,235 @@
 [
   {
+    "id": "dlf-kultur-heute:ec0582f2-48a5-5a43-b3c4-6a748498116e",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Schließungen, Entlassungen, Kürzungen - Chiles Kulturwelt in Gefahr",
+    "summary": "Schumann, Peter B. www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:51:36.000Z",
+    "url": "https://www.deutschlandfunk.de/schliessungen-entlassungen-kuerzungen-chiles-kulturwelt-in-gefahr-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/schliessungen_entlassungen_kuerzungen_chiles_kulturwelt_in_dlf_20261214_1551_3f62ce11.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d13815e4-c949-522f-9f66-b4e2a4c52ff6",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Ukrainisches Schifffahrtsmuseum bei russischem Angriff zerstört",
+    "summary": "Strecker, Nicole www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:43:20.000Z",
+    "url": "https://www.deutschlandfunk.de/ukrainisches-schifffahrtsmuseum-bei-russischem-angriff-zerstoert-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/ukrainisches_schifffahrtsmuseum_bei_russischem_angriff_dlf_20261214_1543_6c6179d5.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:6c770b1e-e56b-553d-9f3b-5351a0a5060f",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Wanderer über dem Nebelmeer\" - Hat C. D. Friedrich ihn wirklich selbst gemalt?",
+    "summary": "Koldehoff, Stefan www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:36:21.000Z",
+    "url": "https://www.deutschlandfunk.de/wanderer-ueber-dem-nebelmeer-hat-c-d-friedrich-ihn-wirklich-selbst-gemalt-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/wanderer_ueber_dem_nebelmeer_hat_c_d_friedrich_ihn_wirklich_dlf_20261214_1536_fc3fea4c.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:ddfbd584-c456-5e66-a6b2-d9a7fb45c120",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Eine gebrochene Frau\" - Drei Novellen von Simone de Beauvoir",
+    "summary": "Brinkmann, Sigrid www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:29:50.000Z",
+    "url": "https://www.deutschlandfunk.de/eine-gebrochene-frau-drei-novellen-von-simone-de-beauvoir-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/eine_gebrochene_frau_drei_novellen_von_simone_de_beauvoir_dlf_20261214_1529_3e3e91bf.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:cf7fd9fd-158f-588f-8bae-9de5a0478ee1",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Vom Aufstieg gefälschter Luxusmode - Autorin und Kolumnistin Laura Ewert i.G,",
+    "summary": "Müller, Paulus; Kröger, Jasmin www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:17:55.000Z",
+    "url": "https://www.deutschlandfunk.de/vom-aufstieg-gefaelschter-luxusmode-autorin-und-kolumnistin-laura-ewert-i-g-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/vom_aufstieg_gefaelschter_luxusmode_autorin_und_kolumnistin_dlf_20261214_1517_1c3d4524.mp3?refId=kultur-heute-104",
+    "duration": "12 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:dc04ae12-51d8-5ddb-844d-85e37afce230",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Faschistische Symbole im Landtag? Kommunikationswissenschaftler Simon Strick",
+    "summary": "Müller, Paulus www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-14T14:11:55.000Z",
+    "url": "https://www.deutschlandfunk.de/faschistische-symbole-im-landtag-kommunikationswissenschaftler-simon-strick-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/faschistische_symbole_im_landtag_dlf_20261214_1511_e43ae3a3.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "zeitzeichen:0aa586ae0bd4ddab0b0f72eb7e3c6de9",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Wie das klamme Fürstentum Monaco alles auf eine Karte setzte",
+    "summary": "<p>Am 14. Dezember 1856 eröffnet Monaco sein erstes Casino. Das Glücksspiel soll den stark verarmten Zwergstaat retten - nach einem Erfolgsrezept aus Hessen-Homburg.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Kay Bandermann:</strong><br><ul><li>was das hessische Homburg vor der Höhe mit der Côte d’Azur gemeinsam hat,</li><li>mit welchem Kunstgriff die französischen Zwillingsbrüder François und Louis Blanc die Attraktivität des Roulette-Spiels steigern,</li><li>wie holprig der Start des Spielcasinos in Monaco verläuft,</li><li>wie das Wortspiel \"Nicht rot, nicht schwarz - es sind immer die Blancs, die gewinnen\" entsteht.</li></ul><br>Trotz eines eher holprigen Starts und obwohl zunächst nur kleine Einsätze erlaubt sind, macht die Spielbank von Monaco in den ersten zwei Monaten nach ihrer Eröffnung im Dezember 1856 unter dem Strich schon über 40.000 Franc Gewinn. Aber: an einzelnen Tagen gibt es auch hohe Verluste. Die Gründer Léon Langlois and Albert Aubert bekommen daraufhin \"kalte Füße\" und geben wenige Monaten später auf.<br><br>Die Suche nach neuen Betreibern gestaltet sich schwierig, bis der Franzose François Blanc buchstäblich ins Spiel kommt. Er hat bereits im hessischen Homburg vor der Höhe erfolgreich ein Casino aufgebaut.<br><br> Blanc verspricht dem monegassischen Fürsten Charles, zwölf Millionen Gold-Franken neu zu investieren. Die Blancs wiederholen in Monaco die Homburg-Story 1:1. Die Besucherzahlen schnellen dermaßen in die Höhe und machen das kleine Fürstentum so reich, dass Charles III. im Februar 1869 per Dekret alle direkten Steuern für seine Untertanen abschaffen kann.<br><br><strong>Das sind unsere wichtigsten Interviewpartner:</strong><br><ul><li>Prof. Dr. Barbara Dölemeyer, emeritierte Geschichtsprofessorin</li><li>Thomas Fritz, Croupier und Chef des Casinos in Wiesbaden. Außerdem Bundessprecher aller deutschen Spielbanken </li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Zeitzeichen: <a href=\"https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-charlotte-von-monaco-erbprinzessin-geburtstag--100.html\" rel=\"noopener\" target=\"_blank\">Charlotte von Monaco, Erbprinzessin (Geburtstag 30.09.1898)</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/westeuropa/cote_d_azur/pwiegeschichtemonacos100.html\" rel=\"noopener\" target=\"_blank\">Die Geschichte Monacos</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Kay Bandermann <br>Redaktion: Christoph Tiegel, Sefa Inci Suvak",
+    "date": "2026-12-14T05:00:42.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-wie-das-klamme-fuerstentum-monaco-alles-auf-eine-karte-setzte-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/casino-de-monte-carlo-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/02/b36f7e09-cfac-4e64-8d2d-9e68e883d423/b36f7e09-cfac-4e64-8d2d-9e68e883d423_MP3-128.mp3",
+    "duration": "15 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-tatort-kunst:0247ee24-63e7-500d-aaa2-be5e7bc93748",
+    "source": "dlf-tatort-kunst",
+    "sourceTitle": "Tatort Kunst – Deutschlandfunk",
+    "type": "rss",
+    "title": "Caspar David Friedrich – Wanderer im Nebel (1/2)",
+    "summary": "Der „Wanderer über dem Nebelmeer“ gilt als Meisterwerk Caspar David Friedrichs. Doch das Bild ist weder signiert noch datiert. Hat es wirklich Friedrich gemalt? \"Tatort Kunst\" recherchiert in Hamburg, Berlin und in der Sächsischen Schweiz. <br> <br><strong>Das erwartet euch in dieser Folge:</strong><br>(02:58) Bei den Provenienzforscherinnen<br>(05:54) Ein Jubiläum am Horizont<br>(09:50) Wie der Phönix aus der Asche<br>(24:31) Adelung im Werkverzeichnis<br>(31:08) Wie der Wanderer in die Kunsthalle kam<br>(38:50) Auf Spurensuche im Elbsandsteingebirge<br><br><strong>Das Team für diesen Fall:</strong><br>Host Rahel Klein gehört seit Jahren zu den Stimmen von Deutschlandfunk Nova. Sie liebt komplexe Geschichten und investigative Recherchen.<br> <br>Host Stefan Koldehoff ist Chefreporter Kultur des Deutschlandradios. Seit mehr als dreißig Jahren recherchiert er im Kunstbetrieb und weiß, wo man mal genauer hinschauen sollte.<br> <br>Reporterin Jana Magdanz macht sich gerne auf Spurensuche, vor allem, wenn sich der Pfad noch nicht klar vor ihr abzeichnet.<br> <br>Künstlerische Gesamtleitung & Storytelling: Anne Preger<br>Regie: Jana Magdanz<br>Sounddesign: Timo Ackermann und Christopher Gros<br> <br><strong>Außerdem kommen zu Wort:</strong><br><ul><li>Dr. Markus Bertsch, Kunsthistoriker, Leiter 19. Jahrhundert Hamburger Kunsthalle</li><li>Dr. Ute Haug, Kunsthistorikerin, Leiterin Provenienzforschung / Sammlungsgeschichte Hamburger Kunsthalle</li><li>Dr. Nadine Bauer, Kunsthistorikerin / Provenienzforscherin</li><li>Prof. Dr. Helmut Börsch-Supan, Kunsthistoriker, Werkverzeichnisführer Caspar David Friedrich</li><li>Frank Richter, Kenner der Wanderungen Caspar David Friedrichs</li><li>Florian Illies, Kunsthistoriker und Autor</li></ul><br> ++++<br><br><strong> Mehr zum Thema in der Deutschlandfunk-App:</strong><br><ul><li><a href=\"https://www.deutschlandfunk.de/bonus-interview-mit-florian-illies-zu-caspar-david-friedrich-100.html\" rel=\"noopener\" target=\"_blank\">Bonus-Interview mit Florian Illies zu Caspar David Friedrich</a></li></ul><br><strong>Weiterführende Links:</strong><br><ul><li><a href=\"https://online-sammlung.hamburger-kunsthalle.de/de/objekt/HK-5161\" rel=\"noopener\" target=\"_blank\">\"Wanderer über dem Nebelmeer\" auf der Website der Kunsthalle Hamburg</a></li><li><a href=\"https://wanderer.cdfriedrich.de\" rel=\"noopener\" target=\"_blank\">Digitale Story der Hamburger Kunsthalle zum Gemälde mit der Zeichnung Felsige Kuppe</a></li><li><a href=\"https://online-sammlung.hamburger-kunsthalle.de/de/objekt/HK-1285/caspar-david-friedrich-in-seinem-atelierfilter%5Bfacet_obj_artistName%5D%5B0%5D=Georg%20Friedrich%20Kersting&position=0\" rel=\"noopener\" target=\"_blank\">Caspar David Friedrich im Atelier von Georg Friedrich Kersting</a></li><li><a href=\"https://digi.ub.uni-heidelberg.de/diglit/boersch_supan1973/0493/image,info\" rel=\"noopener\" target=\"_blank\">Werkverzeichnis Caspar David Friedrich</a></li><li><a href=\"https://cdfriedrich.de/chronik/felsige-kuppe/\" rel=\"noopener\" target=\"_blank\">Zeichnung Felsige Kuppe</a></li><li><a href=\"https://www.sandstein-kultur.de/reader/98-826_Wanderfuehrer-CDF/14/\" rel=\"noopener\" target=\"_blank\">Leseprobe Wanderführer von Frank Richter</a></li></ul><br>++++<br>Ihr könnt \"Tatort Kunst\" live auf der Bühne hören und sehen – am 20. März 2027 auf dem <a href=\"https://www.swrticketservice.de/veranstaltungen/detail/tatort-kunst\" rel=\"noopener\" target=\"_blank\">ARD Sounds Festival</a> in Mannheim. Wir verschenken fünf Tickets, schreibt uns dafür bis zum 31. Dezember 2026 an tatortkunst@deutschlandfunk.de</a>.<br><br>++++ <br> <br>Wenn euch \"Tatort Kunst\" gefällt, abonniert uns, und empfehlt uns weiter. Feedback gerne an tatortkunst@deutschlandfunk.de</a>. <br> <br>Noch mehr spannende Podcasts gibt’s in der <a href=\"https://www.deutschlandfunk.de/apps-100.html\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>. Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
+    "date": "2026-12-14T05:00:00.000Z",
+    "url": "https://www.deutschlandfunk.de/caspar-david-friedrich-wanderer-im-nebel-1-2-100.html",
+    "image": "https://bilder.deutschlandfunk.de/7c/2c/96/0c/7c2c960c-c8d4-44b8-b196-67fcd93583e7/herkunft-im-nebel-caspar-david-friedrichs-wanderer-folge-1-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/caspar_david_friedrich_wanderer_im_nebel_12_dlf_20261214_0600_2f69e98d.mp3?refId=tatort-kunst-102",
+    "duration": "50 Min",
+    "tags": [
+      "kunst",
+      "kunstmarkt",
+      "true-crime",
+      "kultur",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kunst",
+      "Kultur",
+      "True Crime"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-8820477458249003",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Moderator und Autor Ralph Caspers über seinen neuen Podcast \"Battle of the Nerds\"",
+    "summary": "Sein Markenzeichen ist die ehrliche Offenheit, mit der er sich selbst stets als Lernender begreift – dies hat Ralph Caspers zu einem der bekanntesten und beliebtesten Wissensvermittler im deutschen Fernsehen werden lassen – unter anderem in den Formaten \"Wissen macht Ah!\" und \"Quarks\". Jetzt moderiert er gemeinsam mit Eva Schulz \"Battle of the Nerds\", ein Popkultur-Quiz- und Gameshow-Podcast, zu hören bei \"ARD Sounds\".",
+    "date": "2026-12-13T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/moderator-und-autor-ralph-caspers-ueber-seinen-neuen-podcast-battle-of-the-nerds,audio-3655064.html",
+    "image": "https://images.ndr.de/image/c15cd4f9-c5dd-4635-b80c-30a6d3db0948/AAABonCq35M/AAABnSStX0g/1x1-big/screenshot-276754.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1214/AU-20261214-1027-4900.mp3",
+    "duration": "41 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:5138acf1-3a7e-5c9e-969f-a1ec43aec004",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -22,235 +252,6 @@
     "category": [
       "Kultur",
       "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:74d70ac3-0890-50eb-950d-d9c24e0db664",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Sophie Calle als Grenzgängerin der Künste: \"Erinnerungen an Ostberlin\"",
-    "summary": "Schoeß, Marie www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:44:18.000Z",
-    "url": "https://www.deutschlandfunk.de/sophie-calle-als-grenzgaengerin-der-kuenste-erinnerungen-an-ostberlin-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/sophie_calle_als_grenzgaengerin_der_kuenste_erinnerungen_an_dlf_20261213_1444_19f7d3cd.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:036b9d47-c529-5f45-a309-da5a1942b01f",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wenn die KI Regie führt - \"Gods Don't Give Gifts\" in US-Kinos",
-    "summary": "Kastrup, Dennis www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:35:53.000Z",
-    "url": "https://www.deutschlandfunk.de/wenn-die-ki-regie-fuehrt-gods-don-t-give-gifts-in-us-kinos-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/wenn_die_ki_regie_fuehrt_gods_dont_give_gifts_in_us_kinos_dlf_20261213_1435_68f62d95.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:d87b44f1-bfd8-5bd3-a227-8fe968b5241f",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Deutscher Film und Filmförderung: Aufbruch oder Strohfeuer?",
-    "summary": "Berndt, Christian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:29:25.000Z",
-    "url": "https://www.deutschlandfunk.de/deutscher-film-und-filmfoerderung-aufbruch-oder-strohfeuer-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/deutscher_film_und_filmfoerderung_aufbruch_oder_strohfeuer_dlf_20261213_1429_b3f3e008.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:b975a323-5ea7-53f4-b220-37cfb629f818",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Shut shut shut\" - Yana Eva Thönnes spiegelt den Epstein-Fall mit Kubrick",
-    "summary": "Thönnes, Yana; Gampert, Christian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:15:38.000Z",
-    "url": "https://www.deutschlandfunk.de/shut-shut-shut-yana-eva-thoennes-spiegelt-den-epstein-fall-mit-kubrick-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/shut_shut_shut_yana_eva_thoennes_spiegelt_den_epstein_fall_dlf_20261213_1415_09f2ae98.mp3?refId=kultur-heute-104",
-    "duration": "14 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:f98d50f2-939e-553b-a18a-9ea4ffd66a96",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kultur in einer globalisierten Welt - der Culture Summit Abu Dhabi",
-    "summary": "Lettenbauer, Susanne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:05:55.000Z",
-    "url": "https://www.deutschlandfunk.de/kultur-in-einer-globalisierten-welt-der-culture-summit-abu-dhabi-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/kultur_in_einer_globalisierten_welt_der_culture_summit_abu_dlf_20261213_1405_aaf0b830.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:fef4efd8-4893-551b-a7ad-0d49911bd4e5",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kultur aktuell 13.12.2026, komplette Sendung",
-    "summary": "Biesler, Jörg www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:05:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kultur-aktuell-13-12-2026-komplette-sendung-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/kultur_aktuell_13122026_komplette_sendung_dlf_20261213_1405_14ea91aa.mp3?refId=kultur-heute-104",
-    "duration": "47 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeitzeichen:0e6c7b76179774ea37150200a7992a33",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Oper im Regenwald: Das Teatro Amazonas und der Kautschukboom",
-    "summary": "<p>Der Kautschuk macht Manaus sehr schnell sehr reich. Um mit europäischen Metropolen mitzuhalten, fehlt nur eines: eine Oper. Die entsteht im Dezember 1896, mitten im Regenwald.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Raoul Mörchen:</strong><br><ul><li>warum sich so viele Legenden um das pompöse Opernhaus im Regenwald ranken,</li><li>wie der US-Unternehmer Charles Goodyear indirekt zum Bau des Teatro Amazonas beiträgt,</li><li>wie Manaus vom Malaria-Nest zur Metropole wächst,</li><li>warum im Teatro Amazonas schon 1907 für lange Zeit wieder der Vorhang fällt.</li></ul><br>Der Kautschukboom beschert den Händlern in der alten Missionsstation Manaus Ende des 19. Jahrhunderts märchenhaften Reichtum. Mit dem Reichtum wachsen die Ansprüche. Irgendwann kommt jemand auf die Idee, eine pompöse Oper im brasilianischen Regenwald zu errichten.<br><br>Und so lassen sie bald schon alles herbeischaffen, was schön und teuer ist. Marmor aus Carrara, Leuchter aus Frankreich und für die krönende Kuppel sechsunddreißigtausend emaillierte Dachziegel aus dem Elsass in den Nationalfarben Gelb, Grün und Blau.<br> <br>Bei allem Reichtum gelingt es nicht, alles über den Amazonas herbeizuschaffen. Das beginnt bei fehlenden Sanitäranlagen und endet bei vermeintlichem Glas und Marmor, die in Wahrheit aus angemaltem Putz und Zement bestehen. <br><br>Als das Opernhaus nach 18 Jahren Bauzeit seine erste Premiere erlebt, sind die Rückseite des Gebäudes und sogar die später so prächtige Empfangshalle noch immer im Rohbau. <br><br><strong>Das sind unsere wichtigsten Interviewpartner:</strong><br><ul><li>Fredrik Schulze, Dozent für Lateinamerikanische Geschichte an der Uni Köln</li><li>Michael Stegemann, Musikhistoriker an der TU Dortmund</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/musik/opern/pwwbopern100.html\" rel=\"noopener\" target=\"_blank\">Opern</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-charles-goodyear-104.html\" rel=\"noopener\" target=\"_blank\">01.07.1860: Der Erfinder und Unternehmer Charles Goodyear stirbt</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-klaus-kinski-geburtstag-100.html\" rel=\"noopener\" target=\"_blank\">18.10.1926: Geburtstag des Schauspielers Klaus Kinski</a></li><li>Stichtag: <a href=\"https://www1.wdr.de/stichtag/stichtag-geburtstag-von-werner-herzog-100.html\" rel=\"noopener\" target=\"_blank\">5. September 1942 - Geburtstag von Werner Herzog</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/suedamerika/brasilien/pwwbbrasilien100.html\" rel=\"noopener\" target=\"_blank\">Brasilien</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/suedamerika/amazonien/pwwbamazonien100.html\" rel=\"noopener\" target=\"_blank\">Amazonien</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br><br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Raoul Mörchen<br>Redaktion: Carolin Rückl, Sefa Inci Suvak",
-    "date": "2026-12-13T05:00:00.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-oper-im-regenwald-das-teatro-amazonas-und-der-kautschukboom-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/teatro-amazonas-102~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/07/42a74573-77b3-48b1-80e6-97ba625a2628/42a74573-77b3-48b1-80e6-97ba625a2628_MP3-128.mp3",
-    "duration": "14 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-zeitzeugen-im-gespraech:2b63b4c2-a22a-5212-9da0-36d883ded95d",
-    "source": "dlf-zeitzeugen-im-gespraech",
-    "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
-    "type": "rss",
-    "title": "Analog-Astronautin Anika Mehlis: \"Wir wollen aus Fehlern lernen\"",
-    "summary": "Dräger, Utz www.deutschlandfunk.de, Köpfe",
-    "date": "2026-12-12T10:05:00.000Z",
-    "url": "https://www.deutschlandfunk.de/analog-astronautin-anika-mehlis-wir-wollen-aus-fehlern-lernen-100.html",
-    "image": "https://bilder.deutschlandfunk.de/a5/5b/41/71/a55b4171-1939-461b-959a-a39f6e415b04/koepfe-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/12/analog_astronautin_anika_mehlis_wir_wollen_aus_fehlern_dlf_20261212_1105_8bf03955.mp3?refId=zeitzeugen-im-gespraech-102",
-    "duration": "55 Min",
-    "tags": [
-      "zeitzeugen",
-      "geschichte",
-      "biografie",
-      "interview",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Geschichte",
-      "Gesellschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeitzeichen:a384bbd5e507313a7aa0a32d8a9fb235",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Der Erfinder des modernen Romans: Gustave Flaubert",
-    "summary": "<p>Seine wichtigste Romanfigur fand er selbst \"eine dumme Gans\". Trotzdem hat sich Gustave Flaubert viele Jahre seines Lebens (*12.12.1821) mit der fiktiven Arztgattin Emma Bovary beschäftigt.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Anja Reinhardt:</strong><br><ul><li>warum Flauberts Freunde sein erstes großes Manuskript ins Feuer werfen wollen,</li><li>wie danach aus einem Provinzskandal der Roman \"Madame Bovary\" entsteht,</li><li>warum die Sehnsucht nach dem Unerreichbaren zum Kern von Flauberts Literatur wird,</li><li>weshalb er jeden Satz laut hinausbrüllt, bevor er ihn gelten lässt,</li><li>wieso seine Romane bis heute als Beginn der literarischen Moderne gelten.</li></ul><br>Als Gustave Flaubert 1821 in Rouen geboren wird, scheint sein Weg vorgezeichnet: Sein Vater ist Chefarzt, die Familie lebt auf dem Gelände des Krankenhauses. Doch Flaubert interessiert sich früh nur für eines: das Schreiben. Schon als Kind verfasst er Geschichten, später feilt er an jedem einzelnen Satz.<br><br>Flaubert beschreibt Gefühle, Wünsche und Enttäuschungen mit einer Genauigkeit, die neu ist. Seine Figuren suchen nach Erfüllung, finden sie aber nie ganz. Gerade daraus entsteht jene moderne Literatur, die bis heute Leserinnen und Leser beschäftigt und viele Schriftsteller nach ihm prägt.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Wolfgang Matz (Literaturwissenschaftler und Flaubert-Kenner)</li><li>Wolfgang Matz: 1857 – Flaubert, Baudelaire, Stifter: Die Entdeckung der modernen Literatur. Göttingen 2024</li><li>Wolfgang Matz: Die Kunst des Ehebruchs. Göttingen 2015</li><li>Michel Winock: Flaubert. München 2021</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>ARD alpha: <a href=\"https://www.ardmediathek.de/video/klassiker-der-weltliteratur/gustave-flaubert/ard-alpha/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAxN1dPMDE5NDE0QTA\" rel=\"noopener\" target=\"_blank\">Gustav Flaubert</a></li><li>WDR 5: <a href=\"https://www1.wdr.de/mediathek/audio/wdr5/wdr5-madame-bovary/index.html\" rel=\"noopener\" target=\"_blank\">\"Madame Bovary\" als Hörbuch</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherin und der Macher hinter diesem Zeitzeichen: </strong><br>Autorin: Anja Reinhardt<br>Redaktion: Frank Zirpins",
-    "date": "2026-12-12T05:00:41.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-der-erfinder-des-modernen-romans-gustave-flaubert-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-gustave-flaubert-100~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/08/9221ad0a-40b5-41d0-8f6e-0b9335c6d7d7/9221ad0a-40b5-41d0-8f6e-0b9335c6d7d7_MP3-128.mp3",
-    "duration": "14 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
-      "Bildung"
     ],
     "language": "de"
   }
