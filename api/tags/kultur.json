@@ -1,5 +1,135 @@
 [
   {
+    "id": "dlf-kultur-heute:59343df9-6749-58b5-a854-1851fac95951",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wien kürzt bei der Kultur: Vera Wolf von der IG Kultur Wien",
+    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-16T14:42:30.000Z",
+    "url": "https://www.deutschlandfunk.de/wien-kuerzt-bei-der-kultur-vera-wolf-von-der-ig-kultur-wien-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/wien_kuerzt_bei_der_kultur_vera_wolf_von_der_ig_kultur_wien_dlf_20261216_1542_ad8246d0.mp3?refId=kultur-heute-104",
+    "duration": "4 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:492c4213-4647-58e8-beab-849437616c34",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Draußen vor der Tür... - Israel. Kulturschaffende leiden unter intern. Ächtung",
+    "summary": "Gampert, Christian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-16T14:35:00.000Z",
+    "url": "https://www.deutschlandfunk.de/draussen-vor-der-tuer-israel-kulturschaffende-leiden-unter-intern-aechtung-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/draussen_vor_der_tuer_israel_kulturschaffende_leiden_unter_dlf_20261216_1535_ec7decdd.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:03e66721-9361-5a72-9146-215b5d6d6b82",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Lust an der Lücke: Ungespielt, ungelesen und ungesehen/ Julius Deutschbauer i.G",
+    "summary": "Richter, Marcus; Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-16T14:23:13.000Z",
+    "url": "https://www.deutschlandfunk.de/lust-an-der-luecke-ungespielt-ungelesen-und-ungesehen-julius-deutschbauer-i-g-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/lust_an_der_luecke_ungespielt_ungelesen_und_ungesehen_julius_dlf_20261216_1523_6278bae1.mp3?refId=kultur-heute-104",
+    "duration": "12 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d6f4ac72-180c-53cf-ad4f-b691b17a9430",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Lydia Grün, Präs Dt Musikrat zu Rundfunkstaatsvertrags in Sachsen-Anhalt",
+    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-16T14:17:30.000Z",
+    "url": "https://www.deutschlandfunk.de/lydia-gruen-praes-dt-musikrat-zu-rundfunkstaatsvertrags-in-sachsen-anhalt-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/lydia_gruen_praes_dt_musikrat_zu_rundfunkstaatsvertrags_in_dlf_20261216_1517_2274c8e3.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:52b6309e-4797-54e0-838c-054db3092547",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wer ist Martin Reichardt - Portrait des AfD Kultusminister in Sachsen Anhalt",
+    "summary": "Ottersbach, Niklas www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-16T14:10:20.000Z",
+    "url": "https://www.deutschlandfunk.de/wer-ist-martin-reichardt-portrait-des-afd-kultusminister-in-sachsen-anhalt-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/wer_ist_martin_reichardt_portrait_des_afd_kultusminister_in_dlf_20261216_1510_5771721b.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "10-minuten-wissen-kunst:6b21c606c923f293a1a2d29f",
     "source": "10-minuten-wissen-kunst",
     "sourceTitle": "10 Minuten Wissen – Kunst",
@@ -22,6 +152,31 @@
       "Kunst",
       "Geschichte",
       "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "ndr-being-the-beatles:rnd0-20529504987684755",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Schauspieler Bjarne Mädel im Talk über \"Prange 2 – Man ist ja jetzt Paar\"",
+    "summary": "Er ist Ernie in der Büro-Serie \"Stromberg\", Tatortreiniger Schotty - und jetzt wieder Prange: Schauspieler Bjarne Mädel nimmt Platz auf dem Roten Sofa und bringt die aktuelle Staffel des Comedy-Podcasts \"Barmbek Bump - Prange vs. Rohde\" mit. Im Gespräch bei uns wird es um die neuen Abenteuer seiner skurrilen Figuren gehen, um Humor zwischen Hafenkante und Wohnzimmer - und sicher auch darum, warum schief liegende Charaktere bei Bjarne Mädel so wunderbar aufgehoben sind.",
+    "date": "2026-12-15T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/schauspieler-bjarne-maedel-im-talk-ueber-prange-2-man-ist-ja-jetzt-paar,audio-3660364.html",
+    "image": "https://images.ndr.de/image/12413ea0-3c76-4626-bddd-2b405ba5b308/AAABonr1vuM/AAABnSStX0g/1x1-big/screenshot-277916.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1216/AU-20261216-1537-4900.mp3",
+    "duration": "40 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
     ],
     "language": "de"
   },
@@ -156,32 +311,6 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:d081c165-1d87-5388-b549-e9317767e10d",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Regisseur Matthias Glasner: Das Drama \"Sterben\" als Mehrteiler",
-    "summary": "Müller, Paulus www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-15T14:11:00.000Z",
-    "url": "https://www.deutschlandfunk.de/regisseur-matthias-glasner-das-drama-sterben-als-mehrteiler-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/15/regisseur_matthias_glasner_das_drama_sterben_als_mehrteiler_dlf_20261215_1511_4a441e61.mp3?refId=kultur-heute-104",
-    "duration": "8 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
     "id": "dlf-das-feature:c3a3e539-3034-5a70-a344-fe0d5c054976",
     "source": "dlf-das-feature",
     "sourceTitle": "Das Feature – Deutschlandfunk",
@@ -229,110 +358,6 @@
     "category": [
       "Musik",
       "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:ec0582f2-48a5-5a43-b3c4-6a748498116e",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Schließungen, Entlassungen, Kürzungen - Chiles Kulturwelt in Gefahr",
-    "summary": "Schumann, Peter B. www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-14T14:51:36.000Z",
-    "url": "https://www.deutschlandfunk.de/schliessungen-entlassungen-kuerzungen-chiles-kulturwelt-in-gefahr-102.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/schliessungen_entlassungen_kuerzungen_chiles_kulturwelt_in_dlf_20261214_1551_3f62ce11.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:d13815e4-c949-522f-9f66-b4e2a4c52ff6",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Ukrainisches Schifffahrtsmuseum bei russischem Angriff zerstört",
-    "summary": "Strecker, Nicole www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-14T14:43:20.000Z",
-    "url": "https://www.deutschlandfunk.de/ukrainisches-schifffahrtsmuseum-bei-russischem-angriff-zerstoert-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/ukrainisches_schifffahrtsmuseum_bei_russischem_angriff_dlf_20261214_1543_6c6179d5.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:6c770b1e-e56b-553d-9f3b-5351a0a5060f",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Wanderer über dem Nebelmeer\" - Hat C. D. Friedrich ihn wirklich selbst gemalt?",
-    "summary": "Koldehoff, Stefan www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-14T14:36:21.000Z",
-    "url": "https://www.deutschlandfunk.de/wanderer-ueber-dem-nebelmeer-hat-c-d-friedrich-ihn-wirklich-selbst-gemalt-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/wanderer_ueber_dem_nebelmeer_hat_c_d_friedrich_ihn_wirklich_dlf_20261214_1536_fc3fea4c.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:ddfbd584-c456-5e66-a6b2-d9a7fb45c120",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Eine gebrochene Frau\" - Drei Novellen von Simone de Beauvoir",
-    "summary": "Brinkmann, Sigrid www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-14T14:29:50.000Z",
-    "url": "https://www.deutschlandfunk.de/eine-gebrochene-frau-drei-novellen-von-simone-de-beauvoir-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/eine_gebrochene_frau_drei_novellen_von_simone_de_beauvoir_dlf_20261214_1529_3e3e91bf.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
     ],
     "language": "de"
   },
@@ -448,31 +473,6 @@
     "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/frontmann-von-feine-sahne-fischfilet-und-bestsellerautor-jan-monchi-gorkow,audio-3649256.html",
     "image": "https://images.ndr.de/image/5fe3f4de-7679-475c-b12d-3650aefae57c/AAABomEwv8Q/AAABnSStX0g/1x1-big/screenshot-275324.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1210/AU-20261210-2007-4000.mp3",
-    "duration": "34 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-6300678374085402",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Menschenforscherin und Fotografin Herlinde Koelbl",
-    "summary": "Mit Ende 30 wagte Herlinde Koelbl einen Neuanfang und wurde zur Menschenforscherin. Sie bringt sich das Fotografieren mit einer alten Kamera selbst bei, bald schon sind der \"Stern\", das \"ZEITmagazin\" und die \"New York Times\" ihre Auftraggeber. Herlinde Koelbls aktuelles Projekt rückt an Krebs erkrankte Frauen und Männer in die Mittelpunkt. Auf dem Roten Sofa berichtet sie davon.",
-    "date": "2026-12-09T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/menschenforscherin-und-fotografin-herlinde-koelbl,audio-3647592.html",
-    "image": "https://images.ndr.de/image/664dccc9-8dd5-46a3-92e2-bd8dd63d07b6/AAABolwxAU0/AAABnSStX0g/1x1-big/screenshot-274902.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1210/AU-20261210-0857-3100.mp3",
     "duration": "34 Min",
     "tags": [
       "beatles",
