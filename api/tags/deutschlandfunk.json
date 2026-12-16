@@ -1,5 +1,187 @@
 [
   {
+    "id": "dlf-kultur-heute:97a013f5-7eb8-5e7c-a028-5d8d22a2bfa6",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Virgil Abloh: The Codes\" - Ausstellung des Designers in New York",
+    "summary": "Robertz, Andreas www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-15T14:54:00.000Z",
+    "url": "https://www.deutschlandfunk.de/virgil-abloh-the-codes-ausstellung-des-designers-in-new-york-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/15/virgil_abloh_the_codes_ausstellung_des_designers_in_new_york_dlf_20261215_1554_e14eb950.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:5e44270d-ad28-5692-9075-6fb445c23555",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "US-Kunsthistoriker Michael Tymkiw wird neuer Direktor des documenta Instituts",
+    "summary": "Buchmann, Anja www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-15T14:45:00.000Z",
+    "url": "https://www.deutschlandfunk.de/us-kunsthistoriker-michael-tymkiw-wird-neuer-direktor-des-documenta-instituts-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/15/us_kunsthistoriker_michael_tymkiw_wird_neuer_direktor_des_dlf_20261215_1545_c74ce48a.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:aa3bb882-c380-5b80-8ca5-9f22bf469186",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Zümrüt Gülbay-Peischard: Saudämlich. Wie Dummheit unsere Gesellschaft gefährdet",
+    "summary": "Becker, Matthias www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-15T14:39:00.000Z",
+    "url": "https://www.deutschlandfunk.de/zuemruet-guelbay-peischard-saudaemlich-wie-dummheit-unsere-gesellschaft-gefaehrdet-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/15/zuemruet_guelbay_peischard_saudaemlich_wie_dummheit_unsere_dlf_20261215_1539_ad4ae641.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:385e835f-da26-5363-80b0-8b1173d338f1",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "KI-Ekel versus \"Human Made\" - Menschlichkeit als Gütesiegel",
+    "summary": "Müller, Paulus www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-15T14:27:00.000Z",
+    "url": "https://www.deutschlandfunk.de/ki-ekel-versus-human-made-menschlichkeit-als-guetesiegel-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/15/ki_ekel_versus_human_made_menschlichkeit_als_guetesiegel_dlf_20261215_1527_c548acdc.mp3?refId=kultur-heute-104",
+    "duration": "10 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:010a5eee-09fb-57cd-9501-d9367e008447",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Wie entsteht Literatur im Krieg? Zur Situation von Autor*innen in Gaza",
+    "summary": "Gerner, Martin www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-15T14:20:00.000Z",
+    "url": "https://www.deutschlandfunk.de/wie-entsteht-literatur-im-krieg-zur-situation-von-autor-innen-in-gaza-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/15/wie_entsteht_literatur_im_kriegzur_situation_von_autorinnen_dlf_20261215_1520_4945fe62.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d081c165-1d87-5388-b549-e9317767e10d",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Regisseur Matthias Glasner: Das Drama \"Sterben\" als Mehrteiler",
+    "summary": "Müller, Paulus www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-15T14:11:00.000Z",
+    "url": "https://www.deutschlandfunk.de/regisseur-matthias-glasner-das-drama-sterben-als-mehrteiler-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/15/regisseur_matthias_glasner_das_drama_sterben_als_mehrteiler_dlf_20261215_1511_4a441e61.mp3?refId=kultur-heute-104",
+    "duration": "8 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-das-feature:c3a3e539-3034-5a70-a344-fe0d5c054976",
+    "source": "dlf-das-feature",
+    "sourceTitle": "Das Feature – Deutschlandfunk",
+    "type": "rss",
+    "title": "Der Schattenfuchs",
+    "summary": "Ein Fuchs geht um in Moabit. Seit das Tier einen Spielplatz im Berliner Stadtteil frequentiert, ist auch die menschliche Nachbarschaft nicht mehr die gleiche. Ein Jahr lang hat die Autorin das Zusammenleben der Spezies belauscht. <br> <br><strong>Das erwartet euch in dieser Folge: </strong><br>Ein Fuchs, mehrere Füchse, Fuchskinder – schattenhaft huschen die kleinen Raubtiere durch unsere Menschenwelt, die auch die ihre ist. Falls wir sie wahrnehmen, sehen wir sie mit Faszination, manchmal auch mit Angst. Sogar tagsüber sitzt er auf dem Autodach, liegt auf dem Klettergerüst, schläft im Gebüsch. Nutzt nachts unsere Wege und Bauwerke und lebt sein Leben, stirbt sein Sterben. Das Tier hat ein gewisses Image: listig, schlau, verschlagen und schwer zu greifen. Oder auch schön, anmutig, elegant und mystisch. Diese kulturellen Zuschreibungen haften dem Tier an, ohne dass es davon weiß. Es ahnt nichts von den Liedern, Gedichten und Märchen, die wir Menschen mit ihm verbinden. Selbst ist der Fuchs eher schweigsam, seine Stimme erhebt sich nur selten über dem Lärm der Großstadt und im Chor der anderen Stadttiere. <br> <br>+++++ <br> <br><strong>Mehr zum Thema in der Deutschlandfunk-App: </strong><br><a href=\"https://www.hoerspielundfeature.de/nutztiere-renate-beatrix-und-sau-6614-100.html\" rel=\"noopener\" target=\"_blank\">Von der gleichen Autorin: Ein Feature über das Leben von Nutztieren </a><br> <br>+++++ <br> <br>Christiane Seiler ist Radio-Autorin und Übersetzerin. Zahlreiche ihrer Features behandeln das Verhältnis zwischen Mensch und Tier sowie Kriegs- und Gewalterfahrungen. 2018 erhielt sie den n-ost Reportagepreis. Zuletzt „Gewalt gegen Frauen – Wenn Partner zur Gefahr werden“ (SWR 2025). <br> <br>+++++<br><br>Mit Max von Pufendorf und der Autorin <br>Ton und Technik: Martin Offik <br>Redaktion: Ingo Kottkamp <br>Regie: die Autorin <br>Deutschlandfunk 2026 <br> <br>+++++<br><br><strong>Unser Podcast-Tipp:</strong><br><a href=\"https://www.deutschlandfunk.de/doku-serie-100.html#abonnieren\" rel=\"noopener\" target=\"_blank\">Dlf Doku Serien</a><br><br>+++++<br>Wenn Euch <a href=\"https://www.deutschlandfunk.de/dlf-doku-100.html\" rel=\"noopener\" target=\"_blank\">Dlf Doku</a> gefällt, abonniert uns und empfehlt uns weiter. Feedback gerne an hoererservice@deutschlandradio.de</a>.<br><br>Noch mehr spannende Podcasts gibt‘s in der <a href=\"https://www.deutschlandfunk.de/apps-100.html\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>. Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
+    "date": "2026-12-15T07:05:00.000Z",
+    "url": "https://www.hoerspielundfeature.de/der-schattenfuchs-100.html",
+    "image": "https://bilder.deutschlandfunk.de/ad/f7/73/9d/adf7739d-89ef-48b4-a045-3a8851bd43e7/der-schattenfuchs-feature-bild-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/19/der_schattenfuchs_drk_20261219_1805_7df1ac42.mp3?refId=das-feature-104",
+    "duration": "55 Min",
+    "tags": [
+      "feature",
+      "dokumentation",
+      "gesellschaft",
+      "kultur",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Gesellschaft",
+      "Kultur",
+      "Feature"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:ec0582f2-48a5-5a43-b3c4-6a748498116e",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -104,58 +286,6 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:cf7fd9fd-158f-588f-8bae-9de5a0478ee1",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Vom Aufstieg gefälschter Luxusmode - Autorin und Kolumnistin Laura Ewert i.G,",
-    "summary": "Müller, Paulus; Kröger, Jasmin www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-14T14:17:55.000Z",
-    "url": "https://www.deutschlandfunk.de/vom-aufstieg-gefaelschter-luxusmode-autorin-und-kolumnistin-laura-ewert-i-g-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/vom_aufstieg_gefaelschter_luxusmode_autorin_und_kolumnistin_dlf_20261214_1517_1c3d4524.mp3?refId=kultur-heute-104",
-    "duration": "12 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:dc04ae12-51d8-5ddb-844d-85e37afce230",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Faschistische Symbole im Landtag? Kommunikationswissenschaftler Simon Strick",
-    "summary": "Müller, Paulus www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-14T14:11:55.000Z",
-    "url": "https://www.deutschlandfunk.de/faschistische-symbole-im-landtag-kommunikationswissenschaftler-simon-strick-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/faschistische_symbole_im_landtag_dlf_20261214_1511_e43ae3a3.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
     "id": "dlf-tatort-kunst:0247ee24-63e7-500d-aaa2-be5e7bc93748",
     "source": "dlf-tatort-kunst",
     "sourceTitle": "Tatort Kunst – Deutschlandfunk",
@@ -178,110 +308,6 @@
       "Kunst",
       "Kultur",
       "True Crime"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:5138acf1-3a7e-5c9e-969f-a1ec43aec004",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Waschbären, Wildschweine, Windhunde\" im Georg Kolbe Museum",
-    "summary": "Reber, Simone www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:50:52.000Z",
-    "url": "https://www.deutschlandfunk.de/waschbaeren-wildschweine-windhunde-im-georg-kolbe-museum-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/waschbaeren_wildschweine_windhunde_im_georg_kolbe_museum_dlf_20261213_1450_aaf93086.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:74d70ac3-0890-50eb-950d-d9c24e0db664",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Sophie Calle als Grenzgängerin der Künste: \"Erinnerungen an Ostberlin\"",
-    "summary": "Schoeß, Marie www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:44:18.000Z",
-    "url": "https://www.deutschlandfunk.de/sophie-calle-als-grenzgaengerin-der-kuenste-erinnerungen-an-ostberlin-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/sophie_calle_als_grenzgaengerin_der_kuenste_erinnerungen_an_dlf_20261213_1444_19f7d3cd.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:036b9d47-c529-5f45-a309-da5a1942b01f",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wenn die KI Regie führt - \"Gods Don't Give Gifts\" in US-Kinos",
-    "summary": "Kastrup, Dennis www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:35:53.000Z",
-    "url": "https://www.deutschlandfunk.de/wenn-die-ki-regie-fuehrt-gods-don-t-give-gifts-in-us-kinos-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/wenn_die_ki_regie_fuehrt_gods_dont_give_gifts_in_us_kinos_dlf_20261213_1435_68f62d95.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:d87b44f1-bfd8-5bd3-a227-8fe968b5241f",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Deutscher Film und Filmförderung: Aufbruch oder Strohfeuer?",
-    "summary": "Berndt, Christian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-13T13:29:25.000Z",
-    "url": "https://www.deutschlandfunk.de/deutscher-film-und-filmfoerderung-aufbruch-oder-strohfeuer-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/13/deutscher_film_und_filmfoerderung_aufbruch_oder_strohfeuer_dlf_20261213_1429_b3f3e008.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
     ],
     "language": "de"
   },
@@ -1142,32 +1168,6 @@
       "Geschichte",
       "Gesellschaft",
       "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-das-feature:a0eaebba-8b25-5386-86b1-676a31cec901",
-    "source": "dlf-das-feature",
-    "sourceTitle": "Das Feature – Deutschlandfunk",
-    "type": "rss",
-    "title": "Polarisiert - Wie die Weltpolitik Spitzbergen verändert",
-    "summary": "Seit 2022 herrscht auf Spitzbergen in der Arktis ein neuer Kalter Krieg. Die Ukrainerin Valeriya floh, weil Nachbarn sie für eine Spionin hielten. Wolfgang, ein Deutscher, fand auf der russischen Seite der Insel seine neue politische Heimat.<br><br><strong>Das erwartet Euch in dieser Episode:</strong><br>Spitzbergen – eine Insel auf 78 Grad Nord. Mehr Eisbären als Einwohner. Lange lebten Norweger und Russen in Harmonie, unbehelligt von den geopolitischen Zerwürfnissen auf dem Festland. Doch auf den Ukraine-Krieg folgten Sanktionen, Boykott und Misstrauen.<br>Die Ukrainerin Valeriya und Wolfgang, ein Deutscher, entscheiden sich jeweils, die Seite zu wechseln, ihrer alten Heimat den Rücken zu kehren. Zwei gegensätzliche Biografien – sinnbildlich für die Polarisierung Spitzbergens. Und über all dem schwebt die Angst vor dem NATO-Bündnisfall.<br><br>+++++<br><br><strong>Es kommen zu Wort:</strong><br><br><ul><li>Serafima Andreeva, Politikwissenschaftlerin Fridtjof Nansen Institut</li><li>Terje Aunevik, Bürgermeister Longyearbyen</li></ul>+++++<br><br><strong>Mehr zum Thema in der Deutschlandfunk-App:</strong><br><br><ul><li><a href=\"https://www.hoerspielundfeature.de/spielball-erde-1-7-spitzbergen-vom-denken-und-handeln-im-eis-100.html\" rel=\"noopener\" target=\"_blank\">Spielball Erde - Spitzbergen: Vom Denken und Handeln im Eis</a></li><li><a href=\"https://www.hoerspielundfeature.de/drift-100.html\" rel=\"noopener\" target=\"_blank\">Drift - Hörspiel über russisch-norwegische Begegnungen </a></li></ul>+++++<br><br>Laura Höring ist Journalistin mit Schwerpunkt Außenpolitik und arbeitet für den Bayerischen Rundfunk, das Y-Kollektiv, DIE ZEIT und die Süddeutsche Zeitung. Ausgebildet an der Deutschen Journalistenschule.<br>Viktar Vasileuski ist freier Journalist, u.a. für DIE ZEIT, Stern, Süddeutsche Zeitung und Cosmo. Seine Arbeitsschwerpunkte liegen auf Außenpolitik, Reportagen und Podcasts. <br><br>+++++<br><br>Regie: Laura Höring und Viktar Vasileuski<br>Ton: Alexander Brennecke<br>Redaktion: Wolfgang Schiller<br>Deutschlandfunk 2016<br><br>+++++<br><br>Unser Podcast-Tipp:<br><a href=\"https://www.deutschlandfunk.de/doku-serie-100.html#abonnieren\" rel=\"noopener\" target=\"_blank\">Dlf Doku Serien</a><br><br>+++++<br>Wenn Euch <a href=\"https://www.deutschlandfunk.de/dlf-doku-100.html\" rel=\"noopener\" target=\"_blank\">Dlf Doku</a> gefällt, abonniert uns und empfehlt uns weiter. Feedback gerne an hoererservice@deutschlandradio.de</a>.<br><br>Noch mehr spannende Podcasts gibt‘s in der <a href=\"https://www.deutschlandfunk.de/apps-100.html\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>. Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
-    "date": "2026-10-27T18:15:00.000Z",
-    "url": "https://www.hoerspielundfeature.de/feature-polarisiert-100.html",
-    "image": "https://bilder.deutschlandfunk.de/fb/99/59/db/fb9959db-82fa-41fe-9c00-84699d5f95a2/bild-fuer-feature-polarisiert-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/10/27/polarisiert_wie_die_weltpolitik_spitzbergen_veraendert_dlf_20261027_1915_6cd82943.mp3?refId=das-feature-104",
-    "duration": "49 Min",
-    "tags": [
-      "feature",
-      "dokumentation",
-      "gesellschaft",
-      "kultur",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Gesellschaft",
-      "Kultur",
-      "Feature"
     ],
     "language": "de"
   },

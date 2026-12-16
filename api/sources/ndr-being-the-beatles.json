@@ -1,5 +1,30 @@
 [
   {
+    "id": "ndr-being-the-beatles:rnd0-8377483614139694",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Er zählt zu den herausragenden Pianisten der Gegenwart: Igor Levit",
+    "summary": "Igor Levit zählt zu den herausragenden Pianisten der Gegenwart und gilt als einer der großartigsten Beethoven-Interpreten weltweit. Übernächstes Jahr übernimmt Levit die Klavierprofessur am Mozarteum in Salzburg, wo er schon als Student die Sommerakademie besuchte. Bekannt ist Igor Levit auch für sein gesellschaftspolitisches Engagement und seinen Kampf gegen Rechtsradikalismus und Antisemitismus. Darüber werden wir mit ihm auf dem Roten Sofa sprechen. Aber auch über sein neugegründetes Musiklabel „No Silence“. Und natürlich wird Igor Levit bei uns auftreten.",
+    "date": "2026-12-14T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/er-zaehlt-zu-herausragenden-pianisten-der-gegenwart-igor-levit,audio-3657136.html",
+    "image": "https://images.ndr.de/image/9543904c-38c5-480b-9fcb-4bfc359bc125/AAABonX8tJ4/AAABnSStX0g/1x1-big/screenshot-277184.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1215/AU-20261215-0941-5900.mp3",
+    "duration": "41 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
     "id": "ndr-being-the-beatles:rnd0-8820477458249003",
     "source": "ndr-being-the-beatles",
     "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
@@ -111,31 +136,6 @@
     "image": "https://images.ndr.de/image/664dccc9-8dd5-46a3-92e2-bd8dd63d07b6/AAABolwxAU0/AAABnSStX0g/1x1-big/screenshot-274902.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1210/AU-20261210-0857-3100.mp3",
     "duration": "34 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-9685412234056662",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Schauspieler und Social Media-Stars: Elena Uhlig und Fritz Karl",
-    "summary": "Ihre chaotisch-charmanten Geschichten aus dem Alltag teilen Elena Uhlig und Fritz Karl emsig auf Social Media. Nach vielen, vielen Jahren des wilden Zusammenlebens entschlossen sie sich 2023 zum standesamtlich besiegelten Bund und präsentieren dessen Folgen aktuell auf der Bühne: \"Die Ehe - eine feindliche Übernahme\" heißt ihr Programm, das selbstverständlich inspiriert von allerlei eigenen Erfahrungen eine Mischung aus Lesung und darstellerischer Glanzleistung bietet.",
-    "date": "2026-12-08T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/schauspieler-und-social-media-stars-elena-uhlig-und-fritz-karl,audio-3644730.html",
-    "image": "https://images.ndr.de/image/e9b76e58-6e14-4542-9702-96e9c51f41ee/AAABolbRhOc/AAABnSStX0g/1x1-big/screenshot-274190.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1208/AU-20261208-2152-4700.mp3",
-    "duration": "38 Min",
     "tags": [
       "beatles",
       "popgeschichte",
