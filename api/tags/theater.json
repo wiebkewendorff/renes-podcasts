@@ -1,5 +1,57 @@
 [
   {
+    "id": "dlf-kultur-heute:80f76978-e9be-5b58-bb01-40009e6c4b0e",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Andrzej Stasiuk: \"Der Fluss der Kindheit\"",
+    "summary": "Schoeß, Marie www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-16T14:53:21.000Z",
+    "url": "https://www.deutschlandfunk.de/andrzej-stasiuk-der-fluss-der-kindheit-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/andrzej_stasiuk_der_fluss_der_kindheit_dlf_20261216_1553_b6870b87.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:8ff529af-d1c2-5f55-a6ea-104b68b8093f",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Gendern erhitzt die Gemüter",
+    "summary": "Reinhardt, Anja www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-16T14:46:00.000Z",
+    "url": "https://www.deutschlandfunk.de/gendern-erhitzt-die-gemueter-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/gendern_erhitzt_die_gemueter_dlf_20261216_1546_7384896b.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:59343df9-6749-58b5-a854-1851fac95951",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -104,6 +156,32 @@
     "language": "de"
   },
   {
+    "id": "dlf-kultur-heute:dae06827-7c37-5152-aa6b-fb9f8eda126c",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kultur aktuell, komplette Sendung vom 16.12.2026",
+    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-16T14:15:54.000Z",
+    "url": "https://www.deutschlandfunk.de/kultur-aktuell-komplette-sendung-vom-16-12-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/kultur_aktuell_komplette_sendung_vom_16122026_dlf_20261216_1515_8e81f1bc.mp3?refId=kultur-heute-104",
+    "duration": "50 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:52b6309e-4797-54e0-838c-054db3092547",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -167,84 +245,6 @@
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/15/us_kunsthistoriker_michael_tymkiw_wird_neuer_direktor_des_dlf_20261215_1545_c74ce48a.mp3?refId=kultur-heute-104",
     "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:aa3bb882-c380-5b80-8ca5-9f22bf469186",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Zümrüt Gülbay-Peischard: Saudämlich. Wie Dummheit unsere Gesellschaft gefährdet",
-    "summary": "Becker, Matthias www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-15T14:39:00.000Z",
-    "url": "https://www.deutschlandfunk.de/zuemruet-guelbay-peischard-saudaemlich-wie-dummheit-unsere-gesellschaft-gefaehrdet-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/15/zuemruet_guelbay_peischard_saudaemlich_wie_dummheit_unsere_dlf_20261215_1539_ad4ae641.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:385e835f-da26-5363-80b0-8b1173d338f1",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "KI-Ekel versus \"Human Made\" - Menschlichkeit als Gütesiegel",
-    "summary": "Müller, Paulus www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-15T14:27:00.000Z",
-    "url": "https://www.deutschlandfunk.de/ki-ekel-versus-human-made-menschlichkeit-als-guetesiegel-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/15/ki_ekel_versus_human_made_menschlichkeit_als_guetesiegel_dlf_20261215_1527_c548acdc.mp3?refId=kultur-heute-104",
-    "duration": "10 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:010a5eee-09fb-57cd-9501-d9367e008447",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wie entsteht Literatur im Krieg? Zur Situation von Autor*innen in Gaza",
-    "summary": "Gerner, Martin www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-15T14:20:00.000Z",
-    "url": "https://www.deutschlandfunk.de/wie-entsteht-literatur-im-krieg-zur-situation-von-autor-innen-in-gaza-102.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/15/wie_entsteht_literatur_im_kriegzur_situation_von_autorinnen_dlf_20261215_1520_4945fe62.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
     "tags": [
       "kultur",
       "theater",
