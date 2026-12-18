@@ -1,5 +1,28 @@
 [
   {
+    "id": "zeitzeichen:d96d54348894bcaa7e9e360ef7958807",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Immer wieder Rettung in höchster Not: Steven Spielbergs Kino",
+    "summary": "<p>Er gilt als Erfinder des Blockbusters, als Meister des Abenteuerkinos - aber der Regisseur Steven Spielberg (geb. am 18.12.1946) beherrscht auch die leisen Töne.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Christian Kosfeld:</strong><br><ul><li>wie Steven Spielberg in der Schule gemobbt wird</li><li>und wie er sich dagegen wehrt, </li><li>über die chaotischen Dreharbeiten zu \"Der weiße Hai\"</li><li>wie sich Steven Spielberg für gesellschaftlichen Dialog einsetzt,</li><li>warum sein Film \"Die Fabelmans\" eine Hommage an seine Eltern ist.</li></ul><br>Schon als Zehnjähriger dreht Steven Spielberg Filme, die Kamera hat er von seinem Vater geschenkt bekommen. Gut zehn Jahre später erhält er seinen ersten Vertrag in Hollywood. Mit \"Duell\", einem Thriller über einen Handelsreisenden, der von einem mysteriösen Lkw verfolgt wird, schafft Spielberg 1971 seinen Durchbruch. <br><br>Es folgen Welterfolge wie \"Der weiße Hai\", \"E.T.\", \"Jurassic Park\" und die \"Indiana Jones-Reihe\". Spielberg steht lange für Action- und Unterhaltungskino. Doch er kann auch anders: In \"Schindlers Liste\" inszeniert er die Geschichte des Unternehmers Oskar Schindler, der jüdische Menschen vor dem Holocaust rettet. Der Film wird 1994 mit sieben Oscars ausgezeichnet.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Jörg Breitenfeld, Autor (Steven Spielberg Chroniken)</li><li>Jörg Breitenfeld und Jörg Liemann: Steven Spielberg - Tiefenscharfe Analysen. Berlin 2018. </li><li>Georg Seeßlen: Steven Spielberg und seine Filme. Marburg 2016 </li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Stichtag: <a href=\"https://www1.wdr.de/stichtag/stichtag-oscars-schindlers-liste-100.html\" rel=\"noopener\" target=\"_blank\">22.03.1994 - Film \"Schindlers Liste\" mit sieben Oscars ausgezeichnet</a></li><li>Stichtag: <a href=\"https://www1.wdr.de/stichtag/stichtag6680.html\" rel=\"noopener\" target=\"_blank\">11.06.1982 - \"E.T.\" kommt in die US-Kinos</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-weisser-hai-100.html\" rel=\"noopener\" target=\"_blank\">18.12.1975 - Der Film \"Der weiße Hai\" kommt in die deutschen Kinos</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/emilie-schindler-100.html\" rel=\"noopener\" target=\"_blank\">22.10.1907 - Geburtstag von Emilie Schindler</a></li><li>Planet Wissen: <a href=\"https://www1.wdr.de/www.planet-wissen.de/kultur/metropolen/los_angeles_stadt_der_engel/pwiehollywoodmythosundrealitaet100.html\" rel=\"noopener\" target=\"_blank\">Hollywood - Mythos und Realität</a></li></ul><br><strong>Hörtipp: </strong><br>Das Hörbuch \"<a href=\"https://1.ard.de/paranoia-in-hollywood?cp=zeitzeichen\" rel=\"noopener\" target=\"_blank\">Paranoia in Hollywood</a>\"<br><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macher hinter diesem Zeitzeichen: </strong><br>Autor: Christian Kosfeld<br>Redaktion: Frank Zirpins",
+    "date": "2026-12-18T05:00:58.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-immer-wieder-rettung-in-hoechster-not-steven-spielbergs-kino-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/steven-spielberg-148~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/16/8f65eeed-14a3-4490-910a-e32887549796/8f65eeed-14a3-4490-910a-e32887549796_MP3-128.mp3",
+    "duration": "16 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "zeitzeichen:adfbbe4ed38d050f0eb6fa49df7e6766",
     "source": "zeitzeichen",
     "sourceTitle": "WDR Zeitzeichen",
@@ -194,29 +217,6 @@
     "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-die-guadalupe-mexikos-verehrte-jungfrau-maria-100.html",
     "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/juan-diego-100~_v-Podcast.jpg",
     "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/04/09a363b0-60fa-42e4-a156-3a0ac736c4bd/09a363b0-60fa-42e4-a156-3a0ac736c4bd_MP3-128.mp3",
-    "duration": "15 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeitzeichen:ea6ac7da57e43310e58088d7dd598528",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Hotel California: wo der amerikanische Traum zur Falle wird",
-    "summary": "<p>Am 8.12.1976 veröffentlichen die \"Eagles\" ihr erfolgreichstes Studioalbum. Hinter dem sonnigen Westcoast-Sound lauern Einsamkeit, Exzess und die Schattenseiten des Erfolgs.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Philip Ritter:</strong><br><ul><li>wie in einem besonderen Moment in Malibu Musikgeschichte geschrieben wird,</li><li>wie der Club \"The Troubadour \" zum Ausgangspunkt der Eagles-Geschichte wird,</li><li>und warum Eagles -Sänger Glenn Frey eine \"unüberbrückbare Kluft\" zwischen der Band und der amerikanischen \"Ostküsten-Presse\" beklagt.</li></ul><br>1972 veröffentlichen die Eagles ihr Debüt-Album. Einer der Songs heißt \" Take it Easy \". Die Nummer landet auf Platz 12 der US - Charts - nicht schlecht für den Anfang.<br><br>1973 produziert die Band mit dem zweiten Album \"Desperado\" eher einen Flop. Der Durchbruch gelingt erst mit dem Nachfolger \" On the Border \". Ihr viertes Album \" One of These Nights \" stürmt sogar weltweit die Charts. <br><br>Die fünfte Platte soll nichts Geringeres als ein Meisterwerk werden. Ein Juwel, an dem selbst die Journalisten nicht rumnörgeln können. So lautet zumindest der Plan der kreativen Köpfe der Band, Don Henley und Glenn Frey.<br><br>Auf diesem Album kommt die Band dann düsterer daher, lässt den gefälligen Country-Rock erst einmal hinter sich. Ihre Texte haben mehr Tiefe. Und die Kritiker? Als \"Hotel California\" am 8. Dezember 1976 erscheint, sind sie trotzdem mal wieder weniger hingerissen, als Henley und Frey hoffen.<br><br>Beim Publikum ist die Platte ein Riesenerfolg - an den die Band später nicht mehr anknüpfen kann. 1980 trennen sich die Eagles. Aber sie kommen 1994 noch einmal zusammen und spielen - in veränderter Besetzung - bis heute Live-Konzerte.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Maik Brüggemeyer, Musikjournalist, \"Rolling Stone\"</li><li>Udo Dahmen, Popmusik-Experte, ehem. Geschäftsführer der Popakademie Baden-Württemberg</li><li>Mick Wall: Eagles - Dark Desert Highway - How America’s Dream Band Turned into a Nightmare . London 2023</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-charles-manson-100.html\" rel=\"noopener\" target=\"_blank\">29.03.1971: Todesurteil gegen den Sektenführer Charles Manson</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/nordamerika/die_geschichte_kaliforniens/pwwbdiegeschichtekaliforniens100.html\" rel=\"noopener\" target=\"_blank\">Kalifornien</a></li><li>Planet Wissen: <a href=\"https://www.planet-wissen.de/kultur/metropolen/los_angeles_stadt_der_engel/pwwblosangelesstadtderengel100.html\" rel=\"noopener\" target=\"_blank\">Los Angeles</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Philip Ritter<br>Redaktion: Christoph Tiegel, Greta Hey",
-    "date": "2026-12-08T05:00:38.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-hotel-california-wo-der-amerikanische-traum-zur-falle-wird-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-album-hotel-california-100~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/03/bd349108-8ec8-462f-bb42-c48b75909582/bd349108-8ec8-462f-bb42-c48b75909582_MP3-128.mp3",
     "duration": "15 Min",
     "tags": [
       "geschichte",

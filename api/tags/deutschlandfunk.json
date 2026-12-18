@@ -1,5 +1,188 @@
 [
   {
+    "id": "dlf-kultur-heute:12fd7c9b-eb42-529e-bd57-8afd70edbfd9",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kein Geld für Pina Bausch, Proteste bei Harry Potter",
+    "summary": "Plodroch, Ina www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-17T14:43:12.000Z",
+    "url": "https://www.deutschlandfunk.de/kein-geld-fuer-pina-bausch-proteste-bei-harry-potter-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/kein_geld_fuer_pina_bausch_proteste_bei_harry_potter_dlf_20261217_1543_00b1fd56.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:ee845b82-29e5-5c56-bec7-806203694aad",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kanarische Pfeifsprache im Game - SILBO",
+    "summary": "Plekat, Sara-Marie www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-17T14:38:00.000Z",
+    "url": "https://www.deutschlandfunk.de/kanarische-pfeifsprache-im-game-silbo-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/kanarische_pfeifsprache_im_game_silbo_dlf_20261217_1538_f2aa6cdc.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:4e8e146b-917e-5a70-888b-d094a0a16a31",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "T. Bachmann, M. Volken: \"Nicht gebaut. Verflogene Träume, geplatzte Projekte\"",
+    "summary": "Kuhlmann, Michael www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-17T14:32:59.000Z",
+    "url": "https://www.deutschlandfunk.de/t-bachmann-m-volken-nicht-gebaut-verflogene-traeume-geplatzte-projekte-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/t_bachmannm_volken_nicht_gebaut_verflogene_traeume_geplatzte_dlf_20261217_1532_d6a6f291.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:ee1692c5-35ec-587d-a310-d32128085614",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Science-Fiction-Spektakel des Jahres - Dune 3",
+    "summary": "Farzanefar, Amin; Nicodemus, Katja www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-17T14:21:32.000Z",
+    "url": "https://www.deutschlandfunk.de/science-fiction-spektakel-des-jahres-dune-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/science_fiction_spektakel_des_jahres_dune_3_dlf_20261217_1521_d2a1d1d3.mp3?refId=kultur-heute-104",
+    "duration": "11 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:8fdb4417-39eb-53b3-953f-7003bc86a845",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Millionenkürzungen in Nürnberg - Ist die Kunsthalle noch zu retten?",
+    "summary": "Lettenbauer, Susanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-17T14:15:02.000Z",
+    "url": "https://www.deutschlandfunk.de/millionenkuerzungen-in-nuernberg-ist-die-kunsthalle-noch-zu-retten-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/millionenkuerzungen_in_nuernberg_ist_die_kunsthalle_noch_zu_dlf_20261217_1515_f79c4ed1.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:9ac94eca-67bf-58d7-9c71-f72794c9d864",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "27 Jahre Urheberrechtsstreit Pelham-Kraftwerk beendet - und nun?",
+    "summary": "Köhler, Michael; Döhl, Frédéric www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-17T14:10:36.000Z",
+    "url": "https://www.deutschlandfunk.de/27-jahre-urheberrechtsstreit-pelham-kraftwerk-beendet-und-nun-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/27_jahre_urheberrechtsstreit_pelham_kraftwerk_beendet_und_dlf_20261217_1510_5a96dee4.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-der-rest-ist-geschichte:https-podcast-mp3-dradio-de-podcast-2026-07-09-drig-empfiehlt-das-kalenderblatt-dlf-20260709-1300-df6cc12d-mp3-refid-deutschlandfunk-der-rest-ist-geschichte-100",
+    "source": "dlf-der-rest-ist-geschichte",
+    "sourceTitle": "Der Rest ist Geschichte – Deutschlandfunk",
+    "type": "rss",
+    "title": "DRiG empfiehlt - Hört Euch doch mal das Kalenderblatt an!",
+    "summary": "Euer Geschichtspodcast „Der Rest ist Geschichte“ macht diese Woche Pause. Für die Zwischenzeit empfehlen wir Euch ein anderes Format: Im \"Kalenderblatt\" gibt es jeden Tag ein Stück Geschichte - von Weltkrieg bis Widerstand, von Elvis bis Erfindungen.<br><br><a href=\"https://www.deutschlandfunkkultur.de/kalenderblatt-102.html\" rel=\"noopener\" target=\"_blank\">Das Kalenderblatt</a><br><br>+++++<br><br>Wenn Euch \"Der Rest ist Geschichte\" gefällt, abonniert uns und empfehlt uns weiter. Für Kritik, Fragen und Anregungen schickt uns eine E-Mail an derrestistgeschichte@deutschlandfunk.de</a>.<br><br>+++++<br><br>Noch mehr spannende Podcasts gibt’s in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.  <br>Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
+    "date": "2026-12-17T12:00:00.000Z",
+    "url": "https://www.deutschlandfunk.de/drig-empfiehlt-das-kalenderblatt-100.html",
+    "image": "https://bilder.deutschlandfunk.de/78/81/22/22/78812222-6242-4881-a651-902260b6919d/hosts-der-rest-ist-geschichte-tran-biesler-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/07/09/drig_empfiehlt_das_kalenderblatt_dlf_20260709_1300_df6cc12d.mp3?refId=deutschlandfunk-der-rest-ist-geschichte-100",
+    "duration": "2 Min",
+    "tags": [
+      "geschichte",
+      "zeitgeschichte",
+      "gesellschaft",
+      "politik",
+      "bildung",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Geschichte",
+      "Gesellschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:80f76978-e9be-5b58-bb01-40009e6c4b0e",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -89,162 +272,6 @@
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/draussen_vor_der_tuer_israel_kulturschaffende_leiden_unter_dlf_20261216_1535_ec7decdd.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:03e66721-9361-5a72-9146-215b5d6d6b82",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Lust an der Lücke: Ungespielt, ungelesen und ungesehen/ Julius Deutschbauer i.G",
-    "summary": "Richter, Marcus; Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-16T14:23:13.000Z",
-    "url": "https://www.deutschlandfunk.de/lust-an-der-luecke-ungespielt-ungelesen-und-ungesehen-julius-deutschbauer-i-g-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/lust_an_der_luecke_ungespielt_ungelesen_und_ungesehen_julius_dlf_20261216_1523_6278bae1.mp3?refId=kultur-heute-104",
-    "duration": "12 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:d6f4ac72-180c-53cf-ad4f-b691b17a9430",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Lydia Grün, Präs Dt Musikrat zu Rundfunkstaatsvertrags in Sachsen-Anhalt",
-    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-16T14:17:30.000Z",
-    "url": "https://www.deutschlandfunk.de/lydia-gruen-praes-dt-musikrat-zu-rundfunkstaatsvertrags-in-sachsen-anhalt-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/lydia_gruen_praes_dt_musikrat_zu_rundfunkstaatsvertrags_in_dlf_20261216_1517_2274c8e3.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:dae06827-7c37-5152-aa6b-fb9f8eda126c",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kultur aktuell, komplette Sendung vom 16.12.2026",
-    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-16T14:15:54.000Z",
-    "url": "https://www.deutschlandfunk.de/kultur-aktuell-komplette-sendung-vom-16-12-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/kultur_aktuell_komplette_sendung_vom_16122026_dlf_20261216_1515_8e81f1bc.mp3?refId=kultur-heute-104",
-    "duration": "50 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:52b6309e-4797-54e0-838c-054db3092547",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wer ist Martin Reichardt - Portrait des AfD Kultusminister in Sachsen Anhalt",
-    "summary": "Ottersbach, Niklas www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-16T14:10:20.000Z",
-    "url": "https://www.deutschlandfunk.de/wer-ist-martin-reichardt-portrait-des-afd-kultusminister-in-sachsen-anhalt-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/wer_ist_martin_reichardt_portrait_des_afd_kultusminister_in_dlf_20261216_1510_5771721b.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:97a013f5-7eb8-5e7c-a028-5d8d22a2bfa6",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Virgil Abloh: The Codes\" - Ausstellung des Designers in New York",
-    "summary": "Robertz, Andreas www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-15T14:54:00.000Z",
-    "url": "https://www.deutschlandfunk.de/virgil-abloh-the-codes-ausstellung-des-designers-in-new-york-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/15/virgil_abloh_the_codes_ausstellung_des_designers_in_new_york_dlf_20261215_1554_e14eb950.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:5e44270d-ad28-5692-9075-6fb445c23555",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "US-Kunsthistoriker Michael Tymkiw wird neuer Direktor des documenta Instituts",
-    "summary": "Buchmann, Anja www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-15T14:45:00.000Z",
-    "url": "https://www.deutschlandfunk.de/us-kunsthistoriker-michael-tymkiw-wird-neuer-direktor-des-documenta-instituts-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/15/us_kunsthistoriker_michael_tymkiw_wird_neuer_direktor_des_dlf_20261215_1545_c74ce48a.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
     "tags": [
       "kultur",
       "theater",
@@ -1246,33 +1273,6 @@
     ],
     "category": [
       "Wissenschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-der-rest-ist-geschichte:7acd6d43-2607-579a-9052-746029cb83e1",
-    "source": "dlf-der-rest-ist-geschichte",
-    "sourceTitle": "Der Rest ist Geschichte – Deutschlandfunk",
-    "type": "rss",
-    "title": "Diplomatiegeschichte - Reden statt Schießen",
-    "summary": "„Lieber tausend Stunden verhandeln als eine Minute Krieg führen“: So oder so ähnlich soll das einmal Bundeskanzler Helmut Schmidt gesagt haben. Krisen und Kriege gab es damals auch. Trotzdem scheint es die Diplomatie heute schwerer zu haben.<br><br><strong>Das erwartet Euch in dieser Folge:</strong><br><br>(02:00) Die Regelwelt der Botschafter<br>(08:30) Das Wiener Übereinkommen von 1961<br>(15:02) Wurzeln der Diplomatie in der Antike<br>(22:30) Der Wiener Kongress (1814-1815)<br>(29:50) Diplomatie im Kalten Krieg<br>(39:30) Berufsdiplomaten und andere Unterhändler<br><br><strong>Unsere Gäste in dieser Folge:</strong><br><br><ul><li><strong>Volker Stanzel</strong> war Botschafter in Japan und China, er arbeitet heute zu politikwissenschaftlichen Themen.</li></ul><br><ul><li><strong>Susanne Schattenberg</strong> ist Professorin für Zeitgeschichte an der Universität Bremen, sie hat sich intensiv mit Diplomatiegeschichte beschäftigt.</li></ul><br><strong>Die Macherinnen und Macher dieser Folge: </strong><br><br>Host: Anh Tran<br>Recherche, Skript und Produktion: Katharina Peetz und Robert Hauspurg<br>Faktencheck: Lino Krukenberg<br>Redaktion: Monika Dittrich<br><br><strong>Mehr zum Thema in der Deutschlandfunk App: </strong><br><br><ul><li><a href=\"https://www.deutschlandfunk.de/was-vom-friedensversprechen-uebrig-blieb-geschichte-der-vereinten-nationen-dlf-3cf09424-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte</a> über die Vereinten Nationen</li><li><a href=\"https://www.deutschlandfunk.de/schenken-geschichte-des-gebens-und-nehmens-dlf-1d26a175-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte</a> über Schenken und Geschenkediplomatie</li></ul><br><strong>Weiterführende Links:</strong><br><br><ul><li><a href=\"https://www.bpb.de/kurz-knapp/hintergrund-aktuell/507328/das-wiener-uebereinkommen-ueber-diplomatische-beziehungen/\" rel=\"noopener\" target=\"_blank\">Wiener Übereinkommen von 1961</a> - Informationen bei der Bundeszentrale für politische Bildung</li><li>Informationen beim Auswärtigen Amt über <a href=\"https://www.auswaertiges-amt.de/de/aussenpolitik/regelbasierte-internationale-ordnung/voelkerrecht-internationales-recht/diplomaten-und-konsularrecht-2162952\" rel=\"noopener\" target=\"_blank\">Diplomaten- und Konsularrecht</a></li></ul><br><strong>Unser Podcast-Tipp in dieser Woche: </strong><br><br><a href=\"https://1.ard.de/punkteu?cross-promo\" rel=\"noopener\" target=\"_blank\">punktEU</a> - der Europa-Podcast<br><br>+++++<br> <br>Wenn Euch \"Der Rest ist Geschichte\" gefällt, abonniert uns und empfehlt uns weiter. Für Kritik, Fragen und Anregungen schickt uns eine E-Mail an derrestistgeschichte@deutschlandfunk.de</a>.<br><br>+++++<br><br>Noch mehr spannende Podcasts gibt’s in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.  <br>Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
-    "date": "2026-10-08T11:00:00.000Z",
-    "url": "https://www.deutschlandfunk.de/diplomatie-geschichte-krieg-verhandeln-100.html",
-    "image": "https://bilder.deutschlandfunk.de/b0/23/e9/2d/b023e92d-12bd-4e45-818b-d33cb7b4c0a2/auswaertiges-amt-102-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/10/08/diplomatiegeschichte_reden_statt_schiessen_dlf_20261008_1300_8e355e25.mp3?refId=deutschlandfunk-der-rest-ist-geschichte-100",
-    "duration": "49 Min",
-    "tags": [
-      "geschichte",
-      "zeitgeschichte",
-      "gesellschaft",
-      "politik",
-      "bildung",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Geschichte",
-      "Gesellschaft",
       "Bildung"
     ],
     "language": "de"
