@@ -1,5 +1,32 @@
 [
   {
+    "id": "dlf-zeitzeugen-im-gespraech:26ef02b6-30f6-5d96-a483-91b46c90a5bf",
+    "source": "dlf-zeitzeugen-im-gespraech",
+    "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
+    "type": "rss",
+    "title": "Audiobiographin Judith Grümmer vom \"Familienhörbuch\": \"Wir feiern das Leben\"",
+    "summary": "Ellmenreich, Maja www.deutschlandfunk.de, Köpfe",
+    "date": "2026-12-19T10:05:00.000Z",
+    "url": "https://www.deutschlandfunk.de/audiobiographin-judith-gruemmer-vom-familienhoerbuch-wir-feiern-das-leben-100.html",
+    "image": "https://bilder.deutschlandfunk.de/a5/5b/41/71/a55b4171-1939-461b-959a-a39f6e415b04/koepfe-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/19/audiobiographin_judith_gruemmer_vom_familienhoerbuch_wir_dlf_20261219_1105_d1c30ad2.mp3?refId=zeitzeugen-im-gespraech-102",
+    "duration": "55 Min",
+    "tags": [
+      "zeitzeugen",
+      "geschichte",
+      "biografie",
+      "interview",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Geschichte",
+      "Gesellschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-zeitzeugen-im-gespraech:2b63b4c2-a22a-5212-9da0-36d883ded95d",
     "source": "dlf-zeitzeugen-im-gespraech",
     "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",

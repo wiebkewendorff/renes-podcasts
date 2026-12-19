@@ -1,5 +1,160 @@
 [
   {
+    "id": "ndr-being-the-beatles:rnd0-27959077047644587",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Bundesbildungsministerin Karin Prien im Gespräch mit Inka Schneider",
+    "summary": "Karin Prien ist Bundesministerin für Bildung, Familie, Senioren, Frauen und Jugend, stellvertretende CDU-Bundesvorsitzende und Sprecherin des jüdischen Forums der CDU. Die in Amsterdam geborene und in Rheinland-Pfalz aufgewachsene Politikerin ist auch im Norden fest verankert: Nach ihrem Referendariat in Hannover gründete die Juristin zunächst ihre erste eigene Kanzlei in Hamburg und praktizierte später in Schenefeld. Ihre politischen Etappen führten die CDU-Politikerin außerdem als Ministerin für Bildung, Wissenschaft und Kultur nach Schleswig-Holstein.",
+    "date": "2026-12-18T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/bundesbildungsministerin-karin-prien-im-gespraech-mit-inka-schneider,audio-3665878.html",
+    "image": "https://images.ndr.de/image/92975f1d-6780-43ec-8461-3fdc3a286487/AAABooqUCk0/AAABnSStX0g/1x1-big/screenshot-279798.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1218/AU-20261218-2023-4000.mp3",
+    "duration": "38 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:c6437b32-4a69-5815-9df2-26ad7f676e44",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Und sonst so - Haftbefehl und Investionspflicht der Streamingdienste",
+    "summary": "Allroggen, Antje www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-18T14:53:00.000Z",
+    "url": "https://www.deutschlandfunk.de/und-sonst-so-haftbefehl-und-investionspflicht-der-streamingdienste-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/18/und_sonst_so_haftbefehl_und_investionspflicht_der_dlf_20261218_1553_1ae11cea.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:754ba5d2-dc05-52d3-a3bb-cb8caee40a9a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Leute wie du und ich - Rebecca Ivory: \"Free Therapy\"",
+    "summary": "Fuchs, Undine www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-18T14:46:00.000Z",
+    "url": "https://www.deutschlandfunk.de/eute-wie-du-und-ich-rebecca-ivory-free-therapy-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/18/leute_wie_du_und_ich_rebecca_ivory_free_therapy_dlf_20261218_1546_67de4e55.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:47647b89-e4fb-5562-be3e-2125d2b55c21",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Gratulation: Hollywood-Regisseur Steven Spielberg wird 80",
+    "summary": "Sieb, Antje www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-18T14:41:00.000Z",
+    "url": "https://www.deutschlandfunk.de/gratulation-hollywood-regisseur-steven-spielberg-wird-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/18/gratulation_hollywood_regisseur_steven_spielberg_wird_80_dlf_20261218_1541_73dc4996.mp3?refId=kultur-heute-104",
+    "duration": "4 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:93da3b06-7e77-53d2-8002-979621401d46",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Letzte Ausgabe \"ZDF Magazin Royale\" - Und jetzt?",
+    "summary": "Dell, Matthias www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-18T14:34:00.000Z",
+    "url": "https://www.deutschlandfunk.de/letzte-ausgabe-zdf-magazin-royale-und-jetzt-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/18/letzte_ausgabe_zdf_magazin_royale_und_jetzt_dlf_20261218_1534_b7da8d2e.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:8b410b1f-93ee-54fc-984a-4d68408df0f0",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Die Krise der Streamer - Kein Geld mehr für Qualität?",
+    "summary": "Elsäßer, Fabian; Ignatowitsch, Julian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-18T14:12:00.000Z",
+    "url": "https://www.deutschlandfunk.de/die-krise-der-streamer-kein-geld-mehr-fuer-qualitaet-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/18/die_krise_der_streamer_kein_geld_mehr_fuer_qualitaet_dlf_20261218_1512_f2d518a1.mp3?refId=kultur-heute-104",
+    "duration": "12 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "zeit-alles-gesagt:5a3eb760-0915-4a22-b10a-6b786c4aed73",
     "source": "zeit-alles-gesagt",
     "sourceTitle": "Alles gesagt? – DIE ZEIT",
@@ -182,32 +337,6 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:9ac94eca-67bf-58d7-9c71-f72794c9d864",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "27 Jahre Urheberrechtsstreit Pelham-Kraftwerk beendet - und nun?",
-    "summary": "Köhler, Michael; Döhl, Frédéric www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-17T14:10:36.000Z",
-    "url": "https://www.deutschlandfunk.de/27-jahre-urheberrechtsstreit-pelham-kraftwerk-beendet-und-nun-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/27_jahre_urheberrechtsstreit_pelham_kraftwerk_beendet_und_dlf_20261217_1510_5a96dee4.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
     "id": "ndr-being-the-beatles:rnd0-008689714299228268",
     "source": "ndr-being-the-beatles",
     "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
@@ -229,110 +358,6 @@
     "category": [
       "Musik",
       "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:80f76978-e9be-5b58-bb01-40009e6c4b0e",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Andrzej Stasiuk: \"Der Fluss der Kindheit\"",
-    "summary": "Schoeß, Marie www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-16T14:53:21.000Z",
-    "url": "https://www.deutschlandfunk.de/andrzej-stasiuk-der-fluss-der-kindheit-102.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/andrzej_stasiuk_der_fluss_der_kindheit_dlf_20261216_1553_b6870b87.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:8ff529af-d1c2-5f55-a6ea-104b68b8093f",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Gendern erhitzt die Gemüter",
-    "summary": "Reinhardt, Anja www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-16T14:46:00.000Z",
-    "url": "https://www.deutschlandfunk.de/gendern-erhitzt-die-gemueter-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/gendern_erhitzt_die_gemueter_dlf_20261216_1546_7384896b.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:59343df9-6749-58b5-a854-1851fac95951",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Wien kürzt bei der Kultur: Vera Wolf von der IG Kultur Wien",
-    "summary": "Köhler, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-16T14:42:30.000Z",
-    "url": "https://www.deutschlandfunk.de/wien-kuerzt-bei-der-kultur-vera-wolf-von-der-ig-kultur-wien-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/wien_kuerzt_bei_der_kultur_vera_wolf_von_der_ig_kultur_wien_dlf_20261216_1542_ad8246d0.mp3?refId=kultur-heute-104",
-    "duration": "4 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:492c4213-4647-58e8-beab-849437616c34",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Draußen vor der Tür... - Israel. Kulturschaffende leiden unter intern. Ächtung",
-    "summary": "Gampert, Christian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-16T14:35:00.000Z",
-    "url": "https://www.deutschlandfunk.de/draussen-vor-der-tuer-israel-kulturschaffende-leiden-unter-intern-aechtung-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/16/draussen_vor_der_tuer_israel_kulturschaffende_leiden_unter_dlf_20261216_1535_ec7decdd.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
     ],
     "language": "de"
   },
@@ -476,31 +501,6 @@
     "image": "https://images.ndr.de/image/c15cd4f9-c5dd-4635-b80c-30a6d3db0948/AAABonCq35M/AAABnSStX0g/1x1-big/screenshot-276754.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1214/AU-20261214-1027-4900.mp3",
     "duration": "41 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-5510549663869071",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Christina von Ahlefeldt-Laurvig und Knut Splett-Henning über die \"Ruckizucki-Methode\"",
-    "summary": "Das dänisch-deutsche Ehepaar Christina von Ahlefeldt-Laurvig und Knut Splett-Henning hat es sich zur Mission gemacht, von den Zeitläuften ramponierte Gutshäuser in Mecklenburg-Vorpommern mit der ihnen eigenen Ruckizucki-Methode zumindest wieder bewohnbar zu machen. Was sich dahinter verbirgt, kann in der Dokumentationsreihe \"Mit Mut, Mörtel und ohne Millionen\" im NDR Fernsehen beobachtet werden.",
-    "date": "2026-12-12T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/christina-von-ahlefeldt-laurvig-und-knut-splett-henning-ueber-die-ruckizucki-methode,audio-3655062.html",
-    "image": "https://images.ndr.de/image/5f75a374-01ef-40bd-8829-8cc7810be1d6/AAABomunrI0/AAABnSStX0g/1x1-big/screenshot-276594.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1214/AU-20261214-1026-3900.mp3",
-    "duration": "42 Min",
     "tags": [
       "beatles",
       "popgeschichte",

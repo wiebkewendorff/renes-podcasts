@@ -1,5 +1,30 @@
 [
   {
+    "id": "ndr-being-the-beatles:rnd0-27959077047644587",
+    "source": "ndr-being-the-beatles",
+    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
+    "type": "rss",
+    "title": "Bundesbildungsministerin Karin Prien im Gespräch mit Inka Schneider",
+    "summary": "Karin Prien ist Bundesministerin für Bildung, Familie, Senioren, Frauen und Jugend, stellvertretende CDU-Bundesvorsitzende und Sprecherin des jüdischen Forums der CDU. Die in Amsterdam geborene und in Rheinland-Pfalz aufgewachsene Politikerin ist auch im Norden fest verankert: Nach ihrem Referendariat in Hannover gründete die Juristin zunächst ihre erste eigene Kanzlei in Hamburg und praktizierte später in Schenefeld. Ihre politischen Etappen führten die CDU-Politikerin außerdem als Ministerin für Bildung, Wissenschaft und Kultur nach Schleswig-Holstein.",
+    "date": "2026-12-18T17:45:00.000Z",
+    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/bundesbildungsministerin-karin-prien-im-gespraech-mit-inka-schneider,audio-3665878.html",
+    "image": "https://images.ndr.de/image/92975f1d-6780-43ec-8461-3fdc3a286487/AAABooqUCk0/AAABnSStX0g/1x1-big/screenshot-279798.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1218/AU-20261218-2023-4000.mp3",
+    "duration": "38 Min",
+    "tags": [
+      "beatles",
+      "popgeschichte",
+      "musik",
+      "kultur",
+      "60er"
+    ],
+    "category": [
+      "Musik",
+      "Geschichte"
+    ],
+    "language": "de"
+  },
+  {
     "id": "ndr-being-the-beatles:rnd0-5481527012380376",
     "source": "ndr-being-the-beatles",
     "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
@@ -111,31 +136,6 @@
     "image": "https://images.ndr.de/image/c15cd4f9-c5dd-4635-b80c-30a6d3db0948/AAABonCq35M/AAABnSStX0g/1x1-big/screenshot-276754.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
     "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1214/AU-20261214-1027-4900.mp3",
     "duration": "41 Min",
-    "tags": [
-      "beatles",
-      "popgeschichte",
-      "musik",
-      "kultur",
-      "60er"
-    ],
-    "category": [
-      "Musik",
-      "Geschichte"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "ndr-being-the-beatles:rnd0-5510549663869071",
-    "source": "ndr-being-the-beatles",
-    "sourceTitle": "Being The Beatles – Eine Pop-Revolution",
-    "type": "rss",
-    "title": "Christina von Ahlefeldt-Laurvig und Knut Splett-Henning über die \"Ruckizucki-Methode\"",
-    "summary": "Das dänisch-deutsche Ehepaar Christina von Ahlefeldt-Laurvig und Knut Splett-Henning hat es sich zur Mission gemacht, von den Zeitläuften ramponierte Gutshäuser in Mecklenburg-Vorpommern mit der ihnen eigenen Ruckizucki-Methode zumindest wieder bewohnbar zu machen. Was sich dahinter verbirgt, kann in der Dokumentationsreihe \"Mit Mut, Mörtel und ohne Millionen\" im NDR Fernsehen beobachtet werden.",
-    "date": "2026-12-12T17:45:00.000Z",
-    "url": "https://www.ndr.de/fernsehen/sendungen/das_rote_sofa/christina-von-ahlefeldt-laurvig-und-knut-splett-henning-ueber-die-ruckizucki-methode,audio-3655062.html",
-    "image": "https://images.ndr.de/image/5f75a374-01ef-40bd-8829-8cc7810be1d6/AAABomunrI0/AAABnSStX0g/1x1-big/screenshot-276594.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
-    "audio": "https://ndr-podcast.ard-mcdn.de/progressive/2026/1214/AU-20261214-1026-3900.mp3",
-    "duration": "42 Min",
     "tags": [
       "beatles",
       "popgeschichte",
