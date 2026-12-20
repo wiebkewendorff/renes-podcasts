@@ -1,5 +1,28 @@
 [
   {
+    "id": "dlf-klassik-drastisch:64596997-23f2-5c7f-9197-81d29137038a",
+    "source": "dlf-klassik-drastisch",
+    "sourceTitle": "Klassik drastisch – Deutschlandfunk Kultur",
+    "type": "rss",
+    "title": "\"Klassik drastisch\" Weihnachtsspezial - Bach statt Jingle Bells",
+    "summary": "Eine Stunde voller weihnachtlicher Glanzlichter! Axel Ranisch und Devid Striesow präsentieren ihren persönlichen Weihnachtssoundtrack von Johann Sebastian Bach. Darunter auch einige Entdeckungen, die Sie garantiert noch nie gehört haben! Ranisch, Axel; Striesow, Devid www.deutschlandfunkkultur.de, Echtzeit",
+    "date": "2026-12-19T15:08:00.000Z",
+    "url": "https://www.deutschlandfunkkultur.de/serie-klassik-drastisch-weihnachtsspezial-2026-bach-statt-jingle-bells-100.html",
+    "image": "https://bilder.deutschlandfunk.de/64/0c/a6/de/640ca6de-89a4-4b11-9d50-e88e6129ad58/johann-sebastian-bach-komponist-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/19/serie_klassik_drastisch_weihnachtsspezial_2026_bach_statt_drk_20261219_1608_cc47a91a.mp3?refId=klassik-drastisch-106",
+    "duration": "1 Std 24 Min",
+    "tags": [
+      "klassik",
+      "kultur",
+      "musikgeschichte",
+      "impulse"
+    ],
+    "category": [
+      "Musik"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-klassik-drastisch:https-podcast-mp3-dradio-de-podcast-2026-06-06-serie-klassik-drastisch-80-sofia-gubaidulina-drk-20260606-1653-b7d0db06-mp3-refid-klassik-drastisch-106",
     "source": "dlf-klassik-drastisch",
     "sourceTitle": "Klassik drastisch – Deutschlandfunk Kultur",
@@ -195,29 +218,6 @@
     "image": "https://bilder.deutschlandfunk.de/FI/LE/_9/0b/FILE_90b45a2399a3e1b3d54542d5bbf5e51c/dlfk-echtzeit-podcast-kachel-2000x2000px-srgb-jpg-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2025/11/29/serie_klassik_drastisch_72_george_gershwin_drk_20251129_1650_4b6b2bc9.mp3?refId=klassik-drastisch-106",
     "duration": "6 Min",
-    "tags": [
-      "klassik",
-      "kultur",
-      "musikgeschichte",
-      "impulse"
-    ],
-    "category": [
-      "Musik"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-klassik-drastisch:https-podcast-mp3-dradio-de-podcast-2025-11-22-serie-klassik-drastisch-71-hector-berlioz-drk-20251122-1550-a268132b-mp3-refid-klassik-drastisch-106",
-    "source": "dlf-klassik-drastisch",
-    "sourceTitle": "Klassik drastisch – Deutschlandfunk Kultur",
-    "type": "rss",
-    "title": "Hector Berlioz",
-    "summary": "Ranisch, Axel; Striesow, Devid",
-    "date": "2025-11-22T14:50:50.000Z",
-    "url": "https://www.deutschlandfunkkultur.de/serie-klassik-drastisch-71-hector-berlioz-102.html",
-    "image": "https://bilder.deutschlandfunk.de/FI/LE/_9/0b/FILE_90b45a2399a3e1b3d54542d5bbf5e51c/dlfk-echtzeit-podcast-kachel-2000x2000px-srgb-jpg-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2025/11/22/serie_klassik_drastisch_71_hector_berlioz_drk_20251122_1550_a268132b.mp3?refId=klassik-drastisch-106",
-    "duration": "8 Min",
     "tags": [
       "klassik",
       "kultur",
