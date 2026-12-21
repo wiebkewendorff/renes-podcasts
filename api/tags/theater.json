@@ -1,5 +1,187 @@
 [
   {
+    "id": "dlf-kultur-heute:da8f1bef-4a7a-5f93-afe1-ad26d75a2027",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Dead Alive\" - Essays von Zadie Smith über Empathie und soziale Gerechtigkeit",
+    "summary": "Brinkmann, Sigrid www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-20T13:49:29.000Z",
+    "url": "https://www.deutschlandfunk.de/dead-alive-essays-von-zadie-smith-ueber-empathie-und-soziale-gerechtigkeit-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/dead_alive_essays_von_zadie_smith_ueber_empathie_und_soziale_dlf_20261220_1449_a3dbf628.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:aac22f5a-e627-53ae-94c7-9e52d912db1a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Zum Tod der kanadischen Schauspielerin Geneviève Bujold",
+    "summary": "Elsäßer, Fabian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-20T13:45:01.000Z",
+    "url": "https://www.deutschlandfunk.de/zum-tod-der-kanadischen-schauspielerin-genevi-ve-bujold-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/zum_tod_der_kanadischen_schauspielerin_genevieve_bujold_dlf_20261220_1445_acd9f2d3.mp3?refId=kultur-heute-104",
+    "duration": "3 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:dfbbfb71-48e8-51eb-9721-aa42c9c8293e",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Europäisches Kino 2027 - Die Angst vorm Rechtsruck in Frankreich",
+    "summary": "Berndt, Christian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-20T13:39:25.000Z",
+    "url": "https://www.deutschlandfunk.de/europaeisches-kino-2027-die-angst-vorm-rechtsruck-in-frankreich-106.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/europaeisches_kino_2027_die_angst_vorm_rechtsruck_in_dlf_20261220_1439_99d63050.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:67f6fb6a-45e7-5c88-8850-f9e6a02b5167",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Zu Tisch - Essen in Weihnachtsfilmen",
+    "summary": "Böhle, Alexander www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-20T13:32:45.000Z",
+    "url": "https://www.deutschlandfunk.de/zu-tisch-essen-in-weihnachtsfilmen-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/zu_tisch_essen_in_weihnachtsfilmen_dlf_20261220_1432_e0d45802.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:53102d03-6261-597f-a216-a85f893dd2db",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Musik in vollen Zügen: Mitmach-Gigs in der Prager Straßenbahn",
+    "summary": "Berthold, André www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-20T13:27:47.000Z",
+    "url": "https://www.deutschlandfunk.de/musik-in-vollen-zuegen-mitmach-gigs-in-der-prager-strassenbahn-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/musik_in_vollen_zuegen_mitmach_gigs_in_der_prager_dlf_20261220_1427_94d2fdda.mp3?refId=kultur-heute-104",
+    "duration": "4 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:75db7d14-0626-5bca-b31a-3c93fbc22e85",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Terror im Stadtbild - Katharina Ciax zum Sicherheitsdesign am Breitscheidplatz",
+    "summary": "Elsäßer, Fabian; Ignatowitsch, Julian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-20T13:12:30.000Z",
+    "url": "https://www.deutschlandfunk.de/terror-im-stadtbild-katharina-ciax-zum-sicherheitsdesign-am-breitscheidplatz-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/terror_im_stadtbild_katharina_ciax_zum_sicherheitsdesign_am_dlf_20261220_1412_6dcfdb3e.mp3?refId=kultur-heute-104",
+    "duration": "14 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:4b61eafb-1911-576b-b231-e90d97082a1d",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Mein Kampf\" - Johan Simons inszeniert George Taboris Klassiker in Bochum",
+    "summary": "Keim, Stefan www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-20T13:06:06.000Z",
+    "url": "https://www.deutschlandfunk.de/mein-kampf-johan-simons-inszeniert-george-taboris-klassiker-in-bochum-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/mein_kampf_johan_simons_inszeniert_george_taboris_klassiker_dlf_20261220_1406_96cdd598.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:c6437b32-4a69-5815-9df2-26ad7f676e44",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -63,188 +245,6 @@
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/18/gratulation_hollywood_regisseur_steven_spielberg_wird_80_dlf_20261218_1541_73dc4996.mp3?refId=kultur-heute-104",
     "duration": "4 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:93da3b06-7e77-53d2-8002-979621401d46",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Letzte Ausgabe \"ZDF Magazin Royale\" - Und jetzt?",
-    "summary": "Dell, Matthias www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-18T14:34:00.000Z",
-    "url": "https://www.deutschlandfunk.de/letzte-ausgabe-zdf-magazin-royale-und-jetzt-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/18/letzte_ausgabe_zdf_magazin_royale_und_jetzt_dlf_20261218_1534_b7da8d2e.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:8b410b1f-93ee-54fc-984a-4d68408df0f0",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Die Krise der Streamer - Kein Geld mehr für Qualität?",
-    "summary": "Elsäßer, Fabian; Ignatowitsch, Julian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-18T14:12:00.000Z",
-    "url": "https://www.deutschlandfunk.de/die-krise-der-streamer-kein-geld-mehr-fuer-qualitaet-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/18/die_krise_der_streamer_kein_geld_mehr_fuer_qualitaet_dlf_20261218_1512_f2d518a1.mp3?refId=kultur-heute-104",
-    "duration": "12 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:12fd7c9b-eb42-529e-bd57-8afd70edbfd9",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kein Geld für Pina Bausch, Proteste bei Harry Potter",
-    "summary": "Plodroch, Ina www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-17T14:43:12.000Z",
-    "url": "https://www.deutschlandfunk.de/kein-geld-fuer-pina-bausch-proteste-bei-harry-potter-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/kein_geld_fuer_pina_bausch_proteste_bei_harry_potter_dlf_20261217_1543_00b1fd56.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:ee845b82-29e5-5c56-bec7-806203694aad",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kanarische Pfeifsprache im Game - SILBO",
-    "summary": "Plekat, Sara-Marie www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-17T14:38:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kanarische-pfeifsprache-im-game-silbo-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/kanarische_pfeifsprache_im_game_silbo_dlf_20261217_1538_f2aa6cdc.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:4e8e146b-917e-5a70-888b-d094a0a16a31",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "T. Bachmann, M. Volken: \"Nicht gebaut. Verflogene Träume, geplatzte Projekte\"",
-    "summary": "Kuhlmann, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-17T14:32:59.000Z",
-    "url": "https://www.deutschlandfunk.de/t-bachmann-m-volken-nicht-gebaut-verflogene-traeume-geplatzte-projekte-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/t_bachmannm_volken_nicht_gebaut_verflogene_traeume_geplatzte_dlf_20261217_1532_d6a6f291.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:ee1692c5-35ec-587d-a310-d32128085614",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Science-Fiction-Spektakel des Jahres - Dune 3",
-    "summary": "Farzanefar, Amin; Nicodemus, Katja www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-17T14:21:32.000Z",
-    "url": "https://www.deutschlandfunk.de/science-fiction-spektakel-des-jahres-dune-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/science_fiction_spektakel_des_jahres_dune_3_dlf_20261217_1521_d2a1d1d3.mp3?refId=kultur-heute-104",
-    "duration": "11 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:8fdb4417-39eb-53b3-953f-7003bc86a845",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Millionenkürzungen in Nürnberg - Ist die Kunsthalle noch zu retten?",
-    "summary": "Lettenbauer, Susanne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-17T14:15:02.000Z",
-    "url": "https://www.deutschlandfunk.de/millionenkuerzungen-in-nuernberg-ist-die-kunsthalle-noch-zu-retten-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/millionenkuerzungen_in_nuernberg_ist_die_kunsthalle_noch_zu_dlf_20261217_1515_f79c4ed1.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
     "tags": [
       "kultur",
       "theater",

@@ -1,5 +1,187 @@
 [
   {
+    "id": "dlf-kultur-heute:da8f1bef-4a7a-5f93-afe1-ad26d75a2027",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Dead Alive\" - Essays von Zadie Smith über Empathie und soziale Gerechtigkeit",
+    "summary": "Brinkmann, Sigrid www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-20T13:49:29.000Z",
+    "url": "https://www.deutschlandfunk.de/dead-alive-essays-von-zadie-smith-ueber-empathie-und-soziale-gerechtigkeit-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/dead_alive_essays_von_zadie_smith_ueber_empathie_und_soziale_dlf_20261220_1449_a3dbf628.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:aac22f5a-e627-53ae-94c7-9e52d912db1a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Zum Tod der kanadischen Schauspielerin Geneviève Bujold",
+    "summary": "Elsäßer, Fabian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-20T13:45:01.000Z",
+    "url": "https://www.deutschlandfunk.de/zum-tod-der-kanadischen-schauspielerin-genevi-ve-bujold-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/zum_tod_der_kanadischen_schauspielerin_genevieve_bujold_dlf_20261220_1445_acd9f2d3.mp3?refId=kultur-heute-104",
+    "duration": "3 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:dfbbfb71-48e8-51eb-9721-aa42c9c8293e",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Europäisches Kino 2027 - Die Angst vorm Rechtsruck in Frankreich",
+    "summary": "Berndt, Christian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-20T13:39:25.000Z",
+    "url": "https://www.deutschlandfunk.de/europaeisches-kino-2027-die-angst-vorm-rechtsruck-in-frankreich-106.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/europaeisches_kino_2027_die_angst_vorm_rechtsruck_in_dlf_20261220_1439_99d63050.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:67f6fb6a-45e7-5c88-8850-f9e6a02b5167",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Zu Tisch - Essen in Weihnachtsfilmen",
+    "summary": "Böhle, Alexander www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-20T13:32:45.000Z",
+    "url": "https://www.deutschlandfunk.de/zu-tisch-essen-in-weihnachtsfilmen-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/zu_tisch_essen_in_weihnachtsfilmen_dlf_20261220_1432_e0d45802.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:53102d03-6261-597f-a216-a85f893dd2db",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Musik in vollen Zügen: Mitmach-Gigs in der Prager Straßenbahn",
+    "summary": "Berthold, André www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-20T13:27:47.000Z",
+    "url": "https://www.deutschlandfunk.de/musik-in-vollen-zuegen-mitmach-gigs-in-der-prager-strassenbahn-102.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/musik_in_vollen_zuegen_mitmach_gigs_in_der_prager_dlf_20261220_1427_94d2fdda.mp3?refId=kultur-heute-104",
+    "duration": "4 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:75db7d14-0626-5bca-b31a-3c93fbc22e85",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Terror im Stadtbild - Katharina Ciax zum Sicherheitsdesign am Breitscheidplatz",
+    "summary": "Elsäßer, Fabian; Ignatowitsch, Julian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-20T13:12:30.000Z",
+    "url": "https://www.deutschlandfunk.de/terror-im-stadtbild-katharina-ciax-zum-sicherheitsdesign-am-breitscheidplatz-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/terror_im_stadtbild_katharina_ciax_zum_sicherheitsdesign_am_dlf_20261220_1412_6dcfdb3e.mp3?refId=kultur-heute-104",
+    "duration": "14 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:4b61eafb-1911-576b-b231-e90d97082a1d",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Mein Kampf\" - Johan Simons inszeniert George Taboris Klassiker in Bochum",
+    "summary": "Keim, Stefan www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-20T13:06:06.000Z",
+    "url": "https://www.deutschlandfunk.de/mein-kampf-johan-simons-inszeniert-george-taboris-klassiker-in-bochum-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/mein_kampf_johan_simons_inszeniert_george_taboris_klassiker_dlf_20261220_1406_96cdd598.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-zeitzeugen-im-gespraech:26ef02b6-30f6-5d96-a483-91b46c90a5bf",
     "source": "dlf-zeitzeugen-im-gespraech",
     "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
@@ -105,188 +287,6 @@
     "language": "de"
   },
   {
-    "id": "dlf-kultur-heute:93da3b06-7e77-53d2-8002-979621401d46",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Letzte Ausgabe \"ZDF Magazin Royale\" - Und jetzt?",
-    "summary": "Dell, Matthias www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-18T14:34:00.000Z",
-    "url": "https://www.deutschlandfunk.de/letzte-ausgabe-zdf-magazin-royale-und-jetzt-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/18/letzte_ausgabe_zdf_magazin_royale_und_jetzt_dlf_20261218_1534_b7da8d2e.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:8b410b1f-93ee-54fc-984a-4d68408df0f0",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Die Krise der Streamer - Kein Geld mehr für Qualität?",
-    "summary": "Elsäßer, Fabian; Ignatowitsch, Julian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-18T14:12:00.000Z",
-    "url": "https://www.deutschlandfunk.de/die-krise-der-streamer-kein-geld-mehr-fuer-qualitaet-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/18/die_krise_der_streamer_kein_geld_mehr_fuer_qualitaet_dlf_20261218_1512_f2d518a1.mp3?refId=kultur-heute-104",
-    "duration": "12 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:12fd7c9b-eb42-529e-bd57-8afd70edbfd9",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kein Geld für Pina Bausch, Proteste bei Harry Potter",
-    "summary": "Plodroch, Ina www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-17T14:43:12.000Z",
-    "url": "https://www.deutschlandfunk.de/kein-geld-fuer-pina-bausch-proteste-bei-harry-potter-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/kein_geld_fuer_pina_bausch_proteste_bei_harry_potter_dlf_20261217_1543_00b1fd56.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:ee845b82-29e5-5c56-bec7-806203694aad",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kanarische Pfeifsprache im Game - SILBO",
-    "summary": "Plekat, Sara-Marie www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-17T14:38:00.000Z",
-    "url": "https://www.deutschlandfunk.de/kanarische-pfeifsprache-im-game-silbo-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/kanarische_pfeifsprache_im_game_silbo_dlf_20261217_1538_f2aa6cdc.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:4e8e146b-917e-5a70-888b-d094a0a16a31",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "T. Bachmann, M. Volken: \"Nicht gebaut. Verflogene Träume, geplatzte Projekte\"",
-    "summary": "Kuhlmann, Michael www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-17T14:32:59.000Z",
-    "url": "https://www.deutschlandfunk.de/t-bachmann-m-volken-nicht-gebaut-verflogene-traeume-geplatzte-projekte-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/t_bachmannm_volken_nicht_gebaut_verflogene_traeume_geplatzte_dlf_20261217_1532_d6a6f291.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:ee1692c5-35ec-587d-a310-d32128085614",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Science-Fiction-Spektakel des Jahres - Dune 3",
-    "summary": "Farzanefar, Amin; Nicodemus, Katja www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-17T14:21:32.000Z",
-    "url": "https://www.deutschlandfunk.de/science-fiction-spektakel-des-jahres-dune-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/science_fiction_spektakel_des_jahres_dune_3_dlf_20261217_1521_d2a1d1d3.mp3?refId=kultur-heute-104",
-    "duration": "11 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:8fdb4417-39eb-53b3-953f-7003bc86a845",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Millionenkürzungen in Nürnberg - Ist die Kunsthalle noch zu retten?",
-    "summary": "Lettenbauer, Susanne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-17T14:15:02.000Z",
-    "url": "https://www.deutschlandfunk.de/millionenkuerzungen-in-nuernberg-ist-die-kunsthalle-noch-zu-retten-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/17/millionenkuerzungen_in_nuernberg_ist_die_kunsthalle_noch_zu_dlf_20261217_1515_f79c4ed1.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
     "id": "dlf-der-rest-ist-geschichte:https-podcast-mp3-dradio-de-podcast-2026-07-09-drig-empfiehlt-das-kalenderblatt-dlf-20260709-1300-df6cc12d-mp3-refid-deutschlandfunk-der-rest-ist-geschichte-100",
     "source": "dlf-der-rest-ist-geschichte",
     "sourceTitle": "Der Rest ist Geschichte – Deutschlandfunk",
@@ -336,6 +336,58 @@
       "Gesellschaft",
       "Kultur",
       "Feature"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-tatort-kunst:24c5bbe1-4493-5d42-b340-ab12440a5a8c",
+    "source": "dlf-tatort-kunst",
+    "sourceTitle": "Tatort Kunst – Deutschlandfunk",
+    "type": "rss",
+    "title": "Bonus-Interview mit Florian Illies zu Caspar David Friedrich",
+    "summary": "Wer war der Künstler Caspar David Friedrich, der das berühmte \"Wanderer\"-Bild gemalt haben soll? Tatort-Kunst-Host Stefan Koldehoff spricht mit dem Friedrich-Biografen und Kunsthistoriker Florian Illies. Was reizt Menschen noch heute an Bildern aus der Romantik? Koldehoff, Stefan",
+    "date": "2026-12-14T05:02:00.000Z",
+    "url": "https://www.deutschlandfunk.de/bonus-interview-mit-florian-illies-zu-caspar-david-friedrich-100.html",
+    "image": "https://bilder.deutschlandfunk.de/38/05/45/c2/380545c2-f722-49b7-afe7-e5d5f9de3eb5/herkunft-im-nebel-caspar-david-friedrichs-wanderer-folge-3-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/bonus_interview_mit_florian_illies_zu_caspar_david_friedrich_dlf_20261214_0600_08727baa.mp3?refId=tatort-kunst-102",
+    "duration": "24 Min",
+    "tags": [
+      "kunst",
+      "kunstmarkt",
+      "true-crime",
+      "kultur",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kunst",
+      "Kultur",
+      "True Crime"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-tatort-kunst:f957a5b6-91e9-5784-8749-dfd0cbf1bdb3",
+    "source": "dlf-tatort-kunst",
+    "sourceTitle": "Tatort Kunst – Deutschlandfunk",
+    "type": "rss",
+    "title": "Caspar David Friedrich – Wanderer im Nebel (2/2)",
+    "summary": "Der „Wanderer“ taucht plötzlich in der NS-Zeit auf – wo war das Bild davor? „Tatort Kunst“ hakt nach, wie die Hamburger Kunsthalle mit den Lücken in der Herkunftsgeschichte umgeht und was technische Untersuchungen über die Entstehung verraten.<br> <br><strong>Das erwartet euch in dieser Folge:</strong><br>(07:02) Die Veröffentlichung einer Lücke<br>(13:47) In der Werkstatt des Albertinum in Dresden<br>(21:56) In der Restaurierungswerkstatt der Kunsthalle<br>(33:00) Der Hüter des Wanderers<br>(35:32) Lost-Art-Datenbank<br> <br><strong>Das Team für diesen Fall:</strong><br>Host Rahel Klein gehört seit Jahren zu den Stimmen von Deutschlandfunk Nova. Sie liebt komplexe Geschichten und investigative Recherchen.<br> <br>Host Stefan Koldehoff ist Chefreporter Kultur des Deutschlandradios. Seit mehr als dreißig Jahren recherchiert er im Kunstbetrieb und weiß, wo man mal genauer hinschauen sollte.<br> <br>Reporterin Jana Magdanz macht sich gerne auf Spurensuche, vor allem, wenn sich der Pfad noch nicht klar vor ihr abzeichnet.<br> <br>Künstlerische Gesamtleitung & Storytelling: Anne Preger<br>Regie: Jana Magdanz<br>Sounddesign: Timo Ackermann und Christoph Gros<br> <br><strong>Außerdem kommen zu Wort:</strong><br><ul><li>Dr. Markus Bertsch, Kunsthistoriker, Leiter 19. Jahrhundert Hamburger Kunsthalle</li><li>Dr. Ute Haug, Kunsthistorikerin, Leiterin Provenienzforschung und Sammlungsgeschichte Hamburger Kunsthalle</li><li>Dr. Nadine Bauer, Kunsthistorikerin und Provenienzforscherin</li><li>Maria Körber, Restauratorin Staatliche Kunstsammlungen Dresden</li><li>Annegret Alesi, Restauratorin 19. Jahrhundert Hamburger Kunsthalle</li></ul> <br>++++<br> <br><strong>Mehr zum Thema in der Deutschlandfunk-App:</strong><br><ul><li><a href=\"https://www.deutschlandfunk.de/bonus-interview-mit-florian-illies-zu-caspar-david-friedrich-100.html\" rel=\"noopener\" target=\"_blank\">Bonus-Interview mit Florian Illies zu Caspar David Friedrich</a></li><li><a href=\"https://www.deutschlandfunk.de/kunst-fuer-eine-neue-zeit-caspar-david-friedrich-in-der-hamburger-kunsthalle-dlf-4d8b04b6-100.html\" rel=\"noopener\" target=\"_blank\">Kunst für eine neue Zeit. Caspar David Friedrich in der Hamburger Kunsthalle</a></li></ul><br><strong>Weiterführende Links:</strong><br><ul><li><a href=\"https://www.hamburger-kunsthalle.de/de/360deg-rundgang-caspar-david-friedrich\" rel=\"noopener\" target=\"_blank\">Virtueller Rundgang durch die Ausstellung „Kunst für eine neue Zeit“  </a></li><li><a href=\"https://ahnp.ub.uni-heidelberg.de/journals/transfer/article/view/108892\" rel=\"noopener\" target=\"_blank\">Nebulöse Wege, Aufsatz von Dr. Ute Haug und Dr. Nadine Bauer über die Provenienzforschung des Wanderer-Bildes</a></li><li><a href=\"https://forschung.skd.museum/projekte/detail/forschungen-zur-maltechnik-caspar-david-friedrichs/\" rel=\"noopener\" target=\"_blank\">Kunsttechnologische Untersuchung von Friedrichs Werk, Staatliche Kunstsammlungen Dresden</a></li></ul><br>++++ <br>Podcast-Tipp: <a href=\"https://1.ard.de/kunstverbrechen-staffel6?cpo-tk\" rel=\"noopener\" target=\"_blank\">\"Kunstverbrechen\"</a> vom NDR<br><br>++++ <br> <br>Wenn euch \"Tatort Kunst\" gefällt, abonniert uns, und empfehlt uns weiter. Feedback gerne an tatortkunst@deutschlandfunk.de</a>. <br> <br>Noch mehr spannende Podcasts gibt’s in der <a href=\"https://www.deutschlandfunk.de/apps-100.html\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>. Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
+    "date": "2026-12-14T05:01:00.000Z",
+    "url": "https://www.deutschlandfunk.de/caspar-david-friedrich-wanderer-im-nebel-2-2-100.html",
+    "image": "https://bilder.deutschlandfunk.de/a6/0d/96/51/a60d9651-6ad2-4f54-b63a-a3857c33b2b2/herkunft-im-nebel-caspar-david-friedrichs-wanderer-folge-2-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/14/caspar_david_friedrich_wanderer_im_nebel_22_dlf_20261214_0600_b26eb045.mp3?refId=tatort-kunst-102",
+    "duration": "41 Min",
+    "tags": [
+      "kunst",
+      "kunstmarkt",
+      "true-crime",
+      "kultur",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kunst",
+      "Kultur",
+      "True Crime"
     ],
     "language": "de"
   },
@@ -1944,58 +1996,6 @@
     "category": [
       "Wissenschaft",
       "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-tatort-kunst:https-podcast-mp3-dradio-de-podcast-2025-11-20-kunstdiebstahl-der-entfuehrte-van-gogh-22-dlf-20251120-0600-5f167e11-mp3-refid-tatort-kunst-102",
-    "source": "dlf-tatort-kunst",
-    "sourceTitle": "Tatort Kunst – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kunstdiebstahl - Der entführte Van Gogh (2/2)",
-    "summary": "Nachdem die Polizei verschlüsselte Chats von Kriminellen mitgelesen hat, bricht in der Szene Panik aus. Ein Kunstdetektiv warnt vor weiteren Kunstentführungen. Kann er sie verhindern und den Van Gogh wiederbeschaffen? Ein Fall für Tatort Kunst. <br> <br><strong>Das erwartet Euch in dieser Episode: </strong><br>(00:00) – Was bisher geschah <br>(01:26) – Der ideale Kunde <br>(05:25) – Zum dritten Mal <br>(10:58) – Die Chance auf Rückgabe <br>(14:11) – Vertrauen von Kriminellen <br>(22:34) – Ein Montag in Amsterdam <br>(24:30) – Die blaue Tüte <br>(32:53) – Euphorie auf der Bühne <br>(36:43) – Eine andere kriminelle Liga <br> <br><strong>Das Team für diesen Fall: </strong><br>Host Rahel Klein gehört seit Jahren zu den Stimmen von Deutschlandfunk Nova. Sie liebt komplexe Geschichten und investigative Recherchen. <br> <br>Host Stefan Koldehoff ist Chefreporter Kultur des Deutschlandradios. Seit mehr als 30 Jahren recherchiert er im Kunstbetrieb und weiß, wo man mal genauer hinschauen sollte. <br> <br>Reporterin Pia Behme recherchiert seit Jahren für den Deutschlandfunk und behält gerne den Überblick. Sie unterstützt das „Tatort Kunst“-Team auch im Projektmanagement. <br> <br>Künstlerische Gesamtleitung & Storytelling: Anne Preger <br>Regie: Jana Magdanz <br>Sounddesign: Timo Ackermann <br> <br><strong>Außerdem kommen zu Wort: </strong><br><ul><li>Arthur Brand, Kunstdetektiv </li><li>Andreas Blühm, ehemaliger Direktor des Groninger Museums </li><li>Evert van Os, geschäftsführender Direktor von Singer Laren </li><li>Octave “Okkie” Durham, verurteiler Kunstdieb </li></ul><br>++++ <br> <br><strong>Mehr zum Thema in der Deutschlandfunk App: </strong><br><ul><li><a href=\"https://www.hoerspielundfeature.de/van-gogh-vermeer-raffael-auf-der-suche-nach-verschollenen-meisterwerken-dlf-f122d4c3-100.html\" rel=\"noopener\" target=\"_blank\">Van Gogh, Vermeer, Raffael – Auf der Suche nach verschollenen Meisterwerken </a></li></ul>  <br><strong>Weiterführende Links und Quellen:</strong><br><ul><li><a href=\"https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2022:2871\" rel=\"noopener\" target=\"_blank\">Gerichtsdokumente des mutmaßlichen Käufers des Van Gogh-Gemäldes</a></li><li>Das Gemälde <a href=\"https://de.m.wikipedia.org/wiki/Datei:Frans_Hals_072.jpg\" rel=\"noopener\" target=\"_blank\">“Zwei lachende Jungen mit Bierkrug” von Frans Hals</a></li><li><a href=\"https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2021:4584\" rel=\"noopener\" target=\"_blank\">Details zum Gerichtsprozess des Van Gogh-Diebs</a></li><li><a href=\"https://www.instagram.com/reel/CxLwBBEI-pm/?igsh=aWw0MmJkc2RueTJm\" rel=\"noopener\" target=\"_blank\">Video des Kunstdetektivs Arthur Brand auf Instagram</a></li></ul> <br>++++ <br> <br>Ihr könnt Tatort Kunst live auf der Bühne hören und sehen – am 17. Januar 2026 auf dem Deutschlandfunk-Podcastfestival \"History Talks\" in Köln. Hier geht es zur <a href=\"https://www.deutschlandfunk.de/history-talks-das-podcastfestival-100.html\" rel=\"noopener\" target=\"_blank\">kostenlosen Anmeldung</a>.<br> <br>Podcast-Tipp: <a href=\"https://1.ard.de/kunstverbrechen-tk\" rel=\"noopener\" target=\"_blank\">\"Van Gogh und die Mafia\" von Kunstverbrechen</a><br> <br>++++ <br> <br>Wenn Euch \"Tatort Kunst\" gefällt, abonniert uns, und empfehlt uns weiter. Feedback gerne an tatortkunst@deutschlandfunk.de</a>. <br> <br>Noch mehr spannende Podcasts gibt’s in der Deutschlandfunk App. Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
-    "date": "2025-11-20T05:01:00.000Z",
-    "url": "https://www.deutschlandfunk.de/tatort-kunst-museum-van-gogh-diebstahl-artnapping-teil-zwei-100.html",
-    "image": "https://bilder.deutschlandfunk.de/a2/37/fa/ae/a237faae-1060-4a4f-a58c-4779c230e8a3/tatort-kunst-van-gogh-kunstdiebstahl-2-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2025/11/20/kunstdiebstahl_der_entfuehrte_van_gogh_22_dlf_20251120_0600_5f167e11.mp3?refId=tatort-kunst-102",
-    "duration": "45 Min",
-    "tags": [
-      "kunst",
-      "kunstmarkt",
-      "true-crime",
-      "kultur",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kunst",
-      "Kultur",
-      "True Crime"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-tatort-kunst:https-podcast-mp3-dradio-de-podcast-2025-11-20-kunstdiebstahl-der-entfuehrte-van-gogh-12-dlf-20251120-0600-2607fa6b-mp3-refid-tatort-kunst-102",
-    "source": "dlf-tatort-kunst",
-    "sourceTitle": "Tatort Kunst – Deutschlandfunk",
-    "type": "rss",
-    "title": "Kunstdiebstahl - Der entführte Van Gogh (1/2)",
-    "summary": "In den Niederlanden wird 2020 ein Gemälde von Van Gogh aus einem Museum gestohlen. Ein Kunstdetektiv verfolgt die Spur bis in die kriminelle Unterwelt. Tatort Kunst fragt: Warum hat es das Organisierte Verbrechen auf bedeutende Kunstwerke abgesehen? <br> <br><strong>Das erwartet Euch in dieser Episode: </strong><br>(00:00) – Ein ungewöhnliches Ausstellungsstück <br>(02:27) – Ein niederländischer Pfarrgarten <br>(06:26) – Der Diebstahl <br>(12:14) – Das Motiv <br>(20:34) – Ein Lebensbeweis <br>(30:15) – Der Kunstdetektiv <br>(33:05) – Die Polizei liest mit <br> <br><strong>Das Team für diesen Fall: </strong><br>Host Rahel Klein gehört seit Jahren zu den Stimmen von Deutschlandfunk Nova. Sie liebt komplexe Geschichten und investigative Recherchen. <br> <br>Host Stefan Koldehoff ist Chefreporter Kultur des Deutschlandradios. Seit mehr als 30 Jahren recherchiert er im Kunstbetrieb und weiß, wo man mal genauer hinschauen sollte. <br> <br>Reporterin Pia Behme recherchiert seit Jahren für den Deutschlandfunk und behält gerne den Überblick. Sie unterstützt das „Tatort Kunst“-Team auch im Projektmanagement. <br> <br>Künstlerische Gesamtleitung & Storytelling: Anne Preger <br>Regie: Jana Magdanz <br>Sounddesign: Timo Ackermann <br><br><strong>Außerdem kommen zu Wort: </strong><br><ul><li>Arthur Brand, Kunstdetektiv</li><li>Andreas Blühm, ehemaliger Direktor des Groninger Museums </li><li>Evert van Os, geschäftsführender Direktor von Singer Laren</li><li>Markus Keller, Kunstexperte bei der Allianz-Kunstversicherung</li></ul> <br>++++ <br> <br><strong>Mehr zum Thema in der Deutschlandfunk App: </strong><br><ul><li><a href=\"https://www.deutschlandfunkkultur.de/encro-chat-hack-ueberwachung-daten-100.html\" rel=\"noopener\" target=\"_blank\">EncroChat-Hack – Ermittlungscoup oder gefährliche Massenüberwachung?</a> – Feature von Deutschlandfunk Kultur</li></ul> <br><strong>Weiterführende Links und Quellen:</strong> <br><ul><li><a href=\"https://www.virtueelmuseum360.nl/groninger_museum_360/inzoomers/van_g\" rel=\"noopener\" target=\"_blank\">\"Der Pfarrgarten\" von Vincent van Gogh</a></li><li><a href=\"https://www.theguardian.com/world/video/2020/apr/23/museum-cameras-capture-theft-of-van-gogh-painting-video\" rel=\"noopener\" target=\"_blank\">Kameraaufnahmen vom Diebstahl des Van-Gogh-Gemäldes</a></li><li><a href=\"https://orf.at/stories/3170118/\" rel=\"noopener\" target=\"_blank\">Fotos, die Arthur Brand vom entführten “Pfarrgarten” zugespielt bekommt</a></li></ul> <br>++++ <br> <br>Ihr könnt Tatort Kunst live auf der Bühne hören und sehen – am 17. Januar 2026 auf dem Deutschlandfunk-Podcastfestival \"History Talks\" in Köln. Hier geht es zur <a href=\"https://www.deutschlandfunk.de/history-talks-das-podcastfestival-100.html\" rel=\"noopener\" target=\"_blank\">kostenlosen Anmeldung</a>. <br> <br>Podcast-Tipp: \"<a href=\"https://www.rbb24.de/panorama/thema/podcast/imvisier/\" rel=\"noopener\" target=\"_blank\">Crime History“ und „Im Visier”</a> vom rbb <br> <br>++++ <br> <br>Wenn Euch \"Tatort Kunst\" gefällt, abonniert uns, und empfehlt uns weiter. Feedback gerne an tatortkunst@deutschlandfunk.de</a>. <br> <br>Noch mehr spannende Podcasts gibt’s in der Deutschlandfunk App. Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
-    "date": "2025-11-20T05:00:00.000Z",
-    "url": "https://www.deutschlandfunk.de/tatort-kunst-museum-van-gogh-diebstahl-artnapping-teil-eins-100.html",
-    "image": "https://bilder.deutschlandfunk.de/7a/d4/70/54/7ad47054-eed6-42c7-af4e-72633983afae/tatort-kunst-kunstdiebstahl-van-gogh-1-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2025/11/20/kunstdiebstahl_der_entfuehrte_van_gogh_12_dlf_20251120_0600_2607fa6b.mp3?refId=tatort-kunst-102",
-    "duration": "38 Min",
-    "tags": [
-      "kunst",
-      "kunstmarkt",
-      "true-crime",
-      "kultur",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kunst",
-      "Kultur",
-      "True Crime"
     ],
     "language": "de"
   },
