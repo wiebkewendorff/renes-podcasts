@@ -1,10 +1,140 @@
 [
   {
+    "id": "dlf-kultur-heute:5a2bb331-1bdb-5f49-97f6-3c1502bfd9b7",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Der Adventsbestseller: \"Frau Elises Stand der kleinen Weihnachtswunder\"",
+    "summary": "Drees, Jan www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-21T14:49:21.000Z",
+    "url": "https://www.deutschlandfunk.de/der-adventsbestseller-frau-elises-stand-der-kleinen-weihnachtswunder-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/21/der_adventsbestseller_frau_elises_stand_der_kleinen_dlf_20261221_1549_dd42a0c8.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:38af12dc-f498-523b-9039-dc4d870e2820",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Mutterschaft universell: Gastspielreise des BE mit #Motherfuckinghood nach Tunis",
+    "summary": "Burkhardt, Susanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-21T14:43:17.000Z",
+    "url": "https://www.deutschlandfunk.de/mutterschaft-universell-gastspielreise-des-be-mit-motherfuckinghood-nach-tunis-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/21/mutterschaft_universell_gastspielreise_des_be_mit_dlf_20261221_1543_4d3f76d2.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:f437b8aa-0d2d-58e4-a73e-d73c9911b7e8",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Dunesday sorgt für US-Kinorekord / Tag des Kurzfilms",
+    "summary": "Schäfer-Noske, Doris www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-21T14:33:27.000Z",
+    "url": "https://www.deutschlandfunk.de/dunesday-sorgt-fuer-us-kinorekord-tag-des-kurzfilms-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/21/dunesday_sorgt_fuer_us_kinorekord_tag_des_kurzfilms_dlf_20261221_1533_bd3bb07d.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:644a6fb4-e94d-5895-9bbb-575d262b38c3",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Whimsy Maxxing - Die Optimierung der Unbeschwertheit",
+    "summary": "Kühne, Gesine www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-21T14:28:00.000Z",
+    "url": "https://www.deutschlandfunk.de/whimsy-maxxing-die-optimierung-der-unbeschwertheit-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/21/whimsy_maxxing_die_optimierung_der_unbeschwertheit_dlf_20261221_1528_d336d7e3.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:e0be3a2e-da2e-5798-baf6-28a72929b96b",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Opernjahr 2026 / Rückblick",
+    "summary": "Fuchs, Jörn Florian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-21T14:20:35.000Z",
+    "url": "https://www.deutschlandfunk.de/opernjahr-2026-rueckblick-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/21/opernjahr_2026_rueckblick_dlf_20261221_1520_8d32f83c.mp3?refId=kultur-heute-104",
+    "duration": "11 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:da8f1bef-4a7a-5f93-afe1-ad26d75a2027",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "\"Dead Alive\" - Essays von Zadie Smith über Empathie und soziale Gerechtigkeit",
+    "title": "\"Dead & Alive\" - Essays von Zadie Smith über Empathie und soziale Gerechtigkeit",
     "summary": "Brinkmann, Sigrid www.deutschlandfunk.de, Kultur aktuell",
     "date": "2026-12-20T13:49:29.000Z",
     "url": "https://www.deutschlandfunk.de/dead-alive-essays-von-zadie-smith-ueber-empathie-und-soziale-gerechtigkeit-100.html",
@@ -114,136 +244,6 @@
     "url": "https://www.deutschlandfunk.de/musik-in-vollen-zuegen-mitmach-gigs-in-der-prager-strassenbahn-102.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/musik_in_vollen_zuegen_mitmach_gigs_in_der_prager_dlf_20261220_1427_94d2fdda.mp3?refId=kultur-heute-104",
-    "duration": "4 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:75db7d14-0626-5bca-b31a-3c93fbc22e85",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Terror im Stadtbild - Katharina Ciax zum Sicherheitsdesign am Breitscheidplatz",
-    "summary": "Elsäßer, Fabian; Ignatowitsch, Julian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-20T13:12:30.000Z",
-    "url": "https://www.deutschlandfunk.de/terror-im-stadtbild-katharina-ciax-zum-sicherheitsdesign-am-breitscheidplatz-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/terror_im_stadtbild_katharina_ciax_zum_sicherheitsdesign_am_dlf_20261220_1412_6dcfdb3e.mp3?refId=kultur-heute-104",
-    "duration": "14 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:4b61eafb-1911-576b-b231-e90d97082a1d",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Mein Kampf\" - Johan Simons inszeniert George Taboris Klassiker in Bochum",
-    "summary": "Keim, Stefan www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-20T13:06:06.000Z",
-    "url": "https://www.deutschlandfunk.de/mein-kampf-johan-simons-inszeniert-george-taboris-klassiker-in-bochum-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/mein_kampf_johan_simons_inszeniert_george_taboris_klassiker_dlf_20261220_1406_96cdd598.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:c6437b32-4a69-5815-9df2-26ad7f676e44",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Und sonst so - Haftbefehl und Investionspflicht der Streamingdienste",
-    "summary": "Allroggen, Antje www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-18T14:53:00.000Z",
-    "url": "https://www.deutschlandfunk.de/und-sonst-so-haftbefehl-und-investionspflicht-der-streamingdienste-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/18/und_sonst_so_haftbefehl_und_investionspflicht_der_dlf_20261218_1553_1ae11cea.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:754ba5d2-dc05-52d3-a3bb-cb8caee40a9a",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Leute wie du und ich - Rebecca Ivory: \"Free Therapy\"",
-    "summary": "Fuchs, Undine www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-18T14:46:00.000Z",
-    "url": "https://www.deutschlandfunk.de/eute-wie-du-und-ich-rebecca-ivory-free-therapy-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/18/leute_wie_du_und_ich_rebecca_ivory_free_therapy_dlf_20261218_1546_67de4e55.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:47647b89-e4fb-5562-be3e-2125d2b55c21",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Gratulation: Hollywood-Regisseur Steven Spielberg wird 80",
-    "summary": "Sieb, Antje www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-18T14:41:00.000Z",
-    "url": "https://www.deutschlandfunk.de/gratulation-hollywood-regisseur-steven-spielberg-wird-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/18/gratulation_hollywood_regisseur_steven_spielberg_wird_80_dlf_20261218_1541_73dc4996.mp3?refId=kultur-heute-104",
     "duration": "4 Min",
     "tags": [
       "kultur",
