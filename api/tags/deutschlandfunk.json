@@ -1,5 +1,161 @@
 [
   {
+    "id": "dlf-kultur-heute:2b826888-d617-5283-97fc-32c454337bfc",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Birgit Virnich: \"Leben - Trotz allem\" - Frauen in der Ukraine",
+    "summary": "Lieblang, Andrea www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-22T14:53:00.000Z",
+    "url": "https://www.deutschlandfunk.de/birgit-virnich-leben-trotz-allem-frauen-in-der-ukraine-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/22/birgit_virnich_leben_trotz_allem_frauen_in_der_ukraine_dlf_20261222_1553_a662cb7c.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:73eb658f-9dcf-534b-83fb-92091244d50e",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "NS-Tragikomödie \"Kochschule Schwarz\" - Humorvoll in die Geschichte schauen",
+    "summary": "Siniawski, Adalbert; Levy, Dani www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-22T14:42:00.000Z",
+    "url": "https://www.deutschlandfunk.de/ns-tragikomoedie-kochschule-schwarz-humorvoll-in-die-geschichte-schauen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/22/ns_tragikomoedie_kochschule_schwarz_humorvoll_in_die_dlf_20261222_1542_9f60f436.mp3?refId=kultur-heute-104",
+    "duration": "10 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:0325f583-4a9a-50b2-8ce6-ae779a4de386",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Aus für \"House of Jazz\", \"Sopranos\"-Star Richard Portnow gestorben",
+    "summary": "Buchmann, Anja www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-22T14:38:00.000Z",
+    "url": "https://www.deutschlandfunk.de/aus-fuer-house-of-jazz-sopranos-star-richard-portnow-gestorben-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/22/aus_fuer_house_of_jazz_sopranos_star_richard_portnow_dlf_20261222_1538_5067984c.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:23476d71-9ae4-5798-bbc3-2ec303e8629d",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Angriffe auf Institutionen - Das Jahr 2026 in der Kulturpolitik",
+    "summary": "Balzer, Vladimir www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-22T14:30:00.000Z",
+    "url": "https://www.deutschlandfunk.de/angriffe-auf-institutionen-das-jahr-2026-in-der-kulturpolitik-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/22/angriffe_auf_institutionen_das_jahr_2026_in_der_dlf_20261222_1530_ff572c54.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:1856a629-3b47-56e3-9f1e-b00e5a33cb7a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Stolz und Vorurteil\" und der Rückblick auf das Serienjahr 2026",
+    "summary": "Ignatowitsch, Julian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-22T14:17:00.000Z",
+    "url": "https://www.deutschlandfunk.de/stolz-und-vorurteil-und-der-rueckblick-auf-das-serienjahr-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/22/stolz_und_vorurteil_und_der_rueckblick_auf_das_serienjahr_dlf_20261222_1517_0f54e930.mp3?refId=kultur-heute-104",
+    "duration": "13 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:11615935-9650-5963-bc72-a921da97689e",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Pina-Bausch-Zentrum in Wuppertal - Die Entscheidung des Rats der Stadt",
+    "summary": "Seitz, Stefan www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-22T14:11:00.000Z",
+    "url": "https://www.deutschlandfunk.de/pina-bausch-zentrum-in-wuppertal-die-entscheidung-des-rats-der-stadt-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/22/pina_bausch_zentrum_in_wuppertal_die_entscheidung_des_rats_dlf_20261222_1511_93502c22.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-das-feature:f89f5030-459f-5d75-a464-bdc5862c3509",
     "source": "dlf-das-feature",
     "sourceTitle": "Das Feature – Deutschlandfunk",
@@ -141,162 +297,6 @@
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/21/whimsy_maxxing_die_optimierung_der_unbeschwertheit_dlf_20261221_1528_d336d7e3.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:e0be3a2e-da2e-5798-baf6-28a72929b96b",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Opernjahr 2026 / Rückblick",
-    "summary": "Fuchs, Jörn Florian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-21T14:20:35.000Z",
-    "url": "https://www.deutschlandfunk.de/opernjahr-2026-rueckblick-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/21/opernjahr_2026_rueckblick_dlf_20261221_1520_8d32f83c.mp3?refId=kultur-heute-104",
-    "duration": "11 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:da8f1bef-4a7a-5f93-afe1-ad26d75a2027",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Dead & Alive\" - Essays von Zadie Smith über Empathie und soziale Gerechtigkeit",
-    "summary": "Brinkmann, Sigrid www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-20T13:49:29.000Z",
-    "url": "https://www.deutschlandfunk.de/dead-alive-essays-von-zadie-smith-ueber-empathie-und-soziale-gerechtigkeit-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/dead_alive_essays_von_zadie_smith_ueber_empathie_und_soziale_dlf_20261220_1449_a3dbf628.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:aac22f5a-e627-53ae-94c7-9e52d912db1a",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Zum Tod der kanadischen Schauspielerin Geneviève Bujold",
-    "summary": "Elsäßer, Fabian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-20T13:45:01.000Z",
-    "url": "https://www.deutschlandfunk.de/zum-tod-der-kanadischen-schauspielerin-genevi-ve-bujold-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/zum_tod_der_kanadischen_schauspielerin_genevieve_bujold_dlf_20261220_1445_acd9f2d3.mp3?refId=kultur-heute-104",
-    "duration": "3 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:dfbbfb71-48e8-51eb-9721-aa42c9c8293e",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Europäisches Kino 2027 - Die Angst vorm Rechtsruck in Frankreich",
-    "summary": "Berndt, Christian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-20T13:39:25.000Z",
-    "url": "https://www.deutschlandfunk.de/europaeisches-kino-2027-die-angst-vorm-rechtsruck-in-frankreich-106.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/europaeisches_kino_2027_die_angst_vorm_rechtsruck_in_dlf_20261220_1439_99d63050.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:67f6fb6a-45e7-5c88-8850-f9e6a02b5167",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Zu Tisch - Essen in Weihnachtsfilmen",
-    "summary": "Böhle, Alexander www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-20T13:32:45.000Z",
-    "url": "https://www.deutschlandfunk.de/zu-tisch-essen-in-weihnachtsfilmen-102.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/zu_tisch_essen_in_weihnachtsfilmen_dlf_20261220_1432_e0d45802.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:53102d03-6261-597f-a216-a85f893dd2db",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Musik in vollen Zügen: Mitmach-Gigs in der Prager Straßenbahn",
-    "summary": "Berthold, André www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-20T13:27:47.000Z",
-    "url": "https://www.deutschlandfunk.de/musik-in-vollen-zuegen-mitmach-gigs-in-der-prager-strassenbahn-102.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/20/musik_in_vollen_zuegen_mitmach_gigs_in_der_prager_dlf_20261220_1427_94d2fdda.mp3?refId=kultur-heute-104",
-    "duration": "4 Min",
     "tags": [
       "kultur",
       "theater",
