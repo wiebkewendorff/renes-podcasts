@@ -1,5 +1,161 @@
 [
   {
+    "id": "dlf-kultur-heute:501a55bc-65aa-58a8-b688-c9a21dbf50f9",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Ulrike Sterblich: \"Museum der Indizien\"",
+    "summary": "Jungen, Oliver www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-23T14:52:00.000Z",
+    "url": "https://www.deutschlandfunk.de/ulrike-sterblich-museum-der-indizien-104.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/23/ulrike_sterblich_museum_der_indizien_dlf_20261223_1552_1aa36583.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:78c8bf22-42ec-53f3-b942-19a125b92adf",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Mehr Politik als Kunst? Das Kunstjahr 2026 im Rückblick",
+    "summary": "Probst, Carsten www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-23T14:42:44.000Z",
+    "url": "https://www.deutschlandfunk.de/mehr-politik-als-kunst-das-kunstjahr-2026-im-rueckblick-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/23/mehr_politik_als_kunst_das_kunstjahr_2026_im_rueckblick_dlf_20261223_1542_f5a1f64d.mp3?refId=kultur-heute-104",
+    "duration": "9 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:4a215316-5ba9-54fd-b895-c38ce57160f4",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Guggenheim Museum - Abu Dhabi glänzt, das Original in New York ist marode",
+    "summary": "Robertz, Andreas www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-23T14:38:40.000Z",
+    "url": "https://www.deutschlandfunk.de/guggenheim-museum-abu-dhabi-glaenzt-das-original-in-new-york-ist-marode-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/23/guggenheim_museum_abu_dhabi_glaenzt_das_original_in_new_york_dlf_20261223_1538_49a004cf.mp3?refId=kultur-heute-104",
+    "duration": "4 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:fddc49cc-66d3-55e1-85f9-46e753db30b8",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "US-amerikanischer Schriftsteller William Kennedy gestorben",
+    "summary": "Allroggen, Antje www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-23T14:33:20.000Z",
+    "url": "https://www.deutschlandfunk.de/us-amerikanischer-schriftsteller-william-kennedy-gestorben-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/23/us_amerikanischer_schriftsteller_william_kennedy_gestorben_dlf_20261223_1533_0d9deb8c.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:f03293d9-fcc4-5cb7-8808-52402860324f",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Zwischen Antifa und Antitrans: Neue Harry-Potter-Serie - anschauen oder nicht?",
+    "summary": "Daniel Iller; Felicia Rolletschke; Siniawski, Adalbert www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-23T14:24:30.000Z",
+    "url": "https://www.deutschlandfunk.de/zwischen-antifa-und-antitrans-neue-harry-potter-serie-anschauen-oder-nicht-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/23/zwischen_antifa_und_antitrans_neue_harry_potter_serie_dlf_20261223_1524_2f97c51d.mp3?refId=kultur-heute-104",
+    "duration": "10 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:aa962d55-df58-5b41-aaaa-29ff70ccbc32",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Ein wunderbarer Mensch\" Schauspieler Reiner Schöne zu Clint Eastwood",
+    "summary": "Siniawski, Adalbert; Albrecht, Jörg www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-23T14:11:30.000Z",
+    "url": "https://www.deutschlandfunk.de/ein-wunderbarer-mensch-schauspieler-reiner-schoene-zu-clint-eastwood-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/23/ein_wunderbarer_mensch_schauspieler_reiner_schoene_zu_clint_dlf_20261223_1511_1c94d638.mp3?refId=kultur-heute-104",
+    "duration": "13 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "10-minuten-wissen-kunst:6b2b00635b3ff3bf924ba12d",
     "source": "10-minuten-wissen-kunst",
     "sourceTitle": "10 Minuten Wissen – Kunst",
@@ -114,162 +270,6 @@
     "url": "https://www.deutschlandfunk.de/angriffe-auf-institutionen-das-jahr-2026-in-der-kulturpolitik-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/22/angriffe_auf_institutionen_das_jahr_2026_in_der_dlf_20261222_1530_ff572c54.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:1856a629-3b47-56e3-9f1e-b00e5a33cb7a",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Stolz und Vorurteil\" und der Rückblick auf das Serienjahr 2026",
-    "summary": "Ignatowitsch, Julian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-22T14:17:00.000Z",
-    "url": "https://www.deutschlandfunk.de/stolz-und-vorurteil-und-der-rueckblick-auf-das-serienjahr-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/22/stolz_und_vorurteil_und_der_rueckblick_auf_das_serienjahr_dlf_20261222_1517_0f54e930.mp3?refId=kultur-heute-104",
-    "duration": "13 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:11615935-9650-5963-bc72-a921da97689e",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Pina-Bausch-Zentrum in Wuppertal - Die Entscheidung des Rats der Stadt",
-    "summary": "Seitz, Stefan www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-22T14:11:00.000Z",
-    "url": "https://www.deutschlandfunk.de/pina-bausch-zentrum-in-wuppertal-die-entscheidung-des-rats-der-stadt-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/22/pina_bausch_zentrum_in_wuppertal_die_entscheidung_des_rats_dlf_20261222_1511_93502c22.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:5a2bb331-1bdb-5f49-97f6-3c1502bfd9b7",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Der Adventsbestseller: \"Frau Elises Stand der kleinen Weihnachtswunder\"",
-    "summary": "Drees, Jan www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-21T14:49:21.000Z",
-    "url": "https://www.deutschlandfunk.de/der-adventsbestseller-frau-elises-stand-der-kleinen-weihnachtswunder-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/21/der_adventsbestseller_frau_elises_stand_der_kleinen_dlf_20261221_1549_dd42a0c8.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:38af12dc-f498-523b-9039-dc4d870e2820",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Mutterschaft universell: Gastspielreise des BE mit #Motherfuckinghood nach Tunis",
-    "summary": "Burkhardt, Susanne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-21T14:43:17.000Z",
-    "url": "https://www.deutschlandfunk.de/mutterschaft-universell-gastspielreise-des-be-mit-motherfuckinghood-nach-tunis-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/21/mutterschaft_universell_gastspielreise_des_be_mit_dlf_20261221_1543_4d3f76d2.mp3?refId=kultur-heute-104",
-    "duration": "7 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:f437b8aa-0d2d-58e4-a73e-d73c9911b7e8",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Dunesday sorgt für US-Kinorekord / Tag des Kurzfilms",
-    "summary": "Schäfer-Noske, Doris www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-21T14:33:27.000Z",
-    "url": "https://www.deutschlandfunk.de/dunesday-sorgt-fuer-us-kinorekord-tag-des-kurzfilms-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/21/dunesday_sorgt_fuer_us_kinorekord_tag_des_kurzfilms_dlf_20261221_1533_bd3bb07d.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:644a6fb4-e94d-5895-9bbb-575d262b38c3",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Whimsy Maxxing - Die Optimierung der Unbeschwertheit",
-    "summary": "Kühne, Gesine www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-21T14:28:00.000Z",
-    "url": "https://www.deutschlandfunk.de/whimsy-maxxing-die-optimierung-der-unbeschwertheit-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/21/whimsy_maxxing_die_optimierung_der_unbeschwertheit_dlf_20261221_1528_d336d7e3.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
     "tags": [
       "kultur",

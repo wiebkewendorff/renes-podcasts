@@ -1,5 +1,32 @@
 [
   {
+    "id": "dlf-der-rest-ist-geschichte:be27bf4d-4262-52ce-9998-2e68fa7c254a",
+    "source": "dlf-der-rest-ist-geschichte",
+    "sourceTitle": "Der Rest ist Geschichte – Deutschlandfunk",
+    "type": "rss",
+    "title": "Nikolaus bis Santa Claus - Wer ist der Weihnachtsmann?",
+    "summary": "Roter Mantel, weißer Bart und ein Sack voller Geschenke: Das ist der Weihnachtsmann. Sein historisches Vorbild ist Nikolaus von Myra, ein Super-Heiliger der Geschichte. Heute ist der Weihnachtsmann auch eine Werbefigur, nicht nur für braune Limonade.<br><br><strong>Das erwartet Euch in dieser Folge:</strong><br><br>(01:56) Zwei historische Namensgeber: Nikolaus von Myra und Nikolaus von Sion<br>(16:00) Im 11. Jahrhundert wird Nikolaus zum „Super-Heiligen“<br>(26:15) Martin Luther kritisiert die Verehrung des Nikolaus und erfindet das Christkind<br>(33:50) Die dunkle Seite des Nikolaus: Knecht Ruprecht und Kollegen<br>(39:10) 19. Jahrhundert: Der Weihnachtsmann wird Werbefigur<br>(48:00) Santa Claus und Coca-Cola (1931)<br>(53:30) Der Weihnachtsmann in der DDR <br><br><strong>Unsere Gäste in dieser Folge</strong><br><br><ul><li><strong>Hartmut Leppin</strong> ist Professor für Alte Geschichte an der Universität Frankfurt am Main, zu seinen Schwerpunkten gehört die spätantike Kirchengeschichte.</li></ul><br><ul><li><strong>Daniel Drascek</strong> ist emeritierter Professor für Vergleichende Kulturwissenschaft an der Universität Regensburg. Forschung zu Nikolaus-Legenden und Weihnachtsbräuchen.</li></ul><br><strong>Die Macherinnen und Macher dieser Folge:</strong><br><br>Host: Jörg Biesler<br>Recherche, Skript und Produktion: Christian Röther und Robert Hauspurg<br>Faktencheck: Lino Krukenberg<br>Redaktion: Monika Dittrich<br><br><strong>Mehr zum Thema in der Deutschlandfunk App: </strong><br><br><ul><li><a href=\"https://www.deutschlandfunk.de/maria-gottesmutter-wahrheit-geschichte-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte</a> über Maria</li><li><a href=\"https://www.deutschlandfunk.de/jesus-nazareth-historische-figur-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte</a> über Jesus</li></ul><br><strong>Weiterführende Links: </strong><br><br><ul><li><a href=\"https://www.uni-regensburg.de/bibliothek/ub/veranstaltungen/virtuelle-ausstellungen/herr-winter/vom-reaktionaer-zum-label\" rel=\"noopener\" target=\"_blank\">Einfluss des Gedichts \"Herr Winter\"</a> auf das Bild vom Weihnachtsmann (19. Jahrhundert) </li><li>Informationen über <a href=\"https://www.vaticannews.va/de/tagesheiliger/12/06/heiliger-nikolaus-von-myra.html\" rel=\"noopener\" target=\"_blank\">Nikolaus von Myra</a> (Seite des Vatikan) </li></ul><br><strong>Unser Podcast-Tipp in dieser Woche: </strong><br><br><a href=\"https://www.deutschlandfunk.de/crashkurs-100.html\" rel=\"noopener\" target=\"_blank\">Crashkurs</a>: Wirtschaft trifft Geschichte<br><br>+++++<br> <br>Wenn Euch \"Der Rest ist Geschichte\" gefällt, abonniert uns und empfehlt uns weiter. Für Kritik, Fragen und Anregungen schickt uns eine E-Mail an derrestistgeschichte@deutschlandfunk.de</a>.<br><br>+++++<br><br>Noch mehr spannende Podcasts gibt’s in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.  <br>Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
+    "date": "2026-12-24T08:00:00.000Z",
+    "url": "https://www.deutschlandfunk.de/nikolaus-weihnachtsmann-geschichte-konsum-100.html",
+    "image": "https://bilder.deutschlandfunk.de/dd/99/7f/91/dd997f91-73a1-4fba-a234-69d9dda23a5f/nikolaus-von-myra-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/24/nikolaus_bis_santa_claus_wer_ist_der_weihnachtsmann_dlf_20261224_0900_47b694ad.mp3?refId=deutschlandfunk-der-rest-ist-geschichte-100",
+    "duration": "57 Min",
+    "tags": [
+      "geschichte",
+      "zeitgeschichte",
+      "gesellschaft",
+      "politik",
+      "bildung",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Geschichte",
+      "Gesellschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-der-rest-ist-geschichte:https-podcast-mp3-dradio-de-podcast-2026-07-09-drig-empfiehlt-das-kalenderblatt-dlf-20260709-1300-df6cc12d-mp3-refid-deutschlandfunk-der-rest-ist-geschichte-100",
     "source": "dlf-der-rest-ist-geschichte",
     "sourceTitle": "Der Rest ist Geschichte – Deutschlandfunk",
@@ -254,33 +281,6 @@
     "image": "https://bilder.deutschlandfunk.de/62/43/80/52/62438052-1bbb-40d2-876d-231cf228b1ab/mittelalter-handwerk-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/10/22/handwerk_zuenfte_und_zukunft_dlf_20261022_1300_473746cc.mp3?refId=deutschlandfunk-der-rest-ist-geschichte-100",
     "duration": "47 Min",
-    "tags": [
-      "geschichte",
-      "zeitgeschichte",
-      "gesellschaft",
-      "politik",
-      "bildung",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Geschichte",
-      "Gesellschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-der-rest-ist-geschichte:009f0cec-0a22-55f6-8aaf-15ee5e1ca9ff",
-    "source": "dlf-der-rest-ist-geschichte",
-    "sourceTitle": "Der Rest ist Geschichte – Deutschlandfunk",
-    "type": "rss",
-    "title": "Menschen als Ware - Warum es noch immer 50 Millionen Sklaven gibt",
-    "summary": "Sklaverei gab es schon in der Steinzeit, und der Wohlstand der Westens fußte auch auf Sklavenarbeit. Obwohl diese Art der Ausbeutung längst geächtet ist, leben heute noch immer Millionen Menschen unter den Bedingungen moderner Sklaverei.<br><br><strong>Das erwartet Euch in dieser Folge:</strong><br><br>(03:46) Wie Sklaverei heute aussieht <br>(11:25) Sklaven in der griechischen und römischen Antike <br>(14:43) Der Spartakus-Aufstand <br>(18:59) Der transatlantische Sklavenhandel <br>(22:45) Das Massaker auf dem Sklavenschiff Zong <br>(27:19) Sklaverei als Teil der deutschen Geschichte <br>(29:53) Widerstand, Aufstände und Revolutionen von Versklavten<br>(35:34) Wann und wie Sklaverei abgeschafft wurde <br>(39:11) Sklaven im 21. Jahrhundert - vom \"Luxus\" zur \"Wegwerfware\"<br><br><strong>Unsere Gäste in dieser Folge:</strong><br><br><ul><li><strong>Michael Zeuske </strong>vom Bonn Center for Dependency and Slavery Studies ist Historiker und Autor von „Sklaverei. Eine Menschheitsgeschichte von der Steinzeit bis heute\".</li></ul><br><ul><li><strong>Martin Lewerentz </strong>ist Pressesprecher von International Justice Mission Deutschland.</li></ul><br><strong>Die Macherinnen und Macher dieser Folge: </strong><br><br>Host: Jörg Biesler<br>Recherche, Skript und Produktion: Anja Reinhardt und Thomas Ibrahim<br>Faktencheck: Florian Twente und Jule Dieterle<br>Redaktion: Monika Dittrich und Christian Röther <br><br><strong>Mehr zum Thema in der Deutschlandfunk App: </strong><br><br><ul><li><a href=\"https://www.deutschlandfunk.de/usa-geschichte-rassismus-sklaverei-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte</a> über Sklaverei und Rassismus in den USA </li><li><a href=\"https://www.deutschlandfunk.de/voelkermord-voelkerrecht-holocaust-geschichte-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte</a> über Völkermord</li><li><a href=\"https://www.deutschlandfunk.de/deutsche-kolonien-verdraengte-verbrechen-dlf-0b5b6c96-100.html\" rel=\"noopener\" target=\"_blank\">Der Rest ist Geschichte</a> über deutsche Kolonialverbrechen</li></ul><br><strong>Weiterführende Links:</strong><br><br><ul><li>Unser Experte Michael Zeuske über <a href=\"https://www.bpb.de/shop/zeitschriften/apuz/216476/globale-sklavereien-geschichte-und-gegenwart/\" rel=\"noopener\" target=\"_blank\">Geschichte und Gegenwart von Sklaverei</a></li><li>Der Internetauftritt von <a href=\"https://ijm-deutschland.de/\" rel=\"noopener\" target=\"_blank\">International Justice Mission Deutschland</a></li></ul><br><strong>Unser Podcast-Tipp in dieser Woche:</strong><br><br><ul><li><a href=\"https://www.deutschlandfunk.de/amerika-verstehen-mit-volker-depkat-100.html\" rel=\"noopener\" target=\"_blank\">Amerika verstehen. Mit Volker Depkat</a></li></ul><br>+++++<br> <br>Wenn Euch \"Der Rest ist Geschichte\" gefällt, abonniert uns und empfehlt uns weiter. Für Kritik, Fragen und Anregungen schickt uns eine E-Mail an derrestistgeschichte@deutschlandfunk.de</a>.<br><br>+++++<br><br>Noch mehr spannende Podcasts gibt’s in der <a href=\"https://www.deutschlandfunk.de/dlf-app/\" rel=\"noopener\" target=\"_blank\">Deutschlandfunk App</a>.  <br>Folgt dem Deutschlandfunk auch auf <a href=\"https://www.instagram.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Instagram</a> oder <a href=\"https://www.facebook.com/deutschlandfunk/\" rel=\"noopener\" target=\"_blank\">Facebook</a>.",
-    "date": "2026-10-15T11:00:00.000Z",
-    "url": "https://www.deutschlandfunk.de/sklaven-geschichte-zwangsarbeit-ausbeutung-100.html",
-    "image": "https://bilder.deutschlandfunk.de/51/4a/df/de/514adfde-0695-403f-a61e-8fc711cdfc41/moderne-sklaverei-108-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/10/15/warum_es_noch_immer_50_millionen_sklaven_gibt_dlf_20261015_1300_f214fc53.mp3?refId=deutschlandfunk-der-rest-ist-geschichte-100",
-    "duration": "45 Min",
     "tags": [
       "geschichte",
       "zeitgeschichte",
