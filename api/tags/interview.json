@@ -1,5 +1,32 @@
 [
   {
+    "id": "dlf-zeitzeugen-im-gespraech:8e42d35b-a4d2-590a-a52a-e030f2e6ebe3",
+    "source": "dlf-zeitzeugen-im-gespraech",
+    "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
+    "type": "rss",
+    "title": "Winzer Ahmet Yildirim: \"Wein muss einfach Bock machen\"",
+    "summary": "Ahmet Yildirim ist Winzer im Rheingau - als Sohn türkischer Einwanderer und Muslim eine Rarität. Seiner Familie war Weinkultur fremd. Sein Berufswunsch führte zunächst zu einem Zerwürfnis mit dem Vater. Doch für ihn gilt: Ohne Kampfgeist kein Wein. Howard, Tina www.deutschlandfunk.de, Köpfe",
+    "date": "2026-12-26T10:05:00.000Z",
+    "url": "https://www.deutschlandfunk.de/winzer-ahmet-yildirim-wein-100.html",
+    "image": "https://bilder.deutschlandfunk.de/12/cd/57/7e/12cd577e-bc2d-4502-afca-ad9eae6b39dc/ahmet-yildirim-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/26/winzer_ahmet_yildirim_wein_muss_einfach_bock_machen_dlf_20261226_1105_f67b6e89.mp3?refId=zeitzeugen-im-gespraech-102",
+    "duration": "55 Min",
+    "tags": [
+      "zeitzeugen",
+      "geschichte",
+      "biografie",
+      "interview",
+      "gesellschaft",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Geschichte",
+      "Gesellschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "zeit-alles-gesagt:7cfa057b-e5fd-4d86-bc8c-b1a648a4591d",
     "source": "zeit-alles-gesagt",
     "sourceTitle": "Alles gesagt? – DIE ZEIT",
@@ -253,33 +280,6 @@
     "url": "https://www.deutschlandfunk.de/zeitzeugen-im-gespraech-ulrich-schneider-ehem-paritaetischer-gesamtverband-100.html",
     "image": "https://bilder.deutschlandfunk.de/b9/7b/ea/b0/b97beab0-7fe9-45c9-88fb-a6de401f7e4b/ulrich-schneider-ehemaliger-hauptgeschaeftsfuhrer-paritaetischer-wohlfahrtsverband-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/01/29/zeitzeugen_im_gespraech_ulrich_schneider_ehem_paritaetischer_dlf_20260129_1915_5f1a0c37.mp3?refId=zeitzeugen-im-gespraech-102",
-    "duration": "55 Min",
-    "tags": [
-      "zeitzeugen",
-      "geschichte",
-      "biografie",
-      "interview",
-      "gesellschaft",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Geschichte",
-      "Gesellschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-zeitzeugen-im-gespraech:https-podcast-mp3-dradio-de-podcast-2026-06-25-jonas-panning-im-gespraech-mit-peer-steinbrueck-ehm-dlf-20260625-1915-a73a7fc2-mp3-refid-zeitzeugen-im-gespraech-102",
-    "source": "dlf-zeitzeugen-im-gespraech",
-    "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
-    "type": "rss",
-    "title": "Peer Steinbrück - \"Die Menschen wollen wissen: Wo will die Politik mit mir hin?\"",
-    "summary": "Peer Steinbrück (SPD) ist für seine klaren Worte bekannt. Aus der Finanzkrise 2008 und Reformagenda 2010 zieht der ehemalige Bundesfinanzminister eine Lehre, die stärker beachtet werden sollte: Die Folgen von Krisen müssen klar kommuniziert werden. Panning, Jonas www.deutschlandfunk.de, Zeitzeugen im Gespräch",
-    "date": "2026-06-25T17:15:00.000Z",
-    "url": "https://www.deutschlandfunk.de/jonas-panning-im-gespraech-mit-peer-steinbrueck-ehm-ministerpraesident-nrw-100.html",
-    "image": "https://bilder.deutschlandfunk.de/f9/b0/69/1e/f9b0691e-80a8-43ed-b3b8-36cf089e840b/peer-steinbrueck-spd-102-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/06/25/jonas_panning_im_gespraech_mit_peer_steinbrueck_ehm_dlf_20260625_1915_a73a7fc2.mp3?refId=zeitzeugen-im-gespraech-102",
     "duration": "55 Min",
     "tags": [
       "zeitzeugen",
