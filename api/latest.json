@@ -1,5 +1,28 @@
 [
   {
+    "id": "zeitzeichen:bcc702716d4d303a2cdb0f01f8865483",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Marlene Dietrich: ein Filmstarleben in preußischer Perfektion",
+    "summary": "<p>Am 27. 12.1901 wird sie in Berlin geboren. Ihren Weltruhm begründet sie als Künstlerin, die nichts dem Zufall überlässt. Nicht ihre Rollen. Nicht ihren Look. Nicht ihren Mythos.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Burkhard Hupe:</strong><br><ul><li>warum Marlene Dietrich sich selbst nicht für eine gute Sängerin hält,</li><li>wie aus einer unbekannten Schauspielerin über Nacht ein Weltstar wird,</li><li>weshalb sie bei ihrer Rückkehr nach Deutschland vor allem um ihren Mantel fürchtet,</li><li>warum Marlenes Tochter das Leben ihrer Mutter als Tragödie bezeichnet.</li></ul><br>Am 27. Dezember 1901 wird Marlene Dietrich in Berlin-Schöneberg geboren. Sie wächst mit preußischer Disziplin auf, entdeckt in den wilden Zwanzigern die Berliner Bühnen und schafft 1930 mit \"Der blaue Engel\" den internationalen Durchbruch. In Hollywood wird sie zum Sexsymbol und zur Stilikone. Dabei überlässt sie nichts dem Zufall. Jedes Foto, jeder Auftritt, jedes Detail ihres Erscheinungsbilds soll perfekt sein.<br><br>Im Zweiten Weltkrieg unterstützt Dietrich die amerikanischen Truppen und zieht damit den Zorn vieler Deutscher auf sich. Auch nach dem Krieg feiert sie als Sängerin weltweit Erfolge. Doch nach mehreren Stürzen und Knochenbrüchen zieht sie sich Ende der 1970er Jahre in ihre Pariser Wohnung zurück. Dort lebt sie bis zu ihrem Tod 1992 weitgehend abgeschottet von der Öffentlichkeit.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Christiane Grün, Personenarchiv der Kinemathek Berlin</li><li>Marcus Stiglegger, Filmwissenschaftler</li><li>Maria Riva, Tochter von Marlene Dietrich. Boulevard Bio, WDR, 1992</li><li>Marlene Dietrich, Interview, SVT, Schwedisches Fernsehen, 1972</li><li>Donald Spoto: Marlene Dietrich - die große Biografie, Hyne Filmbibliothek, Berlin 1992</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/marlene-dietrich-150.html\" rel=\"noopener\" target=\"_blank\">14.09.1993 - Berlin kauft den Nachlass von Marlene Dietrich</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-paulette-goddard-104.html\" rel=\"noopener\" target=\"_blank\">03.06.1910 - Geburtstag der US-Schauspielerin Paulette Goddard</a></li><li>Stichtag: <a href=\"https://www1.wdr.de/stichtag/stichtag-josef-von-sternberg-100.html\" rel=\"noopener\" target=\"_blank\">22. Dezember 1969 - Todestag des Regisseurs Josef von Sternberg</a></li><li>Zeitzeichen: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-todestag-coco-chanel-100.html\" rel=\"noopener\" target=\"_blank\">10.01.1971: Modeschöpferin Coco Chanel stirbt in Paris</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens!<br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt</strong></a><strong>.</strong><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Burkhard Hupe <br>Redaktion: Christoph Tiegel und Sefa Inci Suvak",
+    "date": "2026-12-27T05:00:58.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-marlene-dietrich-ein-filmstarleben-in-preussischer-perfektion-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-marlene-dietrich-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/22/5a2b6e3c-b81d-41d6-b2d7-20cb74dab899/5a2b6e3c-b81d-41d6-b2d7-20cb74dab899_MP3-128.mp3",
+    "duration": "15 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-zeitzeugen-im-gespraech:8e42d35b-a4d2-590a-a52a-e030f2e6ebe3",
     "source": "dlf-zeitzeugen-im-gespraech",
     "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
@@ -216,30 +239,6 @@
     ],
     "category": [
       "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "detektor-fm-spektrum:https-detektor-fm-p-4131310",
-    "source": "detektor-fm-spektrum",
-    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
-    "type": "rss",
-    "title": "Hinter den Kulissen der Wissenschaftspodcasts",
-    "summary": "Wissenschaft-Snacks treffen auf Deep-Dives\n<p>Wie vermittelt man komplexe Forschungsergebnisse unterhaltsam und zugleich wissenschaftlich präzise? Wir beim Podcastradio <em>detektor.fm</em> setzen dabei auf unterschiedliche Audioformate, unter anderem in enger Kooperation mit der Redaktion von <em>Spektrum der Wissenschaft</em>. <strong>Marc Zimmer</strong> präsentiert im wöchentlichen „Spektrum-Podcast“ kompakte Episoden von meist 25 Minuten Länge.</p>\n<p><strong>Katharina Menne</strong> hingegen widmet sich im monatlichen Format „Die großen Fragen der Wissenschaft“ gemeinsam mit Carsten Könneker mindestens 90 Minuten lang fundamentalen Phänomenen und gemeinsam porträtieren sie die Persönlichkeiten hinter der Forschung.</p>\nVerblüffende Fakten und die heilende Kraft der Liebe\n<p>Neben Einblicken in Forschung und Wissenschaft bieten die Podcasts zahlreiche verblüffende Alltagsfakten. Katharina Menne erinnert sich zum Beispiel an ein Experiment aus der Folge „Was ist Liebe?“. Die Biopsychologin Beate Ditzen von der Universität Zürich hatte untersucht, ob bei Verliebten Wunden schneller heilen.</p>\nDie großen ungelösten Rätsel der Menschheit\n<p>Trotz der Fortschritte in der Wissenschaft bleiben fundamentale Rätsel der Menschheit ungelöst. Wenn Katharina Menne eine wissenschaftliche Frage abschließend beantworten könnte, dann wüsste sie gern, wie die genaue Entstehung des Universums abgelaufen ist. Marc Zimmer würde in die Zukunft reisen, um die Auswirkungen von künstlicher Intelligenz abschätzen zu können, und er würde gern klären, ob es außerirdischen Leben gibt.</p>",
-    "date": "2026-12-24T04:00:48.000Z",
-    "url": "https://feedpress.me/link/19604/17576320/forschungsquartett-wissenschaftspodcasts",
-    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/20261209crossover.63.mp3",
-    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/20261209crossover.63.mp3",
-    "duration": "19 Min",
-    "tags": [
-      "wissenschaft",
-      "forschung",
-      "bildung",
-      "gesellschaft"
-    ],
-    "category": [
-      "Wissenschaft",
       "Bildung"
     ],
     "language": "de"
