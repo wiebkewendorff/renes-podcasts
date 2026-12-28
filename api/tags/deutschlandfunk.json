@@ -1,5 +1,161 @@
 [
   {
+    "id": "dlf-kultur-heute:0466ed82-5de0-5ad7-abe4-8084f1c5345e",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Die subversive Kraft des Strickens: Anke Domscheit-Berg auf dem CCC 2026",
+    "summary": "Müller, Paulus www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-27T13:46:00.000Z",
+    "url": "https://www.deutschlandfunk.de/die-subversive-kraft-des-strickens-anke-domscheit-berg-auf-dem-ccc-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/27/die_subversive_kraft_des_strickens_anke_domscheit_berg_auf_dlf_20261227_1446_e40d72f8.mp3?refId=kultur-heute-104",
+    "duration": "11 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:9516bdb2-11d9-5a7b-8d2b-cbe6985b1353",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Ende einer Ära beim Wiener Tatort - Letzte Folge mit Neuhauser und Krassnitzer",
+    "summary": "Dell, Matthias www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-27T13:40:00.000Z",
+    "url": "https://www.deutschlandfunk.de/ende-einer-aera-beim-wiener-tatort-letzte-folge-mit-neuhauser-und-krassnitzer-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/27/ende_einer_aera_beim_wiener_tatort_letzte_folge_mit_dlf_20261227_1440_8a10ad54.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:cba38685-8f61-5e9d-9e83-020d26531b70",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Multatuli: \"Max Havelaar\"",
+    "summary": "Mengeringhaus, Maximilian www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-27T13:34:00.000Z",
+    "url": "https://www.deutschlandfunk.de/multatuli-max-havelaar-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/27/multatuli_max_havelaar_dlf_20261227_1434_a50b9cca.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:4de607bc-1b80-5a63-970e-de6838305095",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Glamourös und bodenständig: zum 125. Geburtstag von Marlene Dietrich",
+    "summary": "Müller, Paulus www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-27T13:21:00.000Z",
+    "url": "https://www.deutschlandfunk.de/glamouroes-und-bodenstaendig-zum-125-geburtstag-von-marlene-dietrich-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/27/glamouroes_und_bodenstaendig_zum_125_geburtstag_von_marlene_dlf_20261227_1421_e20a71a7.mp3?refId=kultur-heute-104",
+    "duration": "11 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:016db44f-22f5-58bb-8c90-412dc68ee6de",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Songs für eine überforderte Welt - Der Jahresrückblick Popmusik 2026",
+    "summary": "Reimann, Christoph www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-27T13:12:00.000Z",
+    "url": "https://www.deutschlandfunk.de/songs-fuer-eine-ueberforderte-welt-der-jahresrueckblick-popmusik-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/27/songs_fuer_eine_ueberforderte_welt_der_jahresrueckblick_dlf_20261227_1412_28058727.mp3?refId=kultur-heute-104",
+    "duration": "10 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:1eff795d-f83d-5723-af1f-90eb2d3273e7",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Magie, nicht immer offensichtlich - Harry Potter in Serie",
+    "summary": "Wollner, Anna www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-27T13:06:00.000Z",
+    "url": "https://www.deutschlandfunk.de/magie-nicht-immer-offensichtlich-harry-potter-in-serie-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/27/magie_nicht_immer_offensichtlich_harry_potter_in_serie_dlf_20261227_1406_fd087768.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-zeitzeugen-im-gespraech:8e42d35b-a4d2-590a-a52a-e030f2e6ebe3",
     "source": "dlf-zeitzeugen-im-gespraech",
     "sourceTitle": "Zeitzeugen im Gespräch – Deutschlandfunk",
@@ -143,162 +299,6 @@
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/23/us_amerikanischer_schriftsteller_william_kennedy_gestorben_dlf_20261223_1533_0d9deb8c.mp3?refId=kultur-heute-104",
     "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:f03293d9-fcc4-5cb7-8808-52402860324f",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Zwischen Antifa und Antitrans: Neue Harry-Potter-Serie - anschauen oder nicht?",
-    "summary": "Daniel Iller; Felicia Rolletschke; Siniawski, Adalbert www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-23T14:24:30.000Z",
-    "url": "https://www.deutschlandfunk.de/zwischen-antifa-und-antitrans-neue-harry-potter-serie-anschauen-oder-nicht-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/23/zwischen_antifa_und_antitrans_neue_harry_potter_serie_dlf_20261223_1524_2f97c51d.mp3?refId=kultur-heute-104",
-    "duration": "10 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:aa962d55-df58-5b41-aaaa-29ff70ccbc32",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "\"Ein wunderbarer Mensch\" Schauspieler Reiner Schöne zu Clint Eastwood",
-    "summary": "Siniawski, Adalbert; Albrecht, Jörg www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-23T14:11:30.000Z",
-    "url": "https://www.deutschlandfunk.de/ein-wunderbarer-mensch-schauspieler-reiner-schoene-zu-clint-eastwood-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/23/ein_wunderbarer_mensch_schauspieler_reiner_schoene_zu_clint_dlf_20261223_1511_1c94d638.mp3?refId=kultur-heute-104",
-    "duration": "13 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:2b826888-d617-5283-97fc-32c454337bfc",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Birgit Virnich: \"Leben - Trotz allem\" - Frauen in der Ukraine",
-    "summary": "Lieblang, Andrea www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-22T14:53:00.000Z",
-    "url": "https://www.deutschlandfunk.de/birgit-virnich-leben-trotz-allem-frauen-in-der-ukraine-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/22/birgit_virnich_leben_trotz_allem_frauen_in_der_ukraine_dlf_20261222_1553_a662cb7c.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:73eb658f-9dcf-534b-83fb-92091244d50e",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "NS-Tragikomödie \"Kochschule Schwarz\" - Humorvoll in die Geschichte schauen",
-    "summary": "Siniawski, Adalbert; Levy, Dani www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-22T14:42:00.000Z",
-    "url": "https://www.deutschlandfunk.de/ns-tragikomoedie-kochschule-schwarz-humorvoll-in-die-geschichte-schauen-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/22/ns_tragikomoedie_kochschule_schwarz_humorvoll_in_die_dlf_20261222_1542_9f60f436.mp3?refId=kultur-heute-104",
-    "duration": "10 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:0325f583-4a9a-50b2-8ce6-ae779a4de386",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Aus für \"House of Jazz\", \"Sopranos\"-Star Richard Portnow gestorben",
-    "summary": "Buchmann, Anja www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-22T14:38:00.000Z",
-    "url": "https://www.deutschlandfunk.de/aus-fuer-house-of-jazz-sopranos-star-richard-portnow-gestorben-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/22/aus_fuer_house_of_jazz_sopranos_star_richard_portnow_dlf_20261222_1538_5067984c.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:23476d71-9ae4-5798-bbc3-2ec303e8629d",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Angriffe auf Institutionen - Das Jahr 2026 in der Kulturpolitik",
-    "summary": "Balzer, Vladimir www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-22T14:30:00.000Z",
-    "url": "https://www.deutschlandfunk.de/angriffe-auf-institutionen-das-jahr-2026-in-der-kulturpolitik-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/22/angriffe_auf_institutionen_das_jahr_2026_in_der_dlf_20261222_1530_ff572c54.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
     "tags": [
       "kultur",
       "theater",
