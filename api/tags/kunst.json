@@ -1,5 +1,135 @@
 [
   {
+    "id": "dlf-kultur-heute:45078288-e7dc-5344-8860-5ecb35346cfb",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Rezension; Dörte Hansen \"Broder\"",
+    "summary": "Albath,, Maike www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-28T14:42:00.000Z",
+    "url": "https://www.deutschlandfunk.de/rezension-doerte-hansen-broder-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/28/rezension_doerte_hansen_broder_dlf_20261228_1542_aa5cf4c7.mp3?refId=kultur-heute-104",
+    "duration": "5 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:7febdb53-19e3-5028-be4a-2e655ec31c39",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Konzertfilm - Wenn Popstar Rosalía die Beichte abnimmt",
+    "summary": "Plodroch, Ina www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-28T14:34:00.000Z",
+    "url": "https://www.deutschlandfunk.de/konzertfilm-wenn-popstar-rosal-a-die-beichte-abnimmt-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/28/konzertfilm_wenn_popstar_rosalia_die_beichte_abnimmt_dlf_20261228_1534_aa57f4f5.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:4ebc6784-6cd5-58dc-9936-35fdeca700fe",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Schwerpunkt: Was bedeutet Gemeinfreiheit für das Kultlurerbe?",
+    "summary": "Willumsen, Noah; Euler, Ellen www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-28T14:23:00.000Z",
+    "url": "https://www.deutschlandfunk.de/schwerpunkt-was-bedeutet-gemeinfreiheit-fuer-das-kultlurerbe-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/28/schwerpunkt_was_bedeutet_gemeinfreiheit_fuer_das_kultlurerbe_dlf_20261228_1523_0c54a895.mp3?refId=kultur-heute-104",
+    "duration": "11 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:07aa782a-8b9e-5981-ab74-287f7ddace65",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "\"Achtung, Abfahrt\" - Elfriede Jelineks Abschiedstext",
+    "summary": "Böttiger, Helmut www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-28T14:18:00.000Z",
+    "url": "https://www.deutschlandfunk.de/achtung-abfahrt-elfriede-jelineks-abschiedstext-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/28/achtung_abfahrt_elfriede_jelineks_abschiedstext_dlf_20261228_1518_c0479deb.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:df85f39a-334b-592b-b407-76f278c8ba1a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Die Kino-Jahres\"Odyssee\" - Cineastischer Jahresrückblick 2026",
+    "summary": "Nicodemus, Katja www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-28T14:10:00.000Z",
+    "url": "https://www.deutschlandfunk.de/die-kino-jahres-odyssee-cineastischer-jahresrueckblick-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/28/die_kino_jahresodyssee_cineastischer_jahresrueckblick_2026_dlf_20261228_1510_f7408cbc.mp3?refId=kultur-heute-104",
+    "duration": "8 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:0466ed82-5de0-5ad7-abe4-8084f1c5345e",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -115,136 +245,6 @@
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/27/songs_fuer_eine_ueberforderte_welt_der_jahresrueckblick_dlf_20261227_1412_28058727.mp3?refId=kultur-heute-104",
     "duration": "10 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:1eff795d-f83d-5723-af1f-90eb2d3273e7",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Magie, nicht immer offensichtlich - Harry Potter in Serie",
-    "summary": "Wollner, Anna www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-27T13:06:00.000Z",
-    "url": "https://www.deutschlandfunk.de/magie-nicht-immer-offensichtlich-harry-potter-in-serie-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/27/magie_nicht_immer_offensichtlich_harry_potter_in_serie_dlf_20261227_1406_fd087768.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:501a55bc-65aa-58a8-b688-c9a21dbf50f9",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Ulrike Sterblich: \"Museum der Indizien\"",
-    "summary": "Jungen, Oliver www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-23T14:52:00.000Z",
-    "url": "https://www.deutschlandfunk.de/ulrike-sterblich-museum-der-indizien-104.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/23/ulrike_sterblich_museum_der_indizien_dlf_20261223_1552_1aa36583.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:78c8bf22-42ec-53f3-b942-19a125b92adf",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Mehr Politik als Kunst? Das Kunstjahr 2026 im Rückblick",
-    "summary": "Probst, Carsten www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-23T14:42:44.000Z",
-    "url": "https://www.deutschlandfunk.de/mehr-politik-als-kunst-das-kunstjahr-2026-im-rueckblick-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/23/mehr_politik_als_kunst_das_kunstjahr_2026_im_rueckblick_dlf_20261223_1542_f5a1f64d.mp3?refId=kultur-heute-104",
-    "duration": "9 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:4a215316-5ba9-54fd-b895-c38ce57160f4",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Guggenheim Museum - Abu Dhabi glänzt, das Original in New York ist marode",
-    "summary": "Robertz, Andreas www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-23T14:38:40.000Z",
-    "url": "https://www.deutschlandfunk.de/guggenheim-museum-abu-dhabi-glaenzt-das-original-in-new-york-ist-marode-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/23/guggenheim_museum_abu_dhabi_glaenzt_das_original_in_new_york_dlf_20261223_1538_49a004cf.mp3?refId=kultur-heute-104",
-    "duration": "4 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:fddc49cc-66d3-55e1-85f9-46e753db30b8",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "US-amerikanischer Schriftsteller William Kennedy gestorben",
-    "summary": "Allroggen, Antje www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-23T14:33:20.000Z",
-    "url": "https://www.deutschlandfunk.de/us-amerikanischer-schriftsteller-william-kennedy-gestorben-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/23/us_amerikanischer_schriftsteller_william_kennedy_gestorben_dlf_20261223_1533_0d9deb8c.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
     "tags": [
       "kultur",
       "theater",
