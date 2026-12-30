@@ -1,5 +1,29 @@
 [
   {
+    "id": "detektor-fm-spektrum:https-detektor-fm-p-4119880",
+    "source": "detektor-fm-spektrum",
+    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
+    "type": "rss",
+    "title": "Katherine Johnson und die Reise ins All",
+    "summary": "<p>Katherine Johnson trotzt den Umständen ihrer Zeit. Sie wächst während der rassistischen Rassentrennung in West Virginia auf. Damit sie und ihre Geschwister eine weiterführende Schule besuchen können, zieht die Familie um — ganze 200 Kilometer weit. Dieser Schritt ermöglicht es ihr, zu studieren. Sie erhält einen Bachelor in Mathematik und Französisch.</p>\nKatherine Johnson — die Frau, die immer mehr wissen will\n<p>Ihr Interesse und vor allem auch ihr Talent für die Mathematik wird dabei schon früh entdeckt und glücklicherweise auch gefördert. Ein Collegeprofessor legt ihr nahe, später einmal Mathematikforscherin zu werden. Zunächst aber entscheidet sich Johnson für den Beruf der Lehrerin, später wird sie für knapp zwei Jahrzehnte Hausfrau und kümmert sich um ihre Familie.</p>\n<p>Mitte der 1950er schließlich bewirbt sie sich bei der NACA, der Vorgängerorganisation der NASA, als sogenannter Human Computer. So werden die Mathematikerinnen bezeichnet, die die großen Berechnungen der Weltraumforschung bewerkstelligen.</p>\n<p>Johnson fällt hier nicht nur durch ihr mathematisches Können auf, sondern auch durch ihre Neugier und ihre Durchsetzungsstärke. Ein Beispiel: Bislang sind Besprechungen nur für Männer vorgesehen — Johnson aber will mehr über die Mathematik und die Arbeit vor Ort erfahren und setzt sich einfach mit dazu. So schafft sie es auch als eine der ersten Schwarzen Frauen in die Arbeitsbereiche der weißen Männer. Erst später hebt die NASA die Rassentrennung weitestgehend auf.</p>\n<p>Johnson ist maßgeblich an den Berechnungen der Mercury und später auch der Apollo-Missionen beteiligt: Der Astronaut John Glenn beispielsweise will seinen Raumflug erst antreten, nachdem Johnson die computergenerierten Berechnungen kontrolliert hat.</p>\n<p><em>detektor.fm-</em>Redakteurin Rabea Schloz spricht in dieser Folge von „Geschichten aus der Mathematik“ über das spannende Leben von Katherine Johnson. Ihre Fragen dazu beantworten natürlich wie immer <strong>Demian Nahuel Goos</strong> und <strong>Manon Bischoff</strong> von <em>Spektrum der Wissenschaft.</em></p>",
+    "date": "2026-12-30T04:33:04.000Z",
+    "url": "https://feedpress.me/link/19604/17578627/geschichten-aus-der-mathematik-katherine-johnson",
+    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261210geschichtenausdermathematikkatherinejohnson.63.mp3",
+    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261210geschichtenausdermathematikkatherinejohnson.63.mp3",
+    "duration": "49 Min",
+    "tags": [
+      "wissenschaft",
+      "forschung",
+      "bildung",
+      "gesellschaft"
+    ],
+    "category": [
+      "Wissenschaft",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "detektor-fm-spektrum:https-detektor-fm-p-4129766",
     "source": "detektor-fm-spektrum",
     "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
@@ -203,30 +227,6 @@
     "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/1797/17/261218antrittbeianrufantritt.63.mp3",
     "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/1797/17/261218antrittbeianrufantritt.63.mp3",
     "duration": "1 Std 51 Min",
-    "tags": [
-      "wissenschaft",
-      "forschung",
-      "bildung",
-      "gesellschaft"
-    ],
-    "category": [
-      "Wissenschaft",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "detektor-fm-spektrum:https-detektor-fm-p-4126014",
-    "source": "detektor-fm-spektrum",
-    "sourceTitle": "detektor.fm – Spektrum der Wissenschaft",
-    "type": "rss",
-    "title": "Chemie: Der Duft und Geschmack von Weihnachten",
-    "summary": "<p>An Weihnachten darf leckeres Essen nicht fehlen: Gebrannte Mandeln, Vanillekipferl, Bratäpfel und Lebkuchen gehören für viele Menschen zur Weihnachtszeit einfach dazu. Das gilt auch für deftige Speisen wie Braten und andere Schmorgerichte.</p>\n<p>Hinter den vertrauten Düften und Geschmäckern steckt dabei mehr als nur ein gutes Rezept: Beim Backen und Kochen laufen zahlreiche chemische Reaktionen ab, die Farbe, Aroma, Konsistenz und Haltbarkeit unserer Lebensmittel beeinflussen.</p>\nWeihnachten ist auch nur Chemie\n<p>Ein gutes Beispiel sind gebrannte Mandeln. Genau genommen werden dabei nicht die Mandeln selbst gebrannt, sondern ihre Zuckerhülle karamellisiert. Dabei entstehen neue Aromastoffe. Auch die typische braune Farbe entsteht durch neu gebildete Molekülverbindungen — hinter dem Weihnachtsmarkt-Klassiker steckt also auch nur Chemie.</p>\n<p>Auch beim Gänsebraten entscheidet Chemie über das Ergebnis: Kollagenfasern werden beim Erhitzen weich und machen das Fleisch zarter. Auf der Haut sorgt die Maillard-Reaktion für knusprige Konsistenz und appetitliche Röstaromen. Dabei reagieren Zucker und Aminosäuren miteinander.</p>\n<p>Und dann sind da noch Vanillekipferl: Da dominiert Vanillin den typischen Duft. Echte Vanille enthält jedoch zahlreiche weitere Aromastoffe, die gemeinsam für ein besonders vielschichtiges Aroma sorgen. Und beim Bratapfel wiederum werden Zellwände abgebaut, wodurch das Fruchtfleisch weich wird. Gleichzeitig verändern sich die Aromastoffe. Für Allergiker gibt es dabei gute Nachrichten, denn durch das Erhitzen können bestimmte Proteine ihre Wirkung verlieren, was den Apfel verträglicher macht.</p>\n<p>Zu guter Letzt hätten wir noch Lebkuchen, deren duftende Gewürze gerne mal das ganze Haus füllen: Eine fast märchenhaft klingende Zutat ist Hirschhornsalz, heute als E 503 bekannt. Es setzt beim Erhitzen Gase frei, die den Teig auflockern. Allerdings kann dabei auch Acrylamid entstehen, das im Verdacht steht, krebserregend zu sein.</p>\n\n<p><strong>Verena Tang</strong> ist Chemikerin und Redakteurin bei <em>Spektrum der Wissenschaft</em>. Sie hat dort den lebensmittelchemischen Adventskalender ins Leben gerufen und wagt im Gespräch mit <em>detektor.fm</em>-Moderator Marc Zimmer den Blick hinter einige der interessantesten Türchen.</p>",
-    "date": "2026-12-18T04:00:16.000Z",
-    "url": "https://feedpress.me/link/19604/17572090/spektrum-podcast-weihnachten",
-    "image": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261218sdwchemischeweihnachten.63.mp3",
-    "audio": "https://flex2.acast.com/s/podcasts-detektorfm/u/detektor.fm/wp-content/uploads/2026/12/261218sdwchemischeweihnachten.63.mp3",
-    "duration": "28 Min",
     "tags": [
       "wissenschaft",
       "forschung",

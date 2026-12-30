@@ -1,11 +1,167 @@
 [
   {
+    "id": "dlf-kultur-heute:5ccef0b5-fa2d-5de5-8206-204bebe765ee",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Spott über Weimers Gauckeltasche, Ärger um Wiener Neujahrskonzert",
+    "summary": "Reimann, Christoph www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-29T14:53:00.000Z",
+    "url": "https://www.deutschlandfunk.de/spott-ueber-weimers-gauckeltasche-aerger-um-wiener-neujahrskonzert-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/29/spott_ueber_weimers_gauckeltasche_aerger_um_wiener_dlf_20261229_1553_406db8b4.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:75b38419-0fad-5961-a718-42c67247d3b5",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Romanadaption und globales Serienphänomen - Finale der Serie \"Maxton Hall\"",
+    "summary": "Lötscher, Christine www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-29T14:47:00.000Z",
+    "url": "https://www.deutschlandfunk.de/romanadaption-und-globales-serienphaenomen-finale-der-serie-maxton-hall-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/29/romanadaption_und_globales_serienphaenomen_finale_der_serie_dlf_20261229_1547_a3649818.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:01ecaafc-9c1d-51c4-9cdb-3696bc6a9f1a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Johan Anderberg: \"Just don't\" - Nichtstun als klügere Entscheidung",
+    "summary": "Tschechne, Martin www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-29T14:41:00.000Z",
+    "url": "https://www.deutschlandfunk.de/johan-anderberg-just-don-t-nichtstun-als-kluegere-entscheidung-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/29/johan_anderberg_just_dont_nichtstun_als_kluegere_dlf_20261229_1541_216200aa.mp3?refId=kultur-heute-104",
+    "duration": "6 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:cc2b03ca-a984-567b-a73d-7c1a80db49f7",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Deutsche Geschichte im Fokus - Jahresrückblick Literatur 2026",
+    "summary": "Albath, Maike www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-29T14:30:00.000Z",
+    "url": "https://www.deutschlandfunk.de/deutsche-geschichte-im-fokus-jahresrueckblick-literatur-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/29/deutsche_geschichte_im_fokus_jahresrueckblick_literatur_2026_dlf_20261229_1530_88600fef.mp3?refId=kultur-heute-104",
+    "duration": "10 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:4e618979-3a69-5625-a7cd-9190cda6fe1c",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Zwischen öffentlicher Förderung und leisem Sterben - Quo vadis Clubkultur?",
+    "summary": "Lucker, Katja; Seidel, Änne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-29T14:19:00.000Z",
+    "url": "https://www.deutschlandfunk.de/zwischen-oeffentlicher-foerderung-und-leisem-sterben-quo-vadis-clubkultur-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/29/zwischen_oeffentlicher_foerderung_und_leisem_sterben_quo_dlf_20261229_1519_635dac00.mp3?refId=kultur-heute-104",
+    "duration": "11 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:28765624-a7c3-5aed-91ce-d967e0758a6a",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kuba und die Künste - Über Meinungsfreiheit und die Kulturszene in Kuba",
+    "summary": "Fackler, Annesusanne; Seidel, Änne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-29T14:11:00.000Z",
+    "url": "https://www.deutschlandfunk.de/kuba-und-die-kuenste-ueber-meinungsfreiheit-und-die-kulturszene-in-kuba-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/29/kuba_und_die_kuenste_ueber_meinungsfreiheit_und_die_dlf_20261229_1511_605a3037.mp3?refId=kultur-heute-104",
+    "duration": "7 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:45078288-e7dc-5344-8860-5ecb35346cfb",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
     "type": "rss",
-    "title": "Rezension; Dörte Hansen \"Broder\"",
-    "summary": "Albath,, Maike www.deutschlandfunk.de, Kultur aktuell",
+    "title": "Rezension: Dörte Hansen \"Broder\"",
+    "summary": "Albath, Maike www.deutschlandfunk.de, Kultur aktuell",
     "date": "2026-12-28T14:42:00.000Z",
     "url": "https://www.deutschlandfunk.de/rezension-doerte-hansen-broder-100.html",
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
@@ -89,162 +245,6 @@
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/28/achtung_abfahrt_elfriede_jelineks_abschiedstext_dlf_20261228_1518_c0479deb.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:df85f39a-334b-592b-b407-76f278c8ba1a",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Die Kino-Jahres\"Odyssee\" - Cineastischer Jahresrückblick 2026",
-    "summary": "Nicodemus, Katja www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-28T14:10:00.000Z",
-    "url": "https://www.deutschlandfunk.de/die-kino-jahres-odyssee-cineastischer-jahresrueckblick-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/28/die_kino_jahresodyssee_cineastischer_jahresrueckblick_2026_dlf_20261228_1510_f7408cbc.mp3?refId=kultur-heute-104",
-    "duration": "8 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:0466ed82-5de0-5ad7-abe4-8084f1c5345e",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Die subversive Kraft des Strickens: Anke Domscheit-Berg auf dem CCC 2026",
-    "summary": "Müller, Paulus www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-27T13:46:00.000Z",
-    "url": "https://www.deutschlandfunk.de/die-subversive-kraft-des-strickens-anke-domscheit-berg-auf-dem-ccc-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/27/die_subversive_kraft_des_strickens_anke_domscheit_berg_auf_dlf_20261227_1446_e40d72f8.mp3?refId=kultur-heute-104",
-    "duration": "11 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:9516bdb2-11d9-5a7b-8d2b-cbe6985b1353",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Ende einer Ära beim Wiener Tatort - Letzte Folge mit Neuhauser und Krassnitzer",
-    "summary": "Dell, Matthias www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-27T13:40:00.000Z",
-    "url": "https://www.deutschlandfunk.de/ende-einer-aera-beim-wiener-tatort-letzte-folge-mit-neuhauser-und-krassnitzer-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/27/ende_einer_aera_beim_wiener_tatort_letzte_folge_mit_dlf_20261227_1440_8a10ad54.mp3?refId=kultur-heute-104",
-    "duration": "5 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:cba38685-8f61-5e9d-9e83-020d26531b70",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Multatuli: \"Max Havelaar\"",
-    "summary": "Mengeringhaus, Maximilian www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-27T13:34:00.000Z",
-    "url": "https://www.deutschlandfunk.de/multatuli-max-havelaar-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/27/multatuli_max_havelaar_dlf_20261227_1434_a50b9cca.mp3?refId=kultur-heute-104",
-    "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:4de607bc-1b80-5a63-970e-de6838305095",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Glamourös und bodenständig: zum 125. Geburtstag von Marlene Dietrich",
-    "summary": "Müller, Paulus www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-27T13:21:00.000Z",
-    "url": "https://www.deutschlandfunk.de/glamouroes-und-bodenstaendig-zum-125-geburtstag-von-marlene-dietrich-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/27/glamouroes_und_bodenstaendig_zum_125_geburtstag_von_marlene_dlf_20261227_1421_e20a71a7.mp3?refId=kultur-heute-104",
-    "duration": "11 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:016db44f-22f5-58bb-8c90-412dc68ee6de",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Songs für eine überforderte Welt - Der Jahresrückblick Popmusik 2026",
-    "summary": "Reimann, Christoph www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-27T13:12:00.000Z",
-    "url": "https://www.deutschlandfunk.de/songs-fuer-eine-ueberforderte-welt-der-jahresrueckblick-popmusik-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/27/songs_fuer_eine_ueberforderte_welt_der_jahresrueckblick_dlf_20261227_1412_28058727.mp3?refId=kultur-heute-104",
-    "duration": "10 Min",
     "tags": [
       "kultur",
       "theater",
