@@ -1,5 +1,54 @@
 [
   {
+    "id": "30-minuten-kunst:ceff4722ffd418c24592359bc5277d1f",
+    "source": "30-minuten-kunst",
+    "sourceTitle": "30 Minuten Kunst",
+    "type": "rss",
+    "title": "Der Teppich von Bayeux",
+    "summary": "Nach fast 1000 Jahren zurück in London\n<p>Er ist rund 70 Meter lang, 50 Zentimeter hoch und fast 1000 Jahre alt: der Teppich von Bayeux. Technisch ist er eine Wollstickerei auf Leinen, keine gewebte Tapisserie. Wahrscheinlich entstand er in den 1070er-Jahren in England, im Auftrag von Bischof Odo von Bayeux, dem Halbbruder Wilhelms des Eroberers.</p>\n<p>In dieser Folge spreche ich mit der Hostorikerin Dr. Viola Skiba über die Vorgeschichte der normannischen Eroberung: von Harolds Reise in die Normandie über seinen Eid und die Krönung bis zur Schlacht von Hastings. Alles ist auf dem Teppich dargestellt. </p>\n<p>Wir fragen, warum 1066 ein Wendepunkt der europäischen Geschichte ist. Wir fragen auch, was der Teppich verschweigt und warum seine Erzählung vielschichtiger ist, als sie auf den ersten Blick wirkt.</p>\n<p>Link zum Museum von Bayeux: <a href=\"https://www.bayeuxmuseum.com/la-tapisserie-de-bayeux/\" rel=\"noopener\" target=\"_blank\">https://www.bayeuxmuseum.com/la-tapisserie-de-bayeux/</a></p>\n<p>Spektakulär - ein Video, wie das Kunstwerk für die Reise nach London verpackt wurde: <a href=\"https://www.bayeuxmuseum.com/actus/decouvrez-la-video-de-lextraction-de-la-tapisserie-de-bayeux/\" rel=\"noopener\" target=\"_blank\">https://www.bayeuxmuseum.com/actus/decouvrez-la-video-de-lextraction-de-la-tapisserie-de-bayeux/</a></p>\n<p>Repro-Credit: Musée Tapisserie de Bayeux XIème sièce © Bayeux Museum",
+    "date": "2026-12-31T19:00:00.000Z",
+    "url": "https://30-minuten-kunst.podigee.io/135-der-teppich-von-bayeux",
+    "image": "https://images.podigee-cdn.net/0x,sff_2Qv9bVgy_DlI_BLGJW4Ts_tDRNTWxTvgJ_GLd718=/https://main.podigee-cdn.net/uploads/u26284/a26523e6-e46c-47ad-9422-709090b3d054.jpeg",
+    "audio": "https://audio.podigee-cdn.net/2682245-m-15ab4a4e20f82b6fa04c7e4f0cb40630.mp3?source=feed",
+    "duration": "39 Min",
+    "tags": [
+      "kunst",
+      "kultur",
+      "bildung"
+    ],
+    "category": [
+      "Kunst",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
+    "id": "dlf-kultur-heute:d34e8d5d-677f-5817-9862-642d619e37f7",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kultur aktuell - Die großen Debatten 2026",
+    "summary": "Biesler, Jörg www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-31T14:05:39.000Z",
+    "url": "https://www.deutschlandfunk.de/kultur-aktuell-die-grossen-debatten-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/31/kultur_aktuell_die_grossen_debatten_2026_dlf_20261231_1505_20f586d8.mp3?refId=kultur-heute-104",
+    "duration": "55 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:53292dcc-ccd6-5ff6-85bb-718165b7c198",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -245,32 +294,6 @@
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/29/deutsche_geschichte_im_fokus_jahresrueckblick_literatur_2026_dlf_20261229_1530_88600fef.mp3?refId=kultur-heute-104",
     "duration": "10 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:4e618979-3a69-5625-a7cd-9190cda6fe1c",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Zwischen öffentlicher Förderung und leisem Sterben - Quo vadis Clubkultur?",
-    "summary": "Lucker, Katja; Seidel, Änne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-29T14:19:00.000Z",
-    "url": "https://www.deutschlandfunk.de/zwischen-oeffentlicher-foerderung-und-leisem-sterben-quo-vadis-clubkultur-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/29/zwischen_oeffentlicher_foerderung_und_leisem_sterben_quo_dlf_20261229_1519_635dac00.mp3?refId=kultur-heute-104",
-    "duration": "11 Min",
     "tags": [
       "kultur",
       "theater",
@@ -1121,29 +1144,6 @@
     "image": "https://images.podigee-cdn.net/0x,sFWq2_K6IWuu_gKvXyXPiMfAe9XJ24qiQ6VTdnzkz_pU=/https://main.podigee-cdn.net/uploads/u26284/4b8d8246-f64c-49cc-9705-bae7aee4e17e.jpeg",
     "audio": "https://audio.podigee-cdn.net/2497960-m-2974b50135e521b9791617e07919855f.mp3?source=feed",
     "duration": "31 Min",
-    "tags": [
-      "kunst",
-      "kultur",
-      "bildung"
-    ],
-    "category": [
-      "Kunst",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "30-minuten-kunst:ef9101d7794442f2dac4ce2dc25eaa95",
-    "source": "30-minuten-kunst",
-    "sourceTitle": "30 Minuten Kunst",
-    "type": "rss",
-    "title": "Wilhelm Lehmbruck - menschlich, fragil, modern",
-    "summary": "Werke eines Suchenden\n<p>Wilhelm Lehmbruck war ein Suchender: in der Form, im Material und im Ausdruck. Seine Skulpturen und Zeichnungen zeigen keine Helden, sondern Menschen in innerer Bewegung, zwischen Melancholie, Nähe und existenzieller Spannung. Lehmbrucks Kunst ist still und gleichzeitig hoch aufgeladen.</p>\n<p>In dieser Folge führt mich Kuratorin Dr. Katharina Rüppell durch die Ausstellung „Wilhelm Lehmbruck – Ewig menschlich“ im Kunstmuseum Moritzburg Halle/Saale. Viele Werke zeigen, warum seine Figuren bis heute so unmittelbar berühren. Es geht aber auch um wichtige private und künstlerische Stationen in Lehmbrucks Leben von Duisburg bis Paris, Berlin und Zürich.</p>\n<p>Link zur Ausstellung: <a href=\"https://www.kunstmuseum-moritzburg.de/museum-ausstellungen/sonderausstellungen/wilhelm-lehmbruck/\" rel=\"noopener\" target=\"_blank\">https://www.kunstmuseum-moritzburg.de/museum-ausstellungen/sonderausstellungen/wilhelm-lehmbruck/</a></p>\n<p>**In diesem Podcast steckt jede Menge Herzblut. Deshalb meine Bitte: Unterstützen Sie mich und den Podcast.\n**\nBitte fördern Sie uns hier:\n<a href=\"https://steadyhq.com/de/30-minuten-kunst/about\" rel=\"noopener\" target=\"_blank\">https://steadyhq.com/de/30-minuten-kunst/about</a></p>\n<p>Oder überweisen Sie einen Betrag Ihrer Wahl auf das Konto:\nDE15 1203 0000 1082 0466 97\nIBAN: BYLADEM1001</p>\n<p>Oder unterstützen Sie den Podcast per Paypal: <a href=\"https://paypal.me/JensTrocha?country.x=DE&locale.x=de_DE\" rel=\"noopener\" target=\"_blank\">https://paypal.me/JensTrocha?country.x=DE&locale.x=de_DE</a>\n(Link kopieren und in die Adresszeile des Browsers einfügen)</p>\n<p>Repro-Credits: Wilhelm Lehmbruck, Mädchenkopf auf schlankem Hals - Kopf der Großen Sinnenden, 1913/1914, Bronze (Lebzeitenguss), 39 x 26,5 cm, Kulturstiftung Sachsen-Anhalt, Kunstmuseum Moritzburg Halle (Saale) Foto: Punctum/Bertram Kober",
-    "date": "2026-05-07T07:00:00.000Z",
-    "url": "https://30-minuten-kunst.podigee.io/125-neue-episode",
-    "image": "https://images.podigee-cdn.net/0x,svqxhUfIzMZRsH2LGE1Q_U4s5PjOpnNUvJpgnMIMMDMI=/https://main.podigee-cdn.net/uploads/u26284/4c9d719c-c0c4-4ebc-a469-c558faef08d6.jpeg",
-    "audio": "https://audio.podigee-cdn.net/2480685-m-393309f982950e3b109e1fb4b64796be.mp3?source=feed",
-    "duration": "28 Min",
     "tags": [
       "kunst",
       "kultur",

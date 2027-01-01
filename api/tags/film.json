@@ -1,5 +1,31 @@
 [
   {
+    "id": "dlf-kultur-heute:d34e8d5d-677f-5817-9862-642d619e37f7",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kultur aktuell - Die großen Debatten 2026",
+    "summary": "Biesler, Jörg www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2026-12-31T14:05:39.000Z",
+    "url": "https://www.deutschlandfunk.de/kultur-aktuell-die-grossen-debatten-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/31/kultur_aktuell_die_grossen_debatten_2026_dlf_20261231_1505_20f586d8.mp3?refId=kultur-heute-104",
+    "duration": "55 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-kultur-heute:53292dcc-ccd6-5ff6-85bb-718165b7c198",
     "source": "dlf-kultur-heute",
     "sourceTitle": "Kultur heute – Deutschlandfunk",
@@ -219,32 +245,6 @@
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/29/deutsche_geschichte_im_fokus_jahresrueckblick_literatur_2026_dlf_20261229_1530_88600fef.mp3?refId=kultur-heute-104",
     "duration": "10 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:4e618979-3a69-5625-a7cd-9190cda6fe1c",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Zwischen öffentlicher Förderung und leisem Sterben - Quo vadis Clubkultur?",
-    "summary": "Lucker, Katja; Seidel, Änne www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-29T14:19:00.000Z",
-    "url": "https://www.deutschlandfunk.de/zwischen-oeffentlicher-foerderung-und-leisem-sterben-quo-vadis-clubkultur-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/29/zwischen_oeffentlicher_foerderung_und_leisem_sterben_quo_dlf_20261229_1519_635dac00.mp3?refId=kultur-heute-104",
-    "duration": "11 Min",
     "tags": [
       "kultur",
       "theater",

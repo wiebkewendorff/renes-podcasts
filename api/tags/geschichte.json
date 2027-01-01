@@ -1,5 +1,28 @@
 [
   {
+    "id": "zeitzeichen:3cf31bea5f85fc778eed2b677040b46a",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Ellis Island: Das Tor zum amerikanischen Traum",
+    "summary": "<p>Am 1. Januar 1892 eröffnet Ellis Island als Anlaufstelle für Einwanderer in die USA. Hier hoffen Menschen auf eine bessere Zukunft. Doch ein Urteil der Beamten kann ihre Träume zerstören.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Herwig Katzer:</strong><br><ul><li>warum die Einwanderungsbehörden auf Ellis Island 29 Fragen stellen,</li><li>weshalb Ärzte auf Ellis Island als \"Sechs-Sekunden-Spezialisten\" gefürchtet sind,</li><li>warum Schiffspassagiere der ersten Klasse anders behandelt werden als Menschen aus dem Zwischendeck,</li><li>wie wirtschaftliche Interessen und Vorurteile die US-amerikanische Einwanderungspolitik prägen,</li><li>weshalb viele Einwanderer später in ihre alte Heimat zurückkehren.</li></ul><br>Am 1. Januar 1892 öffnet auf Ellis Island vor New York eine neue Einwanderungsstation. Für Millionen Menschen aus Europa beginnt hier die Hoffnung auf ein besseres Leben. Doch die Freiheitsstatue in Sichtweite garantiert noch lange keine Einreise.<br><br>Ellis Island wird zur \"Insel der Hoffnung und der Tränen\". Zwischen 1892 und 1954 passieren rund 13 Millionen Menschen die Station. Als Erste wird die 15-jährige Annie Moore aus Irland registriert. Die meisten, die ihr nachfolgen, dürfen bleiben, andere müssen zurück. Obwohl die Einwanderungsstation im November 1954 geschlossen wird, steht Ellis Island bis heute für den Amerikanischen Traum und die Frage, wer dazugehören darf.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Simone Eick (Direktorin des Deutschen Auswandererhauses Bremerhaven)</li><li>Volker Depkat (deutsch-amerikanischer Historiker)</li><li>Peter Urban (Ellis Island National Museum of Immigration)</li><li>George Perec und Robert Bober: Geschichten von Ellis Island oder wie man Amerikaner macht. Berlin 1979</li><li>Simone Blaschka-Eick: In die neue Welt! Deutsche Auswanderer in drei Jahrhunderten. Reinbek bei Hamburg 2012</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Stichtag 29.11.1954: <a href=\"https://www1.wdr.de/stichtag/stichtag-ellis-island-wird-geschlossen-100.html\" rel=\"noopener\" target=\"_blank\">Ellis Island wird geschlossen</a></li><li>TerraX: <a href=\"https://www.zdf.de/video/dokus/terra-x-ein-tag-in-alle-folgen-100/ein-tag-in-new-york-1882-102\" rel=\"noopener\" target=\"_blank\">Ein Tag in New York 1882</a> - Das Leben eines deutschen Einwanderers</li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens!<br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt</strong></a><strong>.</strong><br><br><strong>Die Macherin und der Macher hinter diesem Zeitzeichen: </strong><br>Autor: Herwig Katzer<br>Redaktion: Sefa Inci Suvak",
+    "date": "2027-01-01T05:00:13.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-ellis-island-das-tor-zum-amerikanischen-traum-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/ellis-island-104~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/22/9b4ca235-1aea-4a1a-8443-ef1eea1190d3/9b4ca235-1aea-4a1a-8443-ef1eea1190d3_MP3-128.mp3",
+    "duration": "15 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "dlf-der-rest-ist-geschichte:b4ee6f32-99f8-5667-bd7d-e49220a9e842",
     "source": "dlf-der-rest-ist-geschichte",
     "sourceTitle": "Der Rest ist Geschichte – Deutschlandfunk",
@@ -301,29 +324,6 @@
     "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-dschingis-khan-ein-weltreich-aus-blut-und-macht-100.html",
     "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/dschingis-khan-100~_v-Podcast.jpg",
     "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/16/3cc41b76-e0a9-4ae5-ad0c-81df4e915484/3cc41b76-e0a9-4ae5-ad0c-81df4e915484_MP3-128.mp3",
-    "duration": "15 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeitzeichen:d65d16a3506072d2c99367f961cdd489",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Eugen Märklin: Er brachte die Eisenbahn ins Kinderzimmer",
-    "summary": "<p>Am 22.12.1861 wird im schwäbischen Göppingen Eugen Märklin geboren. Mit seinem Bruder stellt er die Weichen für den weltweiten Siegeszug der Modelleisenbahn.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Ralph Erdenberger:</strong><br><ul><li>wie Eugen Märklin aus einem schwäbischen Familienbetrieb ein weltweit erfolgreiches Unternehmen macht, </li><li>warum das Spielen mit den ersten elektrischen Modelleisenbahnen zunächst lebensgefährlich sein konnte,</li><li>was es mit dem \"seligen Modellbahnlächeln\" auf sich hat,</li><li>und welche entscheidende Rolle Eugen Märklins Mutter für die Unternehmensgeschichte spielt.</li></ul><br>Seit Generationen lässt sie Kinderaugen leuchten und Erwachsene wieder zu Kindern werden: die Modelleisenbahn. Doch hinter dem Spielzeugklassiker steckt eine Geschichte von Erfindergeist, unternehmerischem Mut und dem Gespür für gesellschaftliche Veränderungen.<br><br>Als Eugen Märklin und sein Bruder Karl 1888 in das elterliche Unternehmen für Blechspielzeug einsteigen, ist der Erfolg keineswegs programmiert. Doch die Brüder erkennen das Potenzial einer technischen Errungenschaft, die ihre Zeit prägt: der Eisenbahn. Sie holen den Fortschritt im Miniaturformat in die Kinderzimmer.<br><br>Bis heute fasziniert die Modelleisenbahn Menschen über Generationen hinweg. Vielleicht auch, weil sie etwas ermöglicht, das in der großen Welt kaum gelingt: sich eine eigene, überschaubare und beherrschbare Welt zu erschaffen.<br><br><strong>Das sind unsere wichtigsten Interviewpartner:</strong><br><ul><li>Dr. Ansbert Baumann, Historiker und Biograf Eugen Märklins, Universität Tübingen</li><li>Andreas Bergermann, Gründer und Geschäftsführer des Wuppertaler Miniaturlands, WUMILA</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li><a href=\"https://www.ardsounds.de/episode/urn%3Aard%3Aepisode%3A4ed7a6f26a30ee1b/?utm_source=chatgpt.com\" rel=\"noopener\" target=\"_blank\">Kapitalistische Klemmbausteine: Lego-Gründer Ole Kirk Christiansen</a></li><li><a href=\"https://www.ardsounds.de/episode/urn:ard:episode:33086154863daa52/\" rel=\"noopener\" target=\"_blank\">Margarete Steiff, Unternehmerin (Geburtstag, 24.07.1847)</a></li><li><a href=\"https://www.ardsounds.de/episode/urn%3Aard%3Aepisode%3Adb30479e07655c65/?utm_source=chatgpt.com\" rel=\"noopener\" target=\"_blank\">Quelle-Insolvenz: Der Pionier des Online-Shoppings macht pleite</a></li><li><a href=\"https://www.ardsounds.de/episode/urn%3Aard%3Aepisode%3Ae5c6ded2426d9407/?utm_source=chatgpt.com\" rel=\"noopener\" target=\"_blank\">Der Computer-Pionier aus Paderborn: Heinz Nixdorf</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens!<br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherin und die Macher hinter diesem Zeitzeichen: </strong><br>Autor: Ralph Erdenberger<br>Redaktion: Christoph Tiegel und Greta Hey",
-    "date": "2026-12-22T05:00:34.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-er-brachte-die-eisenbahn-ins-kinderzimmer-eugen-maerklin-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/eugen-maerklin-100~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/18/0bf372fc-125b-477a-87b1-8c05c13c8ef9/0bf372fc-125b-477a-87b1-8c05c13c8ef9_MP3-128.mp3",
     "duration": "15 Min",
     "tags": [
       "geschichte",
