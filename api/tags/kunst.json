@@ -1,5 +1,31 @@
 [
   {
+    "id": "dlf-kultur-heute:16812b74-ca3d-52bb-9dc0-db014cf85c61",
+    "source": "dlf-kultur-heute",
+    "sourceTitle": "Kultur heute – Deutschlandfunk",
+    "type": "rss",
+    "title": "Kultur aktuell - Wichtige Jubiläen 2027",
+    "summary": "Luerweg, Susanne www.deutschlandfunk.de, Kultur aktuell",
+    "date": "2027-01-01T14:05:00.000Z",
+    "url": "https://www.deutschlandfunk.de/kultur-aktuell-wichtige-jubilaeen-100.html",
+    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
+    "audio": "https://podcast-mp3.dradio.de/podcast/2027/01/01/kultur_aktuell_wichtige_jubilaeen_2027_dlf_20270101_1505_34a13250.mp3?refId=kultur-heute-104",
+    "duration": "55 Min",
+    "tags": [
+      "kultur",
+      "theater",
+      "kunst",
+      "film",
+      "kulturpolitik",
+      "deutschlandfunk"
+    ],
+    "category": [
+      "Kultur",
+      "Gesellschaft"
+    ],
+    "language": "de"
+  },
+  {
     "id": "30-minuten-kunst:ceff4722ffd418c24592359bc5277d1f",
     "source": "30-minuten-kunst",
     "sourceTitle": "30 Minuten Kunst",
@@ -268,32 +294,6 @@
     "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
     "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/29/johan_anderberg_just_dont_nichtstun_als_kluegere_dlf_20261229_1541_216200aa.mp3?refId=kultur-heute-104",
     "duration": "6 Min",
-    "tags": [
-      "kultur",
-      "theater",
-      "kunst",
-      "film",
-      "kulturpolitik",
-      "deutschlandfunk"
-    ],
-    "category": [
-      "Kultur",
-      "Gesellschaft"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "dlf-kultur-heute:cc2b03ca-a984-567b-a73d-7c1a80db49f7",
-    "source": "dlf-kultur-heute",
-    "sourceTitle": "Kultur heute – Deutschlandfunk",
-    "type": "rss",
-    "title": "Deutsche Geschichte im Fokus - Jahresrückblick Literatur 2026",
-    "summary": "Albath, Maike www.deutschlandfunk.de, Kultur aktuell",
-    "date": "2026-12-29T14:30:00.000Z",
-    "url": "https://www.deutschlandfunk.de/deutsche-geschichte-im-fokus-jahresrueckblick-literatur-100.html",
-    "image": "https://bilder.deutschlandfunk.de/47/90/e9/2a/4790e92a-72ce-4bfb-bc5b-b19ba1da65ed/kultur-aktuell-cover-100-1920x1920.jpg",
-    "audio": "https://podcast-mp3.dradio.de/podcast/2026/12/29/deutsche_geschichte_im_fokus_jahresrueckblick_literatur_2026_dlf_20261229_1530_88600fef.mp3?refId=kultur-heute-104",
-    "duration": "10 Min",
     "tags": [
       "kultur",
       "theater",

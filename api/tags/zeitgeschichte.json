@@ -1,5 +1,28 @@
 [
   {
+    "id": "zeitzeichen:bac8f1ea8ad51f17cc838df88adab4e4",
+    "source": "zeitzeichen",
+    "sourceTitle": "WDR Zeitzeichen",
+    "type": "rss",
+    "title": "Die Stasi-Akten und der Verrat als Staatsprinzip",
+    "summary": "<p>Am 2. Januar 1992 dürfen DDR-Bürger erstmals ihre Stasi-Akten lesen. Was sie darin finden, verändert Erinnerungen, erschüttert Freundschaften und bringt Gewissheiten ins Wanken.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Rüdiger Weidenfeld-Kramer:</strong><br><ul><li>warum die Öffnung der Stasi-Akten beinahe verhindert wird,</li><li>wie mutige DDR-Bürger Tausende Akten vor der Vernichtung retten,</li><li>weshalb ein Mann durch seine Stasi-Akte plötzlich seine Scheidung besser versteht,</li><li>wie die Stasi mit perfiden Methoden versucht, das Leben von Oppositionellen zu zerstören,</li><li>welche Rolle der spätere Bundespräsident Joachim Gauck bei der Akteneinsicht spielt.</li></ul><br>Am 2. Januar 1992 stehen in Berlin Tausende Menschen vor der Behörde des Bundesbeauftragten für die Stasi-Unterlagen. Sie wollen wissen, was die DDR-Geheimpolizei über sie gesammelt hat. Für viele beginnt eine schmerzhafte Suche nach der Wahrheit.<br><br>Die Akten offenbaren, wie tief die Stasi in das Privatleben der Menschen eingegriffen hat. Freunde entpuppen sich als Spitzel, vertrauliche Gespräche sind protokolliert. Doch die Unterlagen erzählen nicht nur von Verrat. Sie zeigen auch, wie Menschen sich einer Diktatur widersetzten. Bis heute können Betroffene ihre Akten einsehen.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Joachim Gauck (erster Bundesbeauftragter für die Stasi-Unterlagen, Bundespräsident a. D.)</li><li>Elmar Kramer (Pressesprecher des Bundesarchivs Berlin, Stasi-Unterlagen-Archiv)</li><li>Ilko-Sascha Kowalczuk: Stasi konkret. Überwachung und Repression in der DDR. München 2013</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Zeitzeichen 08.02.1950: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/stasi-106.html\" rel=\"noopener\" target=\"_blank\">DDR verabschiedet das Stasi-Gesetz</a></li><li>Zeitzeichen 06.11.1989: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-erich-mielke-stasi-aktenvernichtung-102.html\" rel=\"noopener\" target=\"_blank\">Erich Mielke ordnet Vernichtung von Stasi-Akten an</a></li><li>Zeitzeichen 29.12.1991: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/stasi-unterlagen-gesetz-100.html\" rel=\"noopener\" target=\"_blank\">Stasi-Unterlagen-Gesetz tritt in Kraft</a></li><li>Bundesarchiv: <a href=\"https://www.stasi-mediathek.de/\" rel=\"noopener\" target=\"_blank\">Stasi-Mediathek</a> - Akten, Bilder, Töne</li><li>Bundesarchiv: <a href=\"https://www.bundesarchiv.de/themen-entdecken/online-entdecken/podcast/\" rel=\"noopener\" target=\"_blank\">111 Kilometer Akten</a> - Podcast des Stasi-Unterlagen-Archivs</li></ul><br><strong>Podcast-Tipp: </strong><br><ul><li><a href=\"https://1.ard.de/Praesidentencast?cp=zeitzeichen\" rel=\"noopener\" target=\"_blank\">\"Präsidentencast\"</a> vom BR in ARD Sounds: Sechs Bundespräsidenten und ihre Sätze, ohne die Deutschland heute anders wäre. Ein Podcast über das höchste politische Amt in Deutschland, seine Geschichte und die Momente und Persönlichkeiten, die es geprägt haben. </li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens! <br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autor: Rüdiger Weidenfeld-Kramer<br>Redaktion: Sefa Inci Suvak<br>Technik: Michael Franke",
+    "date": "2027-01-02T05:00:43.000Z",
+    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-die-stasi-akten-und-der-verrat-als-staatsprinzip-100.html",
+    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/gauck-behoerde-100~_v-Podcast.jpg",
+    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/21/7b3a1202-56b3-407b-b3ae-55719e99a39b/7b3a1202-56b3-407b-b3ae-55719e99a39b_MP3-128.mp3",
+    "duration": "15 Min",
+    "tags": [
+      "geschichte",
+      "bildung",
+      "zeitgeschichte"
+    ],
+    "category": [
+      "Geschichte",
+      "Bildung"
+    ],
+    "language": "de"
+  },
+  {
     "id": "zeitzeichen:3cf31bea5f85fc778eed2b677040b46a",
     "source": "zeitzeichen",
     "sourceTitle": "WDR Zeitzeichen",
@@ -274,29 +297,6 @@
     "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-o-du-froehliche-vom-fischerlied-zum-weihnachtsklassiker-100.html",
     "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/zeitzeichen-o-du-froheliche-102~_v-Podcast.jpg",
     "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/16/32b581e4-cf09-4615-b096-201ff3d2d211/32b581e4-cf09-4615-b096-201ff3d2d211_MP3-128.mp3",
-    "duration": "15 Min",
-    "tags": [
-      "geschichte",
-      "bildung",
-      "zeitgeschichte"
-    ],
-    "category": [
-      "Geschichte",
-      "Bildung"
-    ],
-    "language": "de"
-  },
-  {
-    "id": "zeitzeichen:7f726ca99fc6737bf63ded51abbaed38",
-    "source": "zeitzeichen",
-    "sourceTitle": "WDR Zeitzeichen",
-    "type": "rss",
-    "title": "Dschingis Khan: Ein Weltreich aus Blut und Macht",
-    "summary": "<p>1206 gründet Dschingis Khan das Mongolenreich. Er eint die Steppenvölker, erobert riesige Gebiete, lässt Millionen Menschen töten. In seiner Heimat wird er bis heute verehrt.</p><br><br><p><strong>In diesem Zeitzeichen erzählt Daniela Wakonigg:</strong><br><ul><li>wie Temüdschin aus einer verstoßenen Familie zum mächtigsten Herrscher der Steppe aufsteigt, </li><li>weshalb die mongolischen Reiterheere selbst Europa in Angst und Schrecken versetzen, </li><li>warum das Mongolenreich zugleich für extreme Gewalt und erstaunliche Modernisierung steht, </li><li>wie Dschingis Khan bis heute das Selbstverständnis der Mongolei prägt.</li></ul><br>Als Temüdschin im 12. Jahrhundert in der mongolischen Steppe geboren wird, ahnt niemand, dass er einmal das größte zusammenhängende Landreich der Menschheitsgeschichte begründen wird. Als charismatischer Anführer vereint er die Mongolenstämme und wird 1206 zum Dschingis Khan erhoben.<br><br>Seine Armeen erobern weite Teile Asiens und dringen bis nach Europa vor. Gleichzeitig entsteht unter seiner Herrschaft ein streng organisiertes Imperium mit neuen Verwaltungsstrukturen, Postsystem und religiöser Toleranz. Bis heute ist Dschingis Khan eine widersprüchliche Figur: Für die einen ein visionärer Staatsgründer, für die anderen ein Synonym für Krieg und Verwüstung.<br><br><strong>Das sind unsere wichtigsten Quellen und Interviewpartner:</strong><br><ul><li>Matthias Wemhoff (Archäologe)</li><li>Tuul Enkhbat (Politologin) </li><li>Gisela Graichen, Matthias Wemhoff: Dschingis Khan. Der Fürst des Unermesslichen. Berlin 2026</li><li>Manfred Taube: Geheime Geschichte der Mongolen. Herkunft, Leben und Aufstieg Dschingis Khans. München 2005</li></ul><br><strong>Weiterführende Links:</strong><br><ul><li>Zeitzeichen Februar 1405: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-timur-lenk-104.html\" rel=\"noopener\" target=\"_blank\">Todestag des Heerführers Timur Lenk</a></li><li>Zeitzeichen 18.02.1294: <a href=\"https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/zeitzeichen-kublai-khan-100.html\" rel=\"noopener\" target=\"_blank\">Der mongolische Herrscher Kublai Khan stirbt in Peking</a></li></ul><br><strong>Welches Thema sollen wir im Zeitzeichen recherchieren? Gibt es Kritik oder Lob?</strong><br>Gerne her damit: Einfach schreiben an zeitzeichen@wdr.de</a> <br>Wir freuen uns auch über Bewertungen auf der Podcast-Plattform des Vertrauens!<br><br><strong>Diese und viele weitere Folgen vom WDR Zeitzeichen findet ihr in </strong><a href=\"https://kurz.wdr.de/podcastpicker-zeitzeichen\" rel=\"noopener\" target=\"_blank\"><strong>ARD Sounds und überall da, wo es Podcasts gibt.</strong></a><br><br><strong>Die Macherinnen und Macher hinter diesem Zeitzeichen: </strong><br>Autorin: Daniela Wakonigg<br>Redaktion: Sefa İnci Suvak",
-    "date": "2026-12-23T05:00:53.000Z",
-    "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-dschingis-khan-ein-weltreich-aus-blut-und-macht-100.html",
-    "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/dschingis-khan-100~_v-Podcast.jpg",
-    "audio": "https://wdrmedien-a.akamaihd.net/media/p/public/weltweit/2026/12/16/3cc41b76-e0a9-4ae5-ad0c-81df4e915484/3cc41b76-e0a9-4ae5-ad0c-81df4e915484_MP3-128.mp3",
     "duration": "15 Min",
     "tags": [
       "geschichte",
